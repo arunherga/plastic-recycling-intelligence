@@ -1,11 +1,11 @@
 {
   "date": "2026-11-29",
-  "generated_at": "2026-11-29T10:57:44.352660+00:00",
+  "generated_at": "2026-11-29T15:28:16.180241+00:00",
   "stats": {
-    "collected": 454,
-    "after_topic_gate": 62,
-    "unique": 21,
-    "new_since_last_run": 4,
+    "collected": 450,
+    "after_topic_gate": 53,
+    "unique": 5,
+    "new_since_last_run": 1,
     "relevant": 1,
     "high_priority": 0,
     "opportunities": 0,
@@ -18,18 +18,39 @@
       "google_news: query 'plastic recycling tender India': no results in the collection window",
       "rss: Packaging South Asia: feed discovery failed (HTTP request failed for https://packagingsouthasia.com/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/)",
       "government: MoEFCC: no plastics-related links on the page today",
-      "url resolution: 0 of 3 aggregator links resolved to the publisher's own address",
-      "url resolution: landed on news.google.com, 592890 bytes, 57 links, markers: canonical, c-wiz",
-      "url resolution: landed on news.google.com, 593897 bytes, 57 links, markers: canonical, c-wiz",
-      "url resolution: landed on news.google.com, 601795 bytes, 57 links, markers: canonical, c-wiz"
+      "merged 4 article(s) already reported earlier today; a re-run adds to the day's report rather than replacing it"
     ],
     "sources_ok": [
-      "google_news (324 items)",
+      "google_news (320 items)",
       "rss (130 items)",
       "government (0 items)"
     ]
   },
   "articles": [
+    {
+      "title": "EU Parliament blocks listing of two Alang ship recycling yards in India - PropNewsTime",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYzBMb0JZX1Y4ZFNnWmpROEQ1UVRBVkJaZEkyWkZ3UHZlTV9vLUxvTkhaRXlJUE9wMU1LNEFPR2JEbExDcVhhOG9IT3JERlFyVWE5cVhlSWxCNUY1ZWJaWFJJMHFhUDZEU0RaeEQ3Smx5X1Bjd0U0UmZWY3FhTEZ0MGF6bFowbm4wZ1RWS1djVGpIWDlZbWU2UVNQSGw0eE4wNDRncTBLZzhTQTJRM3JueHlDcVhWQllJbUxVdnowRTE?oc=5",
+      "source": "PropNewsTime",
+      "published_at": "2026-11-28T16:00:44+00:00",
+      "description": "EU Parliament blocks listing of two Alang ship recycling yards in India PropNewsTime",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "11b209ac7a4b32dd",
+      "normalized_title": "eu parliament blocks listing two alang ship recycling yards india",
+      "origin": "google_news:plastic recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
     {
       "title": "Top 10 Best E-waste Recycling Companies In India In 2027 - Inventiva",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcXFsd016UThGeEF1aTlRczh3UDhac2xQNFVhTEx4Uy1HbmxGMlV6UVNkSDY2QW1PUXJXRU9memlQbHltZUtaN1JPOXNjT2pOMVhLSlhKai1oN2ZWV1diZ2oxQ2FYUk4wZndqYnBoUkhkUTRucjl3ejNWQkswaWxod0cwcWpnbUJ3VFlZOUd0MEFveHFDTlN3?oc=5",
