@@ -1,0 +1,135 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T10:57:44.352660+00:00",
+  "stats": {
+    "collected": 454,
+    "after_topic_gate": 62,
+    "unique": 21,
+    "new_since_last_run": 4,
+    "relevant": 1,
+    "high_priority": 0,
+    "opportunities": 0,
+    "source_errors": [
+      "rss: Packaging South Asia: HTTP request failed for https://packagingsouthasia.com/feed/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/feed/"
+    ],
+    "source_notes": [
+      "google_news: query 'plastic recycling Mangalore': no results in the collection window",
+      "google_news: query 'plastic recycling Udupi': no results in the collection window",
+      "google_news: query 'plastic recycling tender India': no results in the collection window",
+      "rss: Packaging South Asia: feed discovery failed (HTTP request failed for https://packagingsouthasia.com/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/)",
+      "government: MoEFCC: no plastics-related links on the page today",
+      "url resolution: 0 of 3 aggregator links resolved to the publisher's own address",
+      "url resolution: landed on news.google.com, 592890 bytes, 57 links, markers: canonical, c-wiz",
+      "url resolution: landed on news.google.com, 593897 bytes, 57 links, markers: canonical, c-wiz",
+      "url resolution: landed on news.google.com, 601795 bytes, 57 links, markers: canonical, c-wiz"
+    ],
+    "sources_ok": [
+      "google_news (324 items)",
+      "rss (130 items)",
+      "government (0 items)"
+    ]
+  },
+  "articles": [
+    {
+      "title": "Top 10 Best E-waste Recycling Companies In India In 2027 - Inventiva",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcXFsd016UThGeEF1aTlRczh3UDhac2xQNFVhTEx4Uy1HbmxGMlV6UVNkSDY2QW1PUXJXRU9memlQbHltZUtaN1JPOXNjT2pOMVhLSlhKai1oN2ZWV1diZ2oxQ2FYUk4wZndqYnBoUkhkUTRucjl3ejNWQkswaWxod0cwcWpnbUJ3VFlZOUd0MEFveHFDTlN3?oc=5",
+      "source": "Inventiva",
+      "published_at": "2026-11-28T11:26:41+00:00",
+      "description": "Top 10 Best E-waste Recycling Companies In India In 2027 Inventiva",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 4,
+      "score_reasons": [
+        "Core topic: plastic recycling",
+        "Widely reported (4 outlets)"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "edf0d11815afcd1e",
+      "normalized_title": "top 10 best e waste recycling companies india 2027",
+      "origin": "google_news:plastic recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 3,
+      "ai_summary": ""
+    },
+    {
+      "title": "Race Eco Chain invests ₹7.75 crore in Ganesha Recycling via CCPS - scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYk9GRTJCMFEyZzJ3Vlg2OUpDREVBWnJUTmFOdkxsTEo2ZTl3eDlfYWtkb05RVjFubXNFSTRfNTZaaWN1Y1hNVm1wRmMxMXhIYVpWTE1HUXNVUHdtWFRrWWlBeG53dzZHeXNydWlXUGdPQml1T0Fkb1RRSzhJR2RRNzNjRnZSLWxiMmxtaW9IRkpIRlZTSkh4WUZyRlQtMzlaQ0YtM29lQnN1RFVIMUJWSVUyaGMyVnpM?oc=5",
+      "source": "scanx.trade",
+      "published_at": "2026-11-29T08:59:31+00:00",
+      "description": "Race Eco Chain invests ₹7.75 crore in Ganesha Recycling via CCPS scanx.trade",
+      "location": [],
+      "category": [
+        "INVESTMENT"
+      ],
+      "keywords": [],
+      "relevance_score": 2,
+      "score_reasons": [
+        "Investment / funding / acquisition"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "b9e879420f11d22a",
+      "normalized_title": "race eco chain invests 7 75 crore ganesha recycling via ccps",
+      "origin": "google_news:plastic recycling investment India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
+    {
+      "title": "Crane choked by plastic jolts Bengaluru's park volunteers into action - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdFZOTzV3R1hzd3hRcjlnTFJsdmsxenJwNXJEQ0dHbmYtRy1SZ05haWtJUTQ0VWtWTDBXWTRUTm0wdVlRb1MxSHpoekpPXy1nQ2p3T0dLcUZxa0ZxNXA3eG56TEdmLXpqMTRGdHN1WFZsbE1NNDVqNU5OX2ppdFZnakdQRmNOa1FNNTlaZjhidzJCS3NLZDlEdURtdVI3cWFuN3NNMEVOMjNXQTVoZS1SbVdNRk5WcnVsTWtQMkYzUXgwM0VaOFpYU0xLT2tRc1JGR3VGRmlEejdLRmlsWmfSAeMBQVVfeXFMT0FIVUUzOGMzTUZULXV5TllZXzdwUjdsUkw3MFhXUW1jQ2MwOEhFS3pmajc4UDhnQlZObnZyWGZoTmJWMnRBdVN1YWYtaUdoLUgtTnZHd2RWblp1c3M3MndOaW5jQThNaTBKZmVaUllLU0RNekxIZ2tmQU12a3ZlOHEwRXVYZFVYZm1XVjZsQnp0YW9nTnNBVUdvZUNpWlhhYXRkUWVBMld1eE5GTkRFTU9SYUFSeVVERUpSVVVOSTZOcDVtVlhNOGZkcEF1aHhzOXhGcUhWbEI2TWdNNnZjNzA2NjA?oc=5",
+      "source": "The Times of India",
+      "published_at": "2026-11-28T16:20:00+00:00",
+      "description": "Crane choked by plastic jolts Bengaluru's park volunteers into action The Times of India",
+      "location": [
+        "Bengaluru"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 2,
+      "score_reasons": [
+        "Bengaluru"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "75078413e4f7b260",
+      "normalized_title": "crane choked plastic jolts bengaluru s park volunteers into action",
+      "origin": "google_news:plastic waste recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 1,
+      "ai_summary": ""
+    },
+    {
+      "title": "India poised to gain from global ship recycling surge amid maritime disruptions",
+      "url": "https://thehindu.com/business/Industry/india-poised-to-gain-from-global-ship-recycling-surge-amid-maritime-disruptions/article71755358.ece",
+      "source": "The Hindu — Business",
+      "published_at": "2026-11-28T19:05:53+00:00",
+      "description": "The report advocates “resilience by design”, urging countries to develop and test corridor-continuity plans with neighbouring nations before disruptions occur, rather than responding reactively to each crisis.",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "dbc74df6ba442ae2",
+      "normalized_title": "india poised gain global ship recycling surge maritime disruptions",
+      "origin": "rss:The Hindu — Business",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    }
+  ]
+}
