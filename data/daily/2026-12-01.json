@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T19:53:12.402164+00:00",
+  "stats": {
+    "collected": 433,
+    "after_topic_gate": 40,
+    "unique": 16,
+    "new_since_last_run": 5,
+    "relevant": 1,
+    "high_priority": 0,
+    "opportunities": 0,
+    "source_errors": [
+      "rss: Packaging South Asia: HTTP request failed for https://packagingsouthasia.com/feed/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/feed/"
+    ],
+    "source_notes": [
+      "google_news: query 'plastic recycling Mangalore': no results in the collection window",
+      "google_news: query 'plastic recycling Udupi': no results in the collection window",
+      "google_news: query 'plastic recycling tender India': no results in the collection window",
+      "google_news: query 'plastic pyrolysis India': no results in the collection window",
+      "rss: Packaging South Asia: feed discovery failed (HTTP request failed for https://packagingsouthasia.com/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/)",
+      "government: MoEFCC: no plastics-related links on the page today",
+      "url resolution: 0 of 1 aggregator links resolved to the publisher's own address",
+      "url resolution: landed on news.google.com, 595817 bytes, 57 links, markers: canonical, c-wiz"
+    ],
+    "sources_ok": [
+      "google_news (303 items)",
+      "rss (130 items)",
+      "government (0 items)"
+    ]
+  },
+  "articles": [
+    {
+      "title": "Stock Below Rs 5 Hits Upper Circuit, Surges Over 90% in a Year; Announces Rs 65 Crore Investment in UAE Recycling Plant - Dalal Street Investment Journal",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOeG9QU2E5bGlaQ3ZFcEMwdG1YTU1BTHc4R0dGanloWG10VDRnMGNxUlRoMnNvbUREdWJ3QzJRV3p5VnQtblNMQ2VwbGF4LTVlT25EUUphakFSYkdGQ093WDZaVXNxeEtlNDZYOWdEQTRXZGVCLUVtWl9vX2tpOWp5eWZzWVhVenZSTHh0X1cyZk1HZmhaM0ExTkRoVkNvbmI2dmFocUJxc2Nrenlub0o4MmV3Y2tHT0trSE0xM0N2Tk0zSm9rZmlyR0liZEpTbFlZb0Z4azNyNURWZGhWRHZKZXZGYU9lSGxEODVnQk4zMkpuMF9xOUtkZg?oc=5",
+      "source": "Dalal Street Investment Journal",
+      "published_at": "2026-12-01T10:03:42+00:00",
+      "description": "Stock Below Rs 5 Hits Upper Circuit, Surges Over 90% in a Year; Announces Rs 65 Crore Investment in UAE Recycling Plant Dalal Street Investment Journal",
+      "location": [],
+      "category": [
+        "NEW_PLANT",
+        "INVESTMENT",
+        "COMPANY_NEWS"
+      ],
+      "keywords": [
+        "plant",
+        "investment"
+      ],
+      "relevance_score": 5,
+      "score_reasons": [
+        "Core topic: plastic recycling",
+        "Investment / funding / acquisition"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "fb340a8599be5ae8",
+      "normalized_title": "stock below rs 5 hits upper circuit surges 90 year announces rs 65 crore investment uae recycling plant",
+      "origin": "google_news:plastic recycling plant India",
+      "duplicate_of": null,
+      "duplicate_count": 2,
+      "ai_summary": ""
+    },
+    {
+      "title": "Indian Packaging Market Faces Five-Recycler Compliance Bottleneck - Multibagg AI",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQUU1ZGtsN05BUS03aFNZOVZhWTdjdkgwNjhkSXd4a2ZkTXJOX2VJRFY3ejNrYjFwYWxjTV81ZTFrMFF3Sy1CanotWWhvR3pwMVVoT09KNThMclBZQThMU0xqbXl4NTBQalBqOGVHSkNreWpNUENZcUsyZUhMblhMVzNncG4xV2YyWXZYWUpvSEstS25HcGJxakU0eXBKcDZsaTBQaWZxZzBXZ0t5WURGQXByMnM1b1B0UEFwSktxUWdvX0k?oc=5",
+      "source": "Multibagg AI",
+      "published_at": "2026-12-01T07:23:09+00:00",
+      "description": "Indian Packaging Market Faces Five-Recycler Compliance Bottleneck Multibagg AI",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "REGULATION",
+        "MARKET"
+      ],
+      "keywords": [],
+      "relevance_score": 1,
+      "score_reasons": [
+        "Widely reported (8 outlets)"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "f4c33626c1768a9a",
+      "normalized_title": "indian packaging market faces five recycler compliance bottleneck",
+      "origin": "google_news:plastic recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 7,
+      "ai_summary": ""
+    },
+    {
+      "title": "Gujarat leads India with 62 registered compostable plastic manufacturers - ANI News",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWDlhZHd0c044ek1FNzgtU2dVMjRtWnJBZjlvcURiTjNtQk83azdNMFhaelNvNFBpeVFTT296elBCV2dEaXNFcmVlYmRwNFp5OEJxbzNUa2VVcVk0OFp5a1NhVmNRb1dqa2dOUmdVSHljbVF6RVFZaElTNG9NQ0tSZDFzWjNEOHFfaDdDZk1xVzB4WWN5eW5yX3FoWVBBMlE0dFcxMG0xa2VMREZQVDR2SU5tSWxsLWYtenZBUGtKNklaQjNkUnZrNVoyekQ4UWVZb1E?oc=5",
+      "source": "ANI News",
+      "published_at": "2026-11-28T02:20:00+00:00",
+      "description": "Gujarat leads India with 62 registered compostable plastic manufacturers ANI News",
+      "location": [
+        "Gujarat"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 1,
+      "score_reasons": [
+        "Widely reported (6 outlets)"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "829751588bf1c67a",
+      "normalized_title": "gujarat leads india 62 registered compostable plastic manufacturers",
+      "origin": "google_news:plastic recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 5,
+      "ai_summary": ""
+    },
+    {
+      "title": "India Aluminium Recyclers Push to Scrap 2.5% Import Duty on Scrap - News and Statistics - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNkJHMXBjdjVPdkt5YjNuaE9zRVRCb2JhUGJJNXJFWFZtLWZxSHhWR0R2amdJWFYyTEQ3ckpVMzdzeU5rX0RxQ2dySkRLRFVNZ0JraDRDM25HZDJnRkN2c3NoUTNsUk5VSzE3c1Z2ekNPTUYtMjFYaGFCelNDSkJZaTdPM1FYLTRMU0VkRy10a19PU1E5SmxyS08wRFBTdWs?oc=5",
+      "source": "IndexBox",
+      "published_at": "2026-11-30T17:21:17+00:00",
+      "description": "India Aluminium Recyclers Push to Scrap 2.5% Import Duty on Scrap - News and Statistics IndexBox",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [
+        "scrap"
+      ],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "259a6d9d9071d983",
+      "normalized_title": "india aluminium recyclers push scrap 2 5 import duty scrap news statistics",
+      "origin": "google_news:plastic recycling investment India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
+    {
+      "title": "India’s solar boom needs a recycling revolution - Down To Earth",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUWFCTTF0VmFWSFlBbEZJZktzNm90ZEpxS0VBVS12UzFwSGR2clI4b1BRSy0xRFlmWnNiWXkzY294UENodlpnWTFyVGJicmhOY29qeHNER0hFdldKUFY2bVAwZ3U2U1YtejRiNXBpX3g3anc5ZFV1azdsVDIyVnh2eEpVMmNibENUSFB2LdIBmgFBVV95cUxPRy1tcVV0OUZFRUtJX0h4WTZDUXA2LW9ER0R2TGZfVmRuOTBVUE5TWGJXTnVtUnppZnlrY0RZZkNVdDRxR2w2Q0F4cVgwLVc5Qk4tNEtQSEtYeHo4dE9jZXpJSDJOenRyNEFCVW1fSTd2Mm9yNHlncVpnMHBaUmY2NU45THp1VU96bjdTVkF2ZV9mVGpnNmx1MFFR?oc=5",
+      "source": "Down To Earth",
+      "published_at": "2026-11-27T08:53:12+00:00",
+      "description": "India’s solar boom needs a recycling revolution Down To Earth",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "7a05424078458e43",
+      "normalized_title": "india s solar boom needs recycling revolution",
+      "origin": "google_news:chemical recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    }
+  ]
+}
