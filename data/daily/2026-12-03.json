@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T01:02:35.730500+00:00",
+  "stats": {
+    "collected": 417,
+    "after_topic_gate": 41,
+    "unique": 14,
+    "new_since_last_run": 6,
+    "relevant": 2,
+    "high_priority": 0,
+    "opportunities": 0,
+    "source_errors": [],
+    "source_notes": [
+      "google_news: query 'recycled LDPE India': no results in the collection window",
+      "google_news: query 'plastic recycling Mangalore': no results in the collection window",
+      "google_news: query 'plastic recycling Udupi': no results in the collection window",
+      "google_news: query 'plastic recycling tender India': no results in the collection window",
+      "google_news: query 'plastic pyrolysis India': no results in the collection window",
+      "government: MoEFCC: no plastics-related links on the page today",
+      "url resolution: 0 of 5 aggregator links resolved to the publisher's own address",
+      "url resolution: landed on news.google.com, 594360 bytes, 57 links, markers: canonical, c-wiz",
+      "url resolution: landed on news.google.com, 594540 bytes, 57 links, markers: canonical, c-wiz",
+      "url resolution: landed on news.google.com, 595979 bytes, 57 links, markers: canonical, c-wiz"
+    ],
+    "sources_ok": [
+      "google_news (277 items)",
+      "rss (140 items)",
+      "government (0 items)"
+    ]
+  },
+  "articles": [
+    {
+      "title": "Nupur Recyclers Builds ₹70 Crore LFP Battery Recycling Plant - Discovery Alert",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQb25GNnJ5ZnhLajFmSFNzbXJaMHo5dlFLZ25LV0ZCbl9EblkwZHRCeTRqazdJWTZrcEQ1NTlFa3hTcFFBZkVxZzNRanJyVjdLczY0d0ZhUUZ1aUpEemh0VUNkTWdGb1Z4VGVmOUxHLUcyRVFMZ25XVGlTdzJzX1NnaDAzVGRTcGhNaW9EMw?oc=5",
+      "source": "Discovery Alert",
+      "published_at": "2026-12-02T14:56:45+00:00",
+      "description": "Nupur Recyclers Builds ₹70 Crore LFP Battery Recycling Plant Discovery Alert",
+      "location": [],
+      "category": [
+        "NEW_PLANT"
+      ],
+      "keywords": [
+        "plant"
+      ],
+      "relevance_score": 5,
+      "score_reasons": [
+        "Core topic: plastic recycling",
+        "Investment / funding / acquisition"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "080e427b7c782a99",
+      "normalized_title": "nupur recyclers builds 70 crore lfp battery recycling plant",
+      "origin": "google_news:plastic recycling machinery India",
+      "duplicate_of": null,
+      "duplicate_count": 1,
+      "ai_summary": ""
+    },
+    {
+      "title": "Tobacco's Other Harm Is a Mass of Unrecyclable Plastic Waste - The India Forum",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMEVKblFOUS1wRjBFaW5LV1ZEc3ltT2czVVhaUXE2NVVqVXA4ZldsOFR6Q29VX3lneFJjUHNvX3hoNXpjbkZBOVhHV0xhMERxQWJSUl96eW5DXzFYTUw1MmF3VE1DLXRCOUxoaDVwMHhMQXBCckNrbGZNazJCRTBmWXZMbGhKMzZpRU5RekplN2lxdw?oc=5",
+      "source": "The India Forum",
+      "published_at": "2026-12-01T17:43:31+00:00",
+      "description": "Tobacco's Other Harm Is a Mass of Unrecyclable Plastic Waste The India Forum",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 4,
+      "score_reasons": [
+        "Core topic: plastic recycling",
+        "Widely reported (5 outlets)"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "95d417f310b76323",
+      "normalized_title": "tobacco s other harm mass unrecyclable plastic waste",
+      "origin": "google_news:plastic recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 4,
+      "ai_summary": ""
+    },
+    {
+      "title": "Bengaluru South Collects Rs 9.03 Lakh in Plastic and Garbage Fines in November; Bommanahalli Tops List - The Bengaluru Live",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaTh3RkJGdXZzV0JzaU42UWxKclVMRlRpd1RheVpWRkRFdnhteDJ4SnBhQzFOM2NIdWRLeFFCRTNtdk5HZFBrMVdLOXFCWG84R0JEU1BVeW1nb2FhdVFzSzVEaXB4aTN0OEwyLUZhRUNwRXVQTEIwLXFwTDVlYmNSWk9xcDNmTVJVcTkwNVBtT1NmTW5EZGRPLW8zZnFqcUlNNHJoTDJmc1hTWWZ3VjZRajFPaDZPNEVfdVk3eDJ5T0gzdXVt?oc=5",
+      "source": "The Bengaluru Live",
+      "published_at": "2026-12-02T14:22:26+00:00",
+      "description": "Bengaluru South Collects Rs 9.03 Lakh in Plastic and Garbage Fines in November; Bommanahalli Tops List The Bengaluru Live",
+      "location": [
+        "Bengaluru"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 2,
+      "score_reasons": [
+        "Bengaluru"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "b00c0874e83dcac8",
+      "normalized_title": "bengaluru south collects rs 9 03 lakh plastic garbage fines november bommanahalli tops list",
+      "origin": "google_news:plastic recycling Bengaluru",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
+    {
+      "title": "| India's PC yarn prices rise, polyester & viscose yarn decline - Fibre2Fashion",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTWE2ckZMTGJSS3NfM1RJd0M3ZklLZHBzUVA5QlBWa01lX0pQQl92QWEwazZnRmJWSk9WbnlHZjVFS05kQk83cWQxbXY0Wk5Sa3ZNTTZ5QzAybFRXWkxIWWRrVGF3RTE0RlowVU9XUm5Hc1hybmhnNjRWWkkzZjJtSGlKSDhESF9JbXhGcnktR280T01ZS0dsX3lJUnNIcng3MXRnWHktTURkQ2NyYzRXbXVGVU1OUkdrS1IxNFI3QTlCTExuWVd6TjJIbTZMSXdkLXZ3SXdidTZ4a3c?oc=5",
+      "source": "Fibre2Fashion",
+      "published_at": "2026-12-02T11:59:02+00:00",
+      "description": "| India's PC yarn prices rise, polyester & viscose yarn decline Fibre2Fashion",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "PRICE"
+      ],
+      "keywords": [],
+      "relevance_score": 2,
+      "score_reasons": [
+        "Price / market data"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "086df7467369f0dd",
+      "normalized_title": "india s pc yarn prices rise polyester viscose yarn decline",
+      "origin": "google_news:recycled PET India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
+    {
+      "title": "Plastic Energy to more than double Seville chemical recycling capacity to 10,000 tonnes annually - Indian Chemical News",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNkFaT0lsRUhzUjJQbU9ZZUVKazNiZFlaSmNDcFJWeWhvaWoxRUlIdG9IMUZMTDAzNXdFS0ZPUWtOYXM2LTdHQ3dERHJYTVc4aXZqUTkzLUwtamFlaDl0MF9LYXNnZTJ0c25oZ1VNZ0p6M3prOWcwYW4yME1CdUMybXVXRlhqVE5vc0tlXzJ3eUUtZ0c4SUlPdVlMNFN5eUJkYlVNRXItVlQtZGYxN1BQcmpzUmZ4NU85Yl9hTW9qYlgwZUJDS0ZrQWlCc0xJOGw0QzRVWmdhaWxTU2N5aXVrVk1VS1lzQdIB5gFBVV95cUxPNkFaT0lsRUhzUjJQbU9ZZUVKazNiZFlaSmNDcFJWeWhvaWoxRUlIdG9IMUZMTDAzNXdFS0ZPUWtOYXM2LTdHQ3dERHJYTVc4aXZqUTkzLUwtamFlaDl0MF9LYXNnZTJ0c25oZ1VNZ0p6M3prOWcwYW4yME1CdUMybXVXRlhqVE5vc0tlXzJ3eUUtZ0c4SUlPdVlMNFN5eUJkYlVNRXItVlQtZGYxN1BQcmpzUmZ4NU85Yl9hTW9qYlgwZUJDS0ZrQWlCc0xJOGw0QzRVWmdhaWxTU2N5aXVrVk1VS1lzQQ?oc=5",
+      "source": "Indian Chemical News",
+      "published_at": "2026-12-01T13:00:00+00:00",
+      "description": "Plastic Energy to more than double Seville chemical recycling capacity to 10,000 tonnes annually Indian Chemical News",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "TECHNOLOGY"
+      ],
+      "keywords": [
+        "chemical recycling",
+        "capacity"
+      ],
+      "relevance_score": 2,
+      "score_reasons": [
+        "Recycling technology",
+        "Widely reported (4 outlets)"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "b8324abf37ca1674",
+      "normalized_title": "plastic energy more than double seville chemical recycling capacity 10 000 tonnes annually",
+      "origin": "google_news:recycled PP India",
+      "duplicate_of": null,
+      "duplicate_count": 3,
+      "ai_summary": ""
+    },
+    {
+      "title": "From waste to purpose: How Indian cities are rewriting the plastic story - DD News",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQUYxaUhMNUtUYWc0aXA5SHJ5UHhLYnV5b1cweE1SYUdYMVVxdHRCZFFwUzQyTmY0emJ1R0l0N3JKcEFCLUl0bF9xaEVvX21WZEV5VmtpZFJwalhyNEJZT2pCVHdsM1NOcU9LWUhvcjJQVUdyVmRQYWcyZUxsLVhSYnMtZVNkZ1J4YTctUFZRMjdXa2dRZ1duWnNsemNCQQ?oc=5",
+      "source": "DD News",
+      "published_at": "2026-12-02T08:28:45+00:00",
+      "description": "From waste to purpose: How Indian cities are rewriting the plastic story DD News",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "ec834adc5056b6ec",
+      "normalized_title": "waste purpose how indian cities rewriting plastic story",
+      "origin": "google_news:plastic recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 2,
+      "ai_summary": ""
+    }
+  ]
+}
