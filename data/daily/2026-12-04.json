@@ -1,11 +1,11 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T03:34:00.274517+00:00",
+  "generated_at": "2026-12-04T14:42:47.500688+00:00",
   "stats": {
-    "collected": 420,
-    "after_topic_gate": 32,
-    "unique": 13,
-    "new_since_last_run": 5,
+    "collected": 475,
+    "after_topic_gate": 37,
+    "unique": 6,
+    "new_since_last_run": 1,
     "relevant": 0,
     "high_priority": 0,
     "opportunities": 0,
@@ -14,23 +14,43 @@
     ],
     "source_notes": [
       "google_news: query 'recycled LDPE India': no results in the collection window",
-      "google_news: query 'plastic recycling Mangalore': no results in the collection window",
       "google_news: query 'plastic recycling Udupi': no results in the collection window",
       "google_news: query 'plastic recycling tender India': no results in the collection window",
       "rss: Packaging South Asia: feed discovery failed (HTTP request failed for https://packagingsouthasia.com/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/)",
       "government: MoEFCC: no plastics-related links on the page today",
-      "url resolution: 0 of 3 aggregator links resolved to the publisher's own address",
-      "url resolution: landed on news.google.com, 596827 bytes, 57 links, markers: canonical, c-wiz",
-      "url resolution: landed on news.google.com, 595354 bytes, 57 links, markers: canonical, c-wiz",
-      "url resolution: landed on news.google.com, 597896 bytes, 57 links, markers: canonical, c-wiz"
+      "merged 5 article(s) already reported earlier today; a re-run adds to the day's report rather than replacing it"
     ],
     "sources_ok": [
-      "google_news (290 items)",
+      "google_news (345 items)",
       "rss (130 items)",
       "government (0 items)"
     ]
   },
   "articles": [
+    {
+      "title": "RBI Plans to Launch Polymer Banknotes in India Next Financial Year - Utkarsh Classes",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPb0VFY01Eb2J4MDdiZjQyWG4tZlNqd3BGSWFZMkZ3SkdtZGJfLTgzcjBoNzFhSmh2dG5ja2FxOTNqelVvZ0pYNXZxakgxdzNPMUFDblVoSjhhUVBlY2ZjNFVYeUkxQWc1ZXNmb1E4NTh0U0hEblhTejFsLVJPSWV5b2dTREFpVGRNOFJnN3pHOExGMXFYOTZkOGlHRTNfdVJSNHkxUFNLOTN5NWtTN0o1S2xuNjladThkd3V6eGRrVGphWnZ4WkdZZFV5WHpoOE96Q19FWC1wRQ?oc=5",
+      "source": "Utkarsh Classes",
+      "published_at": "2026-12-04T13:11:00+00:00",
+      "description": "RBI Plans to Launch Polymer Banknotes in India Next Financial Year Utkarsh Classes",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "71650778bcfed6f5",
+      "normalized_title": "rbi plans launch polymer banknotes india next financial year",
+      "origin": "google_news:recycled polymer India",
+      "duplicate_of": null,
+      "duplicate_count": 1,
+      "ai_summary": ""
+    },
     {
       "title": "Metal Vs Plastic Water Bottles: DPCC Says School Policy Falls Under Education Department - ETV Bharat",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQX2FhLVprcG5rUnJJbUVPWm5VRHpvdWJQUFRkbUF6dllYQUdzM2F3djNoRXRVRHVLSEtudWhfOUxmMEV6Y1NMNWJQMk8xdEFscDFrT1JzZF9qYXBXM2ZKOFZtVndFaVVXOG5QRmY3OGE4ZHdkbWpKcXhfWW1oMjNRTlNuUDlnbTQ3Nm10clc3VUpCUXpJQnpnQ0RsdkhTdmloTmJnYm1ZQ3N3TFlYSEltWEJ0elFlbnFDYjlldWRtZk44eDFYcWItRURhM3ZnMUU3eWhoSw?oc=5",
