@@ -1,33 +1,129 @@
 {
   "date": "2026-12-05",
-  "generated_at": "2026-12-05T11:08:35.803802+00:00",
+  "generated_at": "2026-12-05T15:30:59.482322+00:00",
   "stats": {
-    "collected": 481,
-    "after_topic_gate": 32,
-    "unique": 16,
-    "new_since_last_run": 6,
+    "collected": 471,
+    "after_topic_gate": 38,
+    "unique": 10,
+    "new_since_last_run": 4,
     "relevant": 1,
     "high_priority": 0,
     "opportunities": 0,
-    "source_errors": [],
+    "source_errors": [
+      "rss: Packaging South Asia: HTTP request failed for https://packagingsouthasia.com/feed/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/feed/"
+    ],
     "source_notes": [
       "google_news: query 'recycled LDPE India': no results in the collection window",
       "google_news: query 'plastic recycling Udupi': no results in the collection window",
       "google_news: query 'plastic recycling tender India': no results in the collection window",
       "google_news: query 'plastic waste tender Karnataka': no results in the collection window",
+      "rss: Packaging South Asia: feed discovery failed (HTTP request failed for https://packagingsouthasia.com/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/)",
       "government: MoEFCC: no plastics-related links on the page today",
-      "url resolution: 0 of 4 aggregator links resolved to the publisher's own address",
-      "url resolution: landed on news.google.com, 594181 bytes, 57 links, markers: canonical, c-wiz",
-      "url resolution: landed on news.google.com, 597599 bytes, 57 links, markers: canonical, c-wiz",
-      "url resolution: landed on news.google.com, 597171 bytes, 57 links, markers: canonical, c-wiz"
+      "merged 6 article(s) already reported earlier today; a re-run adds to the day's report rather than replacing it"
     ],
     "sources_ok": [
       "google_news (341 items)",
-      "rss (140 items)",
+      "rss (130 items)",
       "government (0 items)"
     ]
   },
   "articles": [
+    {
+      "title": "Association urges plastic producers to attend Plastivision India 2027 in large numbers - The Hindu",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUlpURjllejJGMmwxRnVleVFuN0ZtQ2JxRWwtRTZ2OU1peUh6NWZSTzlscnNYVlQ3X0lHNnZOYVJ4MGVWaTNmbmdGT254M1FsNmM0RnBMd2Y3Nnl6Zkk3UzItTGdCamxpLWduVllBeTM5M21uRG5uRkViajBEWjVmZzFKc2lFWFZhdmY3RC1ka2t1VWcwWFFjQ0pqNXg5T1ZwbWtKeUlHM0lkdHdnRmVDdS05VlRjTzdwN19rcmpfMDJncE9tb0Mzc3l2bVItdG9lemNxQjE5d2FfQmxSd3htajBMdU5UaUU30gHvAUFVX3lxTE92d3M1Q0xnSERsV0IyeklHaDZZZTRxTWFfNkt2QjFvZ3ZoRFRwcDJRTU8wYm02S1k2M3F4NHJOSE5qbXliOEVLUXh0NWJmOW4xY3dtdDgxOF9TRERkNEdsVV9aMzFTVkFfWTIzVkpMOUozVXE4a3hLTldLYTRjN1dpNE5vbXc2WWRKRHpSWnJxUm1JMVFjZEVHS3QzeVJJN2dZR1pSMlJBakRvTXFYdTJoZzJEa0p4RE9BS3hZOTBaaV9nNUdNM0pZb1VTNkZfMTBNdVlCd01HbmYydlU5WnBhMFk0Qkp3dGVlZU5qdEVN?oc=5",
+      "source": "The Hindu",
+      "published_at": "2026-12-05T14:57:03+00:00",
+      "description": "Association urges plastic producers to attend Plastivision India 2027 in large numbers The Hindu",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "MARKET"
+      ],
+      "keywords": [],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "c08ff2e50c13b92b",
+      "normalized_title": "association urges plastic producers attend plastivision india 2027 large numbers",
+      "origin": "google_news:plastic recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 1,
+      "ai_summary": ""
+    },
+    {
+      "title": "Chhattisgarh steps up plastic ban across national parks, tiger reserves; repeat offenders face prosecution - The New Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQVlFDMlp6WTB5UWJaTlpfZEtKMEN2dVlYQUlqVldfNXNaY3JiVUlPT3pyc2ZyZl9sRmN1d1NpNXdFMU13dzJyTmNjajdaZDgxWU5IOWsyUHl5S0MzODFrOHZEcXdmR0JaWUtkT2JISGpBSklINHF2OHZOX1RacVVFcE8wRUFCYUV1eHR2XzN4bnVYNEItVElIenotZmtObnJUVVVaWVFHdHNXcGdXdXlTc3k1ajY5U2FRbUJ6bnlRZ3BkdVV6MU9FdnRyc2ozaHFZRXdIaEU5OXpUTDlSUkxUVDYwRXo2RlFjSjNv0gH4AUFVX3lxTFBjNF9fLW1NOTNuSG1WdExJVkZnN2FRNVplVXo4bVh1V21KcTFLUFVWRm9MTUJPNjI1dDRmZEhSOTcwUGtub2dTWkZfZWFId0haSWlnTVdPTFZPaTdGZ25wVVlvNk1NSllpMDdjNmFsbXZscy1GYTlUQkRtSV9SNGdsMXpMVG1wOXp0Umt2M2ZTUVFpbktNV2pUWWlLelRwaGJzZi11ZWd3MHZqRzlNdDZ1enhBZVpyVzczalJFZDk3d2tBQmpaQjJiNVdINVVkTHluU1A4U3JxZkdhNHNsWk92R050UkVXNmx3TDRKdDNvQ25WTEphdnY3?oc=5",
+      "source": "The New Indian Express",
+      "published_at": "2026-12-05T14:11:58+00:00",
+      "description": "Chhattisgarh steps up plastic ban across national parks, tiger reserves; repeat offenders face prosecution The New Indian Express",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "REGULATION"
+      ],
+      "keywords": [],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "623cb807fa5ad21f",
+      "normalized_title": "chhattisgarh steps plastic ban across national parks tiger reserves repeat offenders face prosecution",
+      "origin": "google_news:Plastic Waste Management Rules",
+      "duplicate_of": null,
+      "duplicate_count": 2,
+      "ai_summary": ""
+    },
+    {
+      "title": "4 illegal plastic units sealed in Jhajjar amid checks on pollution - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMXBlMlZRc1I1Z0NuUUYxLVp3enlvS2xJOGlTNmJWWHhSNzVPVTJERHF1Q3RvbGRRbXFaY3BManllbzZlM2d4b3ZkWkpWNFg4T0ZzSmJGVXloRVJKdEg4cmlFNWUxaGFrWjBaeGc1T2dQa1BhcUtPUE5zdVpsQzV6V0JheWdDR1hvcXRwdUhENUE5Wmh0VHdPT05kZThYTE1Ia1QzSzE4Q3U0UHVCR2lzQ01qUGF1SXdpMWpKSmtyRm0wbGJ2ekxkZEtTWGwwemNPTU9nZW5XZjg3OE5v0gHiAUFVX3lxTFBRTlhoa05ZVlRMaExKZnZ5LVg5M2NIVE5LODhCajZWU25waUlBUUU5UkpudDlfUUVrOWhJaE11ejNnQjg4b2tHQ0tDMlRGa3VnYVU4U09xM0twWjNPZzFGUHhfZFlWaHNGRHRFQ05XdGRUN21NbWRwc2tlZmRBZkQ4bENvRTB0MlJGbW4teXFobElXMHRMSVlsV2dsbTlHeHhvS1VreTM4QzdZaF9UYjhHYWFlVmc4RmNDaUxfZDVSbE8xSGdlQng1NGk0MjNBSWdLaGg2elRMdUFQcVdsZGZqNlE?oc=5",
+      "source": "The Times of India",
+      "published_at": "2026-12-05T13:16:00+00:00",
+      "description": "4 illegal plastic units sealed in Jhajjar amid checks on pollution The Times of India",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "76a19ea8892ba118",
+      "normalized_title": "4 illegal plastic units sealed jhajjar checks pollution",
+      "origin": "google_news:plastic scrap India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
+    {
+      "title": "4 illegal plastic units sealed in Jhajjar; DC orders district-wide crackdown on pollution - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQVUkweXRCQ1VZcFN3bkZVYW9PTUQ5SDM2bnFKSnRJYkJhTGRhamJ0d25VenJWZnI3ZVNyQ3BQbF9hWWtrZzhsYmxmQmt1S0FaZktsWXF1bEJvS3BEN1dJZlhaak5ZbmdJNVdsREo4cWJpN0ZJUjB3M3hnU1dXNUdWZEVESkxlZTFVRHpEcnNwSzd0NkZSZ2doZE1yek5Ua0poOWpUS001MjQ2am9sT01JR0RmbmE3czhwOHFsNGVMXzVlcGNyLW00eG5NdmdQSGJkNktzbS1kVXhMMVVRbEpYaUN3d1ZWWW80NzktclEtV0dyZWVFcTdvZDNEY9IB-wFBVV95cUxQVUkweXRCQ1VZcFN3bkZVYW9PTUQ5SDM2bnFKSnRJYkJhTGRhamJ0d25VenJWZnI3ZVNyQ3BQbF9hWWtrZzhsYmxmQmt1S0FaZktsWXF1bEJvS3BEN1dJZlhaak5ZbmdJNVdsREo4cWJpN0ZJUjB3M3hnU1dXNUdWZEVESkxlZTFVRHpEcnNwSzd0NkZSZ2doZE1yek5Ua0poOWpUS001MjQ2am9sT01JR0RmbmE3czhwOHFsNGVMXzVlcGNyLW00eG5NdmdQSGJkNktzbS1kVXhMMVVRbEpYaUN3d1ZWWW80NzktclEtV0dyZWVFcTdvZDNEYw?oc=5",
+      "source": "The Times of India",
+      "published_at": "2026-12-05T12:52:00+00:00",
+      "description": "4 illegal plastic units sealed in Jhajjar; DC orders district-wide crackdown on pollution The Times of India",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "6d7efd2474aad398",
+      "normalized_title": "4 illegal plastic units sealed jhajjar dc orders district wide crackdown pollution",
+      "origin": "google_news:plastic scrap India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
     {
       "title": "Bengaluru tightens single-use plastic enforcement - urbanacres.in",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA3Undyc3R1OFY4SkNaM2hYSFZTNG01S1Vlbl9WQmxoSVJUdFY1MUtkQ1o4RGI1RHpTeUZhdTYyLUNZSkROcV9lS3Yxd0N3NjYtX0NnWERSRWpwczZlN25jWTVmcWktcDJlTE93ZGpJakZwMl93ZWRCeGpR?oc=5",
