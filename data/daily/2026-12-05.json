@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T11:08:35.803802+00:00",
+  "stats": {
+    "collected": 481,
+    "after_topic_gate": 32,
+    "unique": 16,
+    "new_since_last_run": 6,
+    "relevant": 1,
+    "high_priority": 0,
+    "opportunities": 0,
+    "source_errors": [],
+    "source_notes": [
+      "google_news: query 'recycled LDPE India': no results in the collection window",
+      "google_news: query 'plastic recycling Udupi': no results in the collection window",
+      "google_news: query 'plastic recycling tender India': no results in the collection window",
+      "google_news: query 'plastic waste tender Karnataka': no results in the collection window",
+      "government: MoEFCC: no plastics-related links on the page today",
+      "url resolution: 0 of 4 aggregator links resolved to the publisher's own address",
+      "url resolution: landed on news.google.com, 594181 bytes, 57 links, markers: canonical, c-wiz",
+      "url resolution: landed on news.google.com, 597599 bytes, 57 links, markers: canonical, c-wiz",
+      "url resolution: landed on news.google.com, 597171 bytes, 57 links, markers: canonical, c-wiz"
+    ],
+    "sources_ok": [
+      "google_news (341 items)",
+      "rss (140 items)",
+      "government (0 items)"
+    ]
+  },
+  "articles": [
+    {
+      "title": "Bengaluru tightens single-use plastic enforcement - urbanacres.in",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA3Undyc3R1OFY4SkNaM2hYSFZTNG01S1Vlbl9WQmxoSVJUdFY1MUtkQ1o4RGI1RHpTeUZhdTYyLUNZSkROcV9lS3Yxd0N3NjYtX0NnWERSRWpwczZlN25jWTVmcWktcDJlTE93ZGpJakZwMl93ZWRCeGpR?oc=5",
+      "source": "urbanacres.in",
+      "published_at": "2026-12-05T08:52:05+00:00",
+      "description": "Bengaluru tightens single-use plastic enforcement urbanacres.in",
+      "location": [
+        "Bengaluru"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 5,
+      "score_reasons": [
+        "Core topic: plastic recycling",
+        "Bengaluru"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "14c65e2dfec116d1",
+      "normalized_title": "bengaluru tightens single use plastic enforcement",
+      "origin": "google_news:plastic recycling Bengaluru",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
+    {
+      "title": "India: PET shipments to EU fall 29% y-o-y in Jan-Sep'26 as recycled-content rules limit access for Asian material - BigMint",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNmdUMm1RbnV0d1V5dUZzVlpsNDluS2t5b3VIS3EzNmlTMGtLTW9uMXdFRnM2dTNva0dOWTBhemtDYUdoRzJaV0tzZkJraVFIUjNFV2U1eXgzeTI0VmVlajJrUktEekx0UVpCNElhMDZyNU1Yd0NseUdaYUwyTnNJckE0aG45YzhMTEhtVUhmTjc2dEtDMjU1bnlrWXdobm9lUnFac3pJdnRSdlIxVUNieDVwQTZxVHR3cy1FVUViNEtYLWNZUU1GZkxZU09JZm9MenJja1VCb0J6YnlOZ1dlc3FTZFFOUm9oUXRUMQ?oc=5",
+      "source": "BigMint",
+      "published_at": "2026-12-04T14:31:31+00:00",
+      "description": "India: PET shipments to EU fall 29% y-o-y in Jan-Sep'26 as recycled-content rules limit access for Asian material BigMint",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "REGULATION"
+      ],
+      "keywords": [
+        "pet",
+        "recycled content"
+      ],
+      "relevance_score": 3,
+      "score_reasons": [
+        "FMCG / packaging / automotive recycled-content demand"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "79e01753371236cb",
+      "normalized_title": "india pet shipments eu fall 29 y o y jan sep 26 recycled content rules limit access asian material",
+      "origin": "google_news:recycled PP India",
+      "duplicate_of": null,
+      "duplicate_count": 1,
+      "ai_summary": ""
+    },
+    {
+      "title": "Bengaluru: Zepto outlet in HSR Layout fined Rs 1 lakh for using banned plastic bags - Deccan Herald",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWkc2bTRzNVdWYmhhcU90X1BXbEhjZ3RTVEJmWERST1BNSm1pZjJYNjI2by1RcXZsMDFkUVEzOHdzb2xiR3NyVFppT0EtYXBoTjEtZzRJZmJmWk0yRFM4Nm5BcmhkNXM1VTJrYXNUQXFBSWZpUlN4elVsMWdQSDJRdnBrNnNWZkRRTlRZbDR3ODg0QV9EaHJpYXZvel9EOVlPNkVINGE2VlBLZU9zNFNQc25jT3JWR1hsMVdFWEUyVFdmWl9PQTFKZ0tVaVlOaUo0SVowbjVmNE1USTZFZkE?oc=5",
+      "source": "Deccan Herald",
+      "published_at": "2026-12-05T08:41:04+00:00",
+      "description": "Bengaluru: Zepto outlet in HSR Layout fined Rs 1 lakh for using banned plastic bags Deccan Herald",
+      "location": [
+        "Bengaluru"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 2,
+      "score_reasons": [
+        "Bengaluru"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "96153b85d42800e2",
+      "normalized_title": "bengaluru zepto outlet hsr layout fined rs 1 lakh using banned plastic bags",
+      "origin": "google_news:Plastic Waste Management Rules",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
+    {
+      "title": "Plastic Notes Coming to India! RBI Confirms Polymer Banknotes from April 2027 - Telangana Tribune",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNkl6dEUzdG9xWC1XU1FKb3hTcjd2UU51aGs4ellEenpna1JSYWh2NGpOblJlTmttbWFZNWQ3aHZFWHZmY3dtNi10UVJQWFVSajhVLVppNUI0WWdKSXJJLUVXWUg2bnRPRGc5dk9Zd09YYVp3aW5JWTRNOV9zY0lxQzBKUjdNcGdzc2xHdE9FZjhvQnRvWDB5QWFXRzVkemlsOGhzbDYxd3NYMDRtazlv?oc=5",
+      "source": "Telangana Tribune",
+      "published_at": "2026-12-05T07:41:48+00:00",
+      "description": "Plastic Notes Coming to India! RBI Confirms Polymer Banknotes from April 2027 Telangana Tribune",
+      "location": [
+        "Telangana"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 2,
+      "score_reasons": [
+        "Nearby southern / western states"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "87fd56fef443b1e7",
+      "normalized_title": "plastic notes coming india rbi confirms polymer banknotes april 2027",
+      "origin": "google_news:plastic scrap India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
+    {
+      "title": "Black Mass Ban Exposes The Fault Lines In India's Battery Recycling Economics - BW Businessworld",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOUxaZU9PSlRnVkdTOWI0NVZCZTdDQjA5UXU0UmZrYk1NUlFsTTk0d1M4QUlBY2JBMTBEaDJNTllOcWlEak5HS0M4YVNUMnBxb3oxaVVVaTRCMjRROEwyMTctVmlNTWQ3RlZJUmhBWmdVekRGUGF3dl9sUDhTd09tN1NxQl84anBkR1JNX0hhbnpvaWx2WVFtYndfbmFxN2JFWGhZcW9LWWIwUExwcTdudUhnRFRIQ05uOE1IV3N3?oc=5",
+      "source": "BW Businessworld",
+      "published_at": "2026-12-05T10:04:28+00:00",
+      "description": "Black Mass Ban Exposes The Fault Lines In India's Battery Recycling Economics BW Businessworld",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "REGULATION"
+      ],
+      "keywords": [],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "a03ed340509e13d0",
+      "normalized_title": "black mass ban exposes fault lines india s battery recycling economics",
+      "origin": "google_news:recycled polymer India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
+    {
+      "title": "In 2011, Bondi tested recycled-glass concrete road sections; the 44% glass mix reached the greatest overa - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxNWFhscWdqQjd0MEllTkx5ZGJqdktCOFVOTUk1Z1drcy11RVowTXdVRzJVdXQ2Z291SkdvM3Z4aWNhT053Y0J2aXYwQURwUDQwV3l3TDRBaXVLcnFkay16U3UzWlh0d2UtS3R2U19FLUs5ckFzd0YyVjAwM0pSNExpZGE4UEVBNHZnMTA2VDc5WFFDaF9LVXVmVGdMczBTcFlMWndKOFVJTTEzUTYwU1pmNEdaSEE4NzFTdjExZzVUcklSTDZwcEJMbGZkOG0xb0Rtd3p6UTRPVGFfMUVoNExhOUJZNmw5SkVaYnZfREVNaS1OUFYxN2NXVmttOHNDZEZIMTNHRGNfV1RadnBYOTdYMHFwNjJIZ1FqbkJRcnYydUMzZFg4WVB3cnZWNnZrRmUxVDJXMWE4MW9DRndZT3lJNmtJWDR1cWk2ZHVqLXBWVzN3cW1GYzExWjBWSFp6T25SVVI3THJySktxbXgxQmhaQmNFSVDSAfoCQVVfeXFMTldRUnpubXpzOEtBU3ItdWtEYU1MblZRcHNaeDRQYU1PMjZzdkozX1d2VTFZLVp3QkFENUJ0WEZ5cUIxM1VWb0RNM2N2NzRrQ09PS1Z2ZUxlRnp3N084VENzaTlwRjdjdUVDOHFDb091aTdsMnVYZkhDa3hISGdCTnMyS1BaMlgtMFFGcDZFZ2Q3MmVvaUlTeEFIY3htYUljOUJodWZtdVJMWHgtQmhhVTJ3TTVjMkY4Q2VFWEkxdnkyQWpEVURzdWo5RjAwaVFhNVMxd28xZjNDX2dKV2V2TjRGQkw2MTZzdzE2QzloX3FEbUFCTUgyQWZvVGxsa1RZNnBMNWVDeV9ROERrZFE1ZU8ySk9vMEo0cW9wVHd2bEZxbDJ3d3VwZlRLZHlXb0NaQVhjNWY0cGhDeTNPM211cXhkZ0N4d3pKY3RNT2x6cHVsWmlxRFpBcVBRbURfR1gzeVdsUVpsalFWOUpNZ09FYmdoX0VVc2lIVld3?oc=5",
+      "source": "The Times of India",
+      "published_at": "2026-12-04T17:20:00+00:00",
+      "description": "In 2011, Bondi tested recycled-glass concrete road sections; the 44% glass mix reached the greatest overa The Times of India",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "3ecc25b2391c166a",
+      "normalized_title": "2011 bondi tested recycled glass concrete road sections 44 glass mix reached greatest overa",
+      "origin": "google_news:plastic recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    }
+  ]
+}
