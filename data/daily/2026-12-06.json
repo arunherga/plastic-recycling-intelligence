@@ -1,11 +1,11 @@
 {
   "date": "2026-12-06",
-  "generated_at": "2026-12-06T10:50:54.931589+00:00",
+  "generated_at": "2026-12-06T15:34:14.062024+00:00",
   "stats": {
-    "collected": 492,
+    "collected": 482,
     "after_topic_gate": 34,
-    "unique": 18,
-    "new_since_last_run": 2,
+    "unique": 3,
+    "new_since_last_run": 1,
     "relevant": 0,
     "high_priority": 0,
     "opportunities": 0,
@@ -20,16 +20,39 @@
       "google_news: query 'plastic waste tender Karnataka': no results in the collection window",
       "rss: Packaging South Asia: feed discovery failed (HTTP request failed for https://packagingsouthasia.com/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/)",
       "government: MoEFCC: no plastics-related links on the page today",
-      "url resolution: 0 of 1 aggregator links resolved to the publisher's own address",
-      "url resolution: landed on news.google.com, 605675 bytes, 57 links, markers: canonical, c-wiz"
+      "merged 2 article(s) already reported earlier today; a re-run adds to the day's report rather than replacing it"
     ],
     "sources_ok": [
-      "google_news (362 items)",
+      "google_news (352 items)",
       "rss (130 items)",
       "government (0 items)"
     ]
   },
   "articles": [
+    {
+      "title": "CIPET, IIT Jammu sign MoU for polymer research, sustainable plastics, and skill training - Indian Chemical News",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZDNIazBfRGVadU5YZldObmNyUTdBZDJPNm0xamplMG9rR1FRY2dKVklOcUhiUGUwN2xUc2JVMkNxMFVIeEdPLXBPYTRLWlRmNXFKNmxaVm1MYm9MNm8tMy0xdUhzNERZekdYUlg5SUM2cHUtZUljRWh5LUpZbU1EMnNsZFFCQ2tObWxUNk1QYWViS3BwU3k4cy02bVVMbFA1T1dZSlFXblluRVNWc1g1dHRSUnV0WVdEdGtPNVhjYmVsejFBM2UwRdIBzwFBVV95cUxPbkFfNzB5b2lKLWsxRld1VkVUQWI5YW51d05DSW90RDkwYkc3dTlSa3Rsa296dm13T2stelpVZHFtTzBLYXFWWldvMW5kODB4UU00aHZWMlBxSUxCSGtPZzlZOGZWLVhsSEhJR0RtQkozRlZ2QzFLLVYyU0xTbllXQ3lmUjB6VDJZeDVpVHpRd2MxVzdDbEZGNnVZSkVCWktEOFBFQjBQSE5wNHlFd3FiV3hRa1hVRFhNM1MwTEwwMFRqY1BMdThOaS0yV2VuMnM?oc=5",
+      "source": "Indian Chemical News",
+      "published_at": "2026-12-06T05:17:11+00:00",
+      "description": "CIPET, IIT Jammu sign MoU for polymer research, sustainable plastics, and skill training Indian Chemical News",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "COMPANY_NEWS"
+      ],
+      "keywords": [],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "92d539f44b3c6b2f",
+      "normalized_title": "cipet iit jammu sign mou polymer research sustainable plastics skill training",
+      "origin": "google_news:recycled polymer India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
     {
       "title": "Mumbai Brothers Chinu And Samir Kwatra Win International BRICS Entrepreneurship Award For Innovative Plastic - Free Press Journal",
       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQbDlaSzM5N2VLWmVPTldGdXUyeDRZc21Ed3l6LXhwUjhSNFYxSGxuWjhuMTJxREdYSkhIanBRSHlYWGRCZEMydTdSMk45eFIzUDc4RFZGZm9TYWd5RkphckNLSE41aVF6OEdfc1NEdWhXbWtjN1pJdy1rS2dyam9hWlVvNWZIak1QZXFNcF9iV2RfRVduZGtHeTl3MW5qNXFOaE5hNUt3MkVYN0JZUlNDVHJYZUo5OWVpQ1dhdmtiR2pPTWtsVS1Ib1lxX3ViOXNBd1ljWm5NbUpZOVJ5cGhGbDNMSWdaZTE2Rkh1ZnVMVml6S2FZaWxTdzV1d3V5Z9IB_gFBVV95cUxQbDlaSzM5N2VLWmVPTldGdXUyeDRZc21Ed3l6LXhwUjhSNFYxSGxuWjhuMTJxREdYSkhIanBRSHlYWGRCZEMydTdSMk45eFIzUDc4RFZGZm9TYWd5RkphckNLSE41aVF6OEdfc1NEdWhXbWtjN1pJdy1rS2dyam9hWlVvNWZIak1QZXFNcF9iV2RfRVduZGtHeTl3MW5qNXFOaE5hNUt3MkVYN0JZUlNDVHJYZUo5OWVpQ1dhdmtiR2pPTWtsVS1Ib1lxX3ViOXNBd1ljWm5NbUpZOVJ5cGhGbDNMSWdaZTE2Rkh1ZnVMVml6S2FZaWxTdzV1d3V5Zw?oc=5",
