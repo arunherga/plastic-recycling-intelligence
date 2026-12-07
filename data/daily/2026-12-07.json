@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T12:03:42.389639+00:00",
+  "stats": {
+    "collected": 491,
+    "after_topic_gate": 38,
+    "unique": 21,
+    "new_since_last_run": 3,
+    "relevant": 1,
+    "high_priority": 0,
+    "opportunities": 0,
+    "source_errors": [],
+    "source_notes": [
+      "google_news: query 'recycled LDPE India': no results in the collection window",
+      "google_news: query 'plastic recycling Udupi': no results in the collection window",
+      "google_news: query 'CPCB EPR certificate': no results in the collection window",
+      "google_news: query 'plastic recycling tender India': no results in the collection window",
+      "government: MoEFCC: no plastics-related links on the page today"
+    ],
+    "sources_ok": [
+      "google_news (351 items)",
+      "rss (140 items)",
+      "government (0 items)"
+    ]
+  },
+  "articles": [
+    {
+      "title": "Balaji Multiflex eyes pet food market at PetBridge 2026",
+      "url": "https://packagingsouthasia.com/application/balaji-multiflex-petbridge-2026",
+      "source": "Packaging South Asia",
+      "published_at": "2026-12-07T08:57:02+00:00",
+      "description": "Balaji Multiflex, a flexible packaging company best known for serving snack food brands, is exploring the pet food sector. Director Pranav Bhalara said the company made its first entry into the segment at PetBridge 2026 in Mumbai. According to Bhalara, the industry&#8217;s fast growth led him to enter this particular segment. In his view, pet [&#8230;]",
+      "location": [
+        "Maharashtra"
+      ],
+      "category": [
+        "MARKET",
+        "COMPANY_NEWS"
+      ],
+      "keywords": [
+        "pet"
+      ],
+      "relevance_score": 5,
+      "score_reasons": [
+        "Nearby southern / western states",
+        "FMCG / packaging / automotive recycled-content demand"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "574c9d86e2b78ccb",
+      "normalized_title": "balaji multiflex eyes pet food market petbridge 2026",
+      "origin": "rss:Packaging South Asia",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
+    {
+      "title": "How Colour-Coded Dustbins in India Contribute to Waste Segregation and Recycling - The Good Men Project",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYTFXb20yOUN6VG1YNk82aEhsdUpCTWlmdUlLcG1vcEtmVFlkU1gyYTNGWlNmQ3VvMkNoVEE4SWY0UG9SOS03ZnN3bENQbVlFLVhjMWkxTW5NZjJ0Xzl0eTZIcnZudmlXbGEwV2c2OG9XV2NnSTV4SWVZZU5zNDh4aFR4MDgxM055UGxTc3hySkxjNThOMmlpZFFDcENLX1ZITndmVmdxSWlxeFZmT3RHMkNIYXJZZmZMZVhOMHM5MmxtUQ?oc=5",
+      "source": "The Good Men Project",
+      "published_at": "2026-12-06T21:45:29+00:00",
+      "description": "How Colour-Coded Dustbins in India Contribute to Waste Segregation and Recycling The Good Men Project",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 1,
+      "score_reasons": [
+        "Widely reported (8 outlets)"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "2e013829c485dc18",
+      "normalized_title": "how colour coded dustbins india contribute waste segregation recycling",
+      "origin": "google_news:plastic recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 7,
+      "ai_summary": ""
+    },
+    {
+      "title": "MRAI says registration figure is growing for January 2027 event",
+      "url": "https://recyclingtoday.com/mrai-metals-materials-recycling-jaipur-india-conference-january-2027",
+      "source": "Recycling Today",
+      "published_at": "2026-12-07T04:07:00+00:00",
+      "description": "The Material Recycling Association of India says more than 1,200 people have registered for the Jan. 18-20 conference in Jaipur, India, and more than 3,000 are expected.",
+      "location": [
+        "Rajasthan"
+      ],
+      "category": [
+        "MARKET"
+      ],
+      "keywords": [],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "a6c1993df47f06b5",
+      "normalized_title": "mrai registration figure growing january 2027 event",
+      "origin": "rss:Recycling Today",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    }
+  ]
+}
