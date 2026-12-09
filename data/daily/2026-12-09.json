@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T15:27:44.882944+00:00",
+  "stats": {
+    "collected": 476,
+    "after_topic_gate": 27,
+    "unique": 17,
+    "new_since_last_run": 6,
+    "relevant": 2,
+    "high_priority": 0,
+    "opportunities": 0,
+    "source_errors": [
+      "rss: Packaging South Asia: HTTP request failed for https://packagingsouthasia.com/feed/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/feed/"
+    ],
+    "source_notes": [
+      "google_news: query 'recycled LDPE India': no results in the collection window",
+      "google_news: query 'plastic recycling Udupi': no results in the collection window",
+      "google_news: query 'MoEFCC plastic waste': no results in the collection window",
+      "google_news: query 'CPCB EPR certificate': no results in the collection window",
+      "google_news: query 'plastic recycling tender India': no results in the collection window",
+      "rss: Packaging South Asia: feed discovery failed (HTTP request failed for https://packagingsouthasia.com/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/)",
+      "government: MoEFCC: no plastics-related links on the page today",
+      "url resolution: 0 of 4 aggregator links resolved to the publisher's own address",
+      "url resolution: landed on news.google.com, 595890 bytes, 57 links, markers: canonical, c-wiz",
+      "url resolution: landed on news.google.com, 597820 bytes, 57 links, markers: canonical, c-wiz",
+      "url resolution: landed on news.google.com, 602714 bytes, 57 links, markers: canonical, c-wiz"
+    ],
+    "sources_ok": [
+      "google_news (346 items)",
+      "rss (130 items)",
+      "government (0 items)"
+    ]
+  },
+  "articles": [
+    {
+      "title": "87.3% of plastic waste in Indian Himalayan region comes from food, beverage packaging - Northeast News",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbzN2SFFCOHZJSmluZnc2Y1VFZ2p5OTJLLVJhMXBDZEdmN25maDdLa2tCUEF2NV82TFpUZF9kZnJZMVBJTU1KWWh0TldNN0FJekF0emZpa2RCS0hpMXE4U3ZkQ0tqMUxpRGJCYWxVdDN1a0xGRkhUUFZVV2ZnWVQ5MjhWNDJRdU1VTlp0NGZtYmlZd1g0cVNvdWNzVjgzNEhQNkdTLXA2Y2VrWXNTelpWekVwZXJYOC1D?oc=5",
+      "source": "Northeast News",
+      "published_at": "2026-12-09T14:37:29+00:00",
+      "description": "87.3% of plastic waste in Indian Himalayan region comes from food, beverage packaging Northeast News",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 6,
+      "score_reasons": [
+        "Core topic: plastic recycling",
+        "FMCG / packaging / automotive recycled-content demand"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "778ed96714fd9d21",
+      "normalized_title": "87 3 plastic waste indian himalayan region comes food beverage packaging",
+      "origin": "google_news:extended producer responsibility plastic India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
+    {
+      "title": "Mumbai Brothers Chinu And Samir Kwatra Win International BRICS Entrepreneurship Award For Innovative Plastic Recycling Startup - Free Press Journal",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOdjZMYzQyTnE4TUpqUGNyVEl2NFNEM1NnU3lTWDJvcWU5MlROcXNrdWx5R3VaZkR1aUVnbkdabnROR2ZYSGd1VVZIVDhjRnplZ3o0VnFPbk1HRW1DV1JZOWctcWs5RTNObnFPTTlObU4zN3dXYURPWDg4VVd3akh2UG0tWmNvcG9vTnJHb3N4d1VET2lsYVFYRE5lRlFhbDJKMFZQYnhsMHR4OE5OZkxZWk5DQ05jVXVUVGJlOFhhQW5nRFZXbjJtcTBHN3lzX2ltTHpiUzNUbmhZNEx6Wm5KQW9sNi1wcWZrNkVUNWZiT2EzQ0lGd3lkTQ?oc=5",
+      "source": "Free Press Journal",
+      "published_at": "2026-12-05T15:48:00+00:00",
+      "description": "Mumbai Brothers Chinu And Samir Kwatra Win International BRICS Entrepreneurship Award For Innovative Plastic Recycling Startup Free Press Journal",
+      "location": [
+        "Maharashtra"
+      ],
+      "category": [
+        "COMPANY_NEWS"
+      ],
+      "keywords": [],
+      "relevance_score": 5,
+      "score_reasons": [
+        "Core topic: plastic recycling",
+        "Nearby southern / western states"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "5986a8747c8107da",
+      "normalized_title": "mumbai brothers chinu samir kwatra win international brics entrepreneurship award innovative plastic recycling startup",
+      "origin": "google_news:extended producer responsibility plastic India",
+      "duplicate_of": null,
+      "duplicate_count": 1,
+      "ai_summary": ""
+    },
+    {
+      "title": "Over 76% of plastic waste in India's Himalayas non-recyclable, food packaging accounts for 87.3%: Report - Telegraph India",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNeS10TzNUMGtUVkxwamJDU045UzBEZXRkaUh5cWlyeU5BUTNrNFJ6XzFUNkhqMXlNN3I2NV80TnhLbE1mSW9PSjZEcVl3OXBzcE4yN0hEbzZLOHRnQjQ5emdYYmV2a1A1LUpJRmFRQjAyem9uTWZ4dy1pbEpsMmQ0dFk1X2xsVzdiMTAxR1hFdlB5LVFNcFdGV2RITWlqSkNuLXRkd3QxTjlLVnZ4OXEyYXFVZ2gteVBOanN1SEtmMkVlM1k5MFlCYVdLONIB0AFBVV95cUxQWFVPcTNsdlR0aHdKQjlKNnA1QThLMWF3OGt6Ymlqdk9lRHlwcnJhejNjLUVpSlMyS2ozZzZDZllvcGN1RjFuRHhwcWZaOERZS3JQRlhvblFXcnhycFdCZFBSd2VjYjViUDA2YU5XUW8yZjVmNTViaDBBSFlaUk5fMkJPVVVKLWFmLUJVZDBoQllYa3dxdGFpSTh1THJoUk95alBEdUlvTlplZ25qWjNwZ29DaVFCY21oOGloOVJEX3NWbUYySk1pem9IUEhySnZT?oc=5",
+      "source": "Telegraph India",
+      "published_at": "2026-12-09T14:08:28+00:00",
+      "description": "Over 76% of plastic waste in India's Himalayas non-recyclable, food packaging accounts for 87.3%: Report Telegraph India",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 3,
+      "score_reasons": [
+        "Core topic: plastic recycling"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "318af0efebd7ee08",
+      "normalized_title": "76 plastic waste india s himalayas non recyclable food packaging accounts 87 3 report",
+      "origin": "google_news:extended producer responsibility plastic India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
+    {
+      "title": "Bombay HC pulls up state, BMC over plastic choking drains and polluting sea, seeks concrete policy by Dec - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxOQXVnR09YaHFpbVMtc3J3YjQtdGp2aGFhbEtkV2lNODFBajd4Zy1tZVd0MklFUXNuOHhvRGRnV2l6NzQ3d3doZ2lldG4yRnpta3Qyc2JtOHBYY180UVJGbDIyZ3V6ejlORjg1N1o0MUNRR3Y4TU1iYnVMVzh3Vl9fRGZoeTNCOHY3M2x4czhoVm5NZnpYazlwT3FDdWcxWEx0dmtvMGFaWU9JUi1JS1M4dmVya0JQd1pCSHlOZ1Q1b0sydVlPS3JTb1FlR3B2c3pYeF9RVlFrcHRuN1p6MEtmbVpnVGtFUlZESEE0cW5oTEFBSkJ5QXRvNkdvMHQydzNRTUFzejZYeWhtMGw3MTZLeDFpazllTmJOT2ZySlZhckhCay1fczJtNDg0c0dPTTVUWEJmd0kzYTdrdHZHTE5aOElHbDRuUTBMM0NxMEFoRlZ4ZHRCNVZMR0FvRTdyMnFBdkxPaGdjbjZPeWlHdDVr0gH0AkFVX3lxTE5UZzN3ZmhKeVdWT3hsQU9ON1Q2bkhpb19GTUtxb0JySGJjVkF4bEktMzR3cElwZ21ZMUlpa1RSYjZVNlB6RkV6ZURMN2JfYzVlYmNIYzJmUzk5UXpON0hZbTdMVUs1LWFqbWVHTGlwWXFpZUpfS3VxMktIZXdJQ0VOWmRicm5OUG4xdkRwY2lrV2NGX0Z6WHZnZ055bjBHMTIxVE54MjE0WTFIcEREY0JlQjZMZjZKbERXcGVITVJNb1F1Ym1KNmxQckF4VlQ4M1k0bGFHdUg3R1NvaEVJcnNyNG1IM1l1MkxqbnBWVUlyWlQ2V1RERzhjLWpFOTZEeF83NjVsTkE3aHRmX0NDYm5rSHJySWhMdkNoWkVlN2wzVGtLMnRtRWtYS0gyZF8xQi1LbkprY2pwbGJLRk10WDIxSFNjNVdXblRsQlR5Z0MwejZ6YlpkYWFzc2pqa0tJZnlfLWZiZUVlc2R0amwtY1pRd3hQeA?oc=5",
+      "source": "The Times of India",
+      "published_at": "2026-12-09T02:50:00+00:00",
+      "description": "Bombay HC pulls up state, BMC over plastic choking drains and polluting sea, seeks concrete policy by Dec The Times of India",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "REGULATION"
+      ],
+      "keywords": [],
+      "relevance_score": 2,
+      "score_reasons": [
+        "Major regulatory change"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "0101d2b528a6c94f",
+      "normalized_title": "bombay hc pulls state bmc plastic choking drains polluting sea seeks concrete policy dec",
+      "origin": "google_news:Plastic Waste Management Rules",
+      "duplicate_of": null,
+      "duplicate_count": 1,
+      "ai_summary": ""
+    },
+    {
+      "title": "| India's PC yarn gains on cost pressure; polyester yarn slips - Fibre2Fashion",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSjJzdUdNNFFCWHNOdDlRR3NROEV3d0MwLXRibEZKM29mVnFGOW82WTJDU0pVQVhOLWpxSk9oOGhPcVJlUUJxRmxrT0w4VmMzSW1KMWxLNU1UT2w0Zk4xbGZfWURHaTdoa2REQ09iNjM5YzRlMHBvUXdJMnV2STBsUFZJWERSd1BTUjBqYnVkaTl6QWhUd1FBTnREUXBDbEVYZnhFcnJtNGtGQmE2X0lVaUQtcWtFQmhfTkplS2U4TV9ZX2JQdlFlUTVR?oc=5",
+      "source": "Fibre2Fashion",
+      "published_at": "2026-12-09T10:49:28+00:00",
+      "description": "| India's PC yarn gains on cost pressure; polyester yarn slips Fibre2Fashion",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "f9780bf2ef8575a4",
+      "normalized_title": "india s pc yarn gains cost pressure polyester yarn slips",
+      "origin": "google_news:recycled PET India",
+      "duplicate_of": null,
+      "duplicate_count": 1,
+      "ai_summary": ""
+    },
+    {
+      "title": "Beyond ODOP: India's Recycling Towns Are An Industrial Asset Hiding In Plain Sight - Swarajya",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNEl3b3l1Z2JzQll2ODNBVVh4NEM0VG1HbFBzSUFOWEZ5aUxQRW5JeTlCUVBfbGI3NlZtVVl3QzBJUEZYT0JtMjlPSmVSOHRLcGNJVFZWOUctMG1faWJGMUlGNzlTX0NGMFJpTzlYZjg1THFadXJQeUplU0FhM2thRHN5M3UtcDdFZVdHcXE3VExNUU1XSmdMUjdRdWNOLUF0bW9UQjNzcjBrcU82ZmotaE9n0gHCAUFVX3lxTE9FN2laRGNuaXRVRkNkSmp1TXNTWDZ6eVdQRTJSLW1XbFVUck8xNXdSd2YycmYyODFJaFpjSUIyZTgtZHBYcDNEWnFtTzRCdTc1MEhONXkycVY2Y0diYUU0cmprSkNJYlpqcEw2TERMYnlpSUxESVZlNnZEOXZrWDNacDdibGd6dzZtakxpb1FGS1M0bmhqYndUUmxkOWRJdE9NQjJTYzBhRWdXQUJKWkJmYjZrNHpJN0l2TEJ5MnBBczFB?oc=5",
+      "source": "Swarajya",
+      "published_at": "2026-12-05T08:45:18+00:00",
+      "description": "Beyond ODOP: India's Recycling Towns Are An Industrial Asset Hiding In Plain Sight Swarajya",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "1a700903cf9172f5",
+      "normalized_title": "beyond odop india s recycling towns industrial asset hiding plain sight",
+      "origin": "google_news:plastic recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    }
+  ]
+}
