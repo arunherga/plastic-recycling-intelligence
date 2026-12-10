@@ -1,0 +1,214 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T17:15:45.447215+00:00",
+  "stats": {
+    "collected": 510,
+    "after_topic_gate": 38,
+    "unique": 20,
+    "new_since_last_run": 7,
+    "relevant": 0,
+    "high_priority": 0,
+    "opportunities": 0,
+    "source_errors": [],
+    "source_notes": [
+      "google_news: query 'recycled LDPE India': no results in the collection window",
+      "google_news: query 'plastic recycling Udupi': no results in the collection window",
+      "google_news: query 'MoEFCC plastic waste': no results in the collection window",
+      "google_news: query 'CPCB EPR certificate': no results in the collection window",
+      "google_news: query 'plastic recycling tender India': no results in the collection window",
+      "government: MoEFCC: no plastics-related links on the page today",
+      "url resolution: 0 of 4 aggregator links resolved to the publisher's own address",
+      "url resolution: landed on news.google.com, 593887 bytes, 57 links, markers: canonical, c-wiz",
+      "url resolution: landed on news.google.com, 601810 bytes, 57 links, markers: canonical, c-wiz",
+      "url resolution: landed on news.google.com, 597925 bytes, 57 links, markers: canonical, c-wiz"
+    ],
+    "sources_ok": [
+      "google_news (370 items)",
+      "rss (140 items)",
+      "government (0 items)"
+    ]
+  },
+  "articles": [
+    {
+      "title": "Indian Oil Corporation Limited (IOCL) announced Special Incentive scheme for Polypropylene (PP) and Flexi APP customers for December 2026 - Polymerupdate",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94MzZidXFmUW9MM2dlUFhicW1HV0Z0ZWdIeGZsUklpU0FjTS1VZC1UQ2pEeFRaV3o4WDhLb2hfSUhpZUtBMW5jRlJZeDAwYmwzMFBRV2h2UFgtUWliTHhTa212UDBKUFpqTmtnOA?oc=5",
+      "source": "Polymerupdate",
+      "published_at": "2026-12-10T12:37:17+00:00",
+      "description": "Indian Oil Corporation Limited (IOCL) announced Special Incentive scheme for Polypropylene (PP) and Flexi APP customers for December 2026 Polymerupdate",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "COMPANY_NEWS"
+      ],
+      "keywords": [
+        "pp",
+        "polypropylene"
+      ],
+      "relevance_score": 3,
+      "score_reasons": [
+        "Target polymers (HDPE / PP / LDPE / PET)"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "3964b0bd7f0d6210",
+      "normalized_title": "indian oil corporation limited iocl announced special incentive scheme polypropylene pp flexi app customers december 2026",
+      "origin": "google_news:recycled PP India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
+    {
+      "title": "Delhi approves deposit refund scheme to promote packaging waste recycling - CNBC TV18",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWC1LZXU0TG1rcmRVSkpyODBVOFZGbEYySURiUFNMWDZqSC1WR084MlRxdGItYUxPcHNpenB6LThveTJKeDNzUjlKLXYyeWZ4NTNVbXNiek03VXFNeW13Mkx5VERtNFFId1R4UjgtWUNRbE1qR3F0ejhpVVFEY2MwbTUyUk9yYm44MU45UGdBd2l1SERHajRKWW4waGpIUGhZMVBhNjczV1FRYzZlYUh5XzJYdFlXSTZR0gG-AUFVX3lxTE54VVFfcnhMcUg1WFljTTcwdlpJSHExY01GV3ZpcHBlNXFWUGM4UEJGWVZpRVhNbHMzamM1eEMxWUJNQnpoZkQ2dkhZelQzZHBvQ0xqQ19fSENIeEp0aXdCcjVCR1hTTXVyVU1MQi1fdldDdk5JYy12VjdFbzJ0SF9kMFpfcW5fWS1KTGVMclJ1Z0l6X3FBZ0h1aFAwQnhCaENUZ1ZYb3RnVzF3eE55dkxrWXZCaFBVaHgySUpZN2c?oc=5",
+      "source": "CNBC TV18",
+      "published_at": "2026-12-10T02:04:49+00:00",
+      "description": "Delhi approves deposit refund scheme to promote packaging waste recycling CNBC TV18",
+      "location": [
+        "Delhi NCR"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 3,
+      "score_reasons": [
+        "Core topic: plastic recycling"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "fbd15eb4bc3dbf9b",
+      "normalized_title": "delhi approves deposit refund scheme promote packaging waste recycling",
+      "origin": "google_news:plastic recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 1,
+      "ai_summary": ""
+    },
+    {
+      "title": "Food packaging forms 87.3% of plastic waste in Indian Himalayas: Report - Dailyhunt",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQcW55TkRMaUhjd0hxcnRzRFRuMmc0ZnVWa1g0U2h6VjFuV3hkVFloRW9odUVqSkdreFR3S0wzbWRTUHdPRWdGdV9wU3RvR1c0cFZiZHpadFJhYklFUlpVMHJjTTdxVVdFYVFWRXQ0cXZmY2ZSZFd6SnFab2NVTlpGMEVZaFgxX2VBT0lRYTE4TzlPaTd0bTFfNkZOa2VUSGY5OHBackVhOEZfYnpwOTBBRmtES0VjNklldno5YjVHSzRrLUFSbFRuaTIzTkxXTVJBdFhiSUNySW1QdlRockp1TENDOEdTU0NLVUhMZXRNTnpfdm8?oc=5",
+      "source": "Dailyhunt",
+      "published_at": "2026-12-10T01:00:50+00:00",
+      "description": "Food packaging forms 87.3% of plastic waste in Indian Himalayas: Report Dailyhunt",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 3,
+      "score_reasons": [
+        "Core topic: plastic recycling"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "9ac87a08d25c9cd8",
+      "normalized_title": "food packaging forms 87 3 plastic waste indian himalayas report",
+      "origin": "google_news:extended producer responsibility plastic India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
+    {
+      "title": "Filatex India invests ₹690 crore in polyester chemicals and textile-to-textile recycling - ET Chemicals",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWWpucmtjY1lSVTdIWEdWOW43OFJZQzRQUFF0ZnVLdlJEbnpTd0hQNWRheU5rWE0wRWhqRW9ZbjdsdDQ4cjV5Xzhkb0hyM2EtN3Y0Xzh1MXNFZ2ZfVzhGVHNvaVAxdFBTQzRHOXhOdlpibFZ1T0p0d2plMG5JbkNSUXNWVlgtZS1yQUMxdEhKbGNpNGItMmg2Wi1Tb3RJVzY3SmhFdmtJWm4zNGNqREVNUTJJdTBWbGJDLWdLS1lZVXdUN1pVSDdxMlpTaHNBQVRYdncyWHozR2pqdS1mNEJNVHpoUS15bG8wZUc3RUZXMWxoNzZuRC13WFQ3TzRvd9IBgwJBVV95cUxNSi1jWTJxRDFkcXJnclMtRUM1Y1Vxb2l0elZ3cUZpeTBBaWNCR0JTbGxKR25NbHNiQThfUkN6ejJqc0p4bnBxVHQ0Qmc1dUNidjNkZTBBQUZlaUZsRjVwMHJtQVJiWmJBc295QXA5enpYNGN4RGdvZ01RbkJmdmJUSEF1OU1CMVpmN3hnSExqWEFlc01zNnJZMjBKRlFkMmtlU2s5UzZHNjM2c19KVlhTTS1Nd1BYTS1NaGM2VDhkX3lDeG1NUWlqU0JhM3JPczFQUERNT0NKYW9Ca19nQTRLbXBPaldMVWlObG95YlZSdWhrSXM4cXVPaXJ0SWxpblpFNEJj?oc=5",
+      "source": "ET Chemicals",
+      "published_at": "2026-12-10T01:19:58+00:00",
+      "description": "Filatex India invests ₹690 crore in polyester chemicals and textile-to-textile recycling ET Chemicals",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "INVESTMENT"
+      ],
+      "keywords": [],
+      "relevance_score": 2,
+      "score_reasons": [
+        "Investment / funding / acquisition"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "f93b04749237d7c5",
+      "normalized_title": "filatex india invests 690 crore polyester chemicals textile textile recycling",
+      "origin": "google_news:recycled PP India",
+      "duplicate_of": null,
+      "duplicate_count": 2,
+      "ai_summary": ""
+    },
+    {
+      "title": "Delhi Cabinet clears refund scheme for returning plastic - The Pioneer",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNemNtTVdpYS12aHhYeXhxMExlS1M0UUFYbm94X1BtbnQ2cEktMFI2VHQzdWRPMVJLYU5aWWNnSzFGNks2Rm1JaDB6d2ZSNGhvQXVQcWlOYmNDNURDampGaVJJSm9Xc3VhS1M0eWlRTTVJSWRaWnREdERsMEp0M3FFVWlYTWc0V1B1QjZFVTZhbUXSAZ4BQVVfeXFMTXRFSVd2SXhfLXVTTHp4dDIyaFNLU3I0VFgwbXBfV3I5dmloNHk4TVZPRmJPemZJblJYS0J3OFE0QWtJLVRubDFIc2hWQmpzd1dLTmxUS0V6NGx3eWRsZVc3dlJ6SktkeEhWSlNGUzNabzY3aXZfa3JPb0RsUzJDSDVXYUJ4bmc1S0lyN3JGUzZrWnN0Q3Z3ZktKVUlvOVE?oc=5",
+      "source": "The Pioneer",
+      "published_at": "2026-12-10T03:53:18+00:00",
+      "description": "Delhi Cabinet clears refund scheme for returning plastic The Pioneer",
+      "location": [
+        "Delhi NCR"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "44dfbb8583148ddc",
+      "normalized_title": "delhi cabinet clears refund scheme returning plastic",
+      "origin": "google_news:plastic recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 1,
+      "ai_summary": ""
+    },
+    {
+      "title": "Delhi Cabinet approves deposit refund on return of plastic material - The New Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPa3picHdkTFQwU0U2dXVGSFZkZEZkOHhfaXRwZmx3RTZJMVA5TzhWeEhjaENYbUcwZ2Q4dDcyUU1hTTdqUGlnbzM0eGoxaE1ySVB1eFVVNzJ5S2VEc2o2LUpSdTBJMEZLSlZBd2cyR0t0NjJTTF9qZ3UydG4tX0tQdGdZaXVXRlBMajV3Y1NEWlVrS29Md0tMaFZGWTlKbGFrZzU1Q2VvU0lpbExwOGlyRjRJVDRzcExZeTRwRWVfZ1J0b1HSAdABQVVfeXFMT01hLVVyczhEekdfYkZHZ1lJdmtRa1dRS0p6VVRKbFpqQWFuMGhxZVl1U2lYbmJ4dXFtaGMxQ2dmMUp2dkNXLWxxUS1yLTZfeWpoWG81SWR0UHZ0RXBhcDQtcnNGNUtkVVRvbFExSnNaU3R2dThUUWl3OGJod3ZBSWNsZ1czZU5fR2x3M3FnZHdnNmFXTkFDUlFybnJqTjFoYnFuYUhvYk04T2x5SE1XTkNCNjJ2UXNTQXhjNzQ5U2Z2Ym9QeUFfZlhyeW9SR1V2cA?oc=5",
+      "source": "The New Indian Express",
+      "published_at": "2026-12-10T02:55:05+00:00",
+      "description": "Delhi Cabinet approves deposit refund on return of plastic material The New Indian Express",
+      "location": [
+        "Delhi NCR"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "5dfd338db91f5b5c",
+      "normalized_title": "delhi cabinet approves deposit refund return plastic material",
+      "origin": "google_news:extended producer responsibility plastic India",
+      "duplicate_of": null,
+      "duplicate_count": 2,
+      "ai_summary": ""
+    },
+    {
+      "title": "Microcap to Benefit From India's E-Waste Boom: 31,200 MT Recycling Capacity, Lithium-Ion Battery Exposure And More - Trade Brains",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPOEctMW1od0RvUms0ZU83VkRTbmJwU2FnUVVqamc2Yzd5SGIyN2c0MEhWaWhoUWZ3QnRvcTNnX2hYUi1ON3JPcDVUaWpLUHEyZGtpTUZkbXhocXFpVDRjdEQ4ZU9STndXUEFZMEFuYUg1bUtMck5uOEhNQnliOTZTZjFFR0RMYTVNT2NuMnRZNHRYS3otSFhMY0dXVzZDSFMzMEZUbENIMUtDeDlEV2hPRllmNnNTYXo1SHBBaFd1a1NidzdaajhmWkVIajB2c054WFJzUlUzNlJINVZDcmtMYWF4N1A?oc=5",
+      "source": "Trade Brains",
+      "published_at": "2026-12-09T16:30:37+00:00",
+      "description": "Microcap to Benefit From India's E-Waste Boom: 31,200 MT Recycling Capacity, Lithium-Ion Battery Exposure And More Trade Brains",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [
+        "capacity"
+      ],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "2dcbc81f3d0dffc0",
+      "normalized_title": "microcap benefit india s e waste boom 31 200 mt recycling capacity lithium ion battery exposure more",
+      "origin": "google_news:chemical recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    }
+  ]
+}
