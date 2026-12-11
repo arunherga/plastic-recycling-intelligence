@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T18:39:30.787564+00:00",
+  "stats": {
+    "collected": 482,
+    "after_topic_gate": 44,
+    "unique": 23,
+    "new_since_last_run": 4,
+    "relevant": 1,
+    "high_priority": 0,
+    "opportunities": 0,
+    "source_errors": [
+      "rss: Packaging South Asia: HTTP request failed for https://packagingsouthasia.com/feed/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/feed/"
+    ],
+    "source_notes": [
+      "google_news: query 'recycled LDPE India': no results in the collection window",
+      "google_news: query 'plastic recycling Udupi': no results in the collection window",
+      "google_news: query 'plastic recycling Kerala': no results in the collection window",
+      "google_news: query 'CPCB plastic waste': no results in the collection window",
+      "google_news: query 'MoEFCC plastic waste': no results in the collection window",
+      "google_news: query 'CPCB EPR certificate': no results in the collection window",
+      "rss: Packaging South Asia: feed discovery failed (HTTP request failed for https://packagingsouthasia.com/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/)",
+      "government: MoEFCC: no plastics-related links on the page today",
+      "url resolution: 0 of 2 aggregator links resolved to the publisher's own address",
+      "url resolution: landed on news.google.com, 607816 bytes, 57 links, markers: canonical, c-wiz",
+      "url resolution: landed on news.google.com, 593570 bytes, 57 links, markers: canonical, c-wiz"
+    ],
+    "sources_ok": [
+      "google_news (352 items)",
+      "rss (130 items)",
+      "government (0 items)"
+    ]
+  },
+  "articles": [
+    {
+      "title": "Bisleri International and National Book Trust Promote Plastic Recycling Awareness at Mumbai Book Festival 2026 - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPY08zUkRYRXkwaDREcHk1Z0c0QXY1NFAzTEhqTFpZNnR6NUo4QkxDRG9vR0htbnZVZ1dGX09GSUxweHRNZ18tSFdyYTZ5MHR0ZFhQelk1Qm1LRHhnalo5akhYTU1xNnNYNTFDWXdYN1p2eUZ4bGE1M3hZYzBTNFpMS2FJbzltX2g2QThOcTN5STN5MXBONEtlY0tFb3huM1FqTFpMNHMzeVFPRW1WTVZNZnRVTXhPb2RqREZ2OHRZSko2QW5pdVRWMTJYTXExV0FXR3B4a2FUUF9pV1NnR1U1RlJhR2dVSUlqbTZNQl9ka1ZiSTE4al80U3E0VjNaRlo0RVVfNHRPY2pyMzgteGNOWW14QlBWd3JQTmlReWxoZGfSAaACQVVfeXFMT2NPM1JEWEV5MGg0RHB5NWdHNEF2NTRQM0xIakxaWTZ0ejVKOEJMQ0Rvb0dIbW52VWdXRl9PRklMcHh0TWdfLUhXcmE2eTB0dGRYUHpZNUJtS0R4Z2paOWpIWE1NcTZzWDUxQ1l3WDdadnlGeGxhNTN4WWMwUzRaTEthSW85bV9oNkE4TnEzeUkzeTFwTjRLZWNLRW94bjNRakxaTDRzM3lRT0VtVk1WTWZ0VU14T29kakRGdjh0WUpKNkFuaXVUVjEyWE1xMVdBV0dweGthVFBfaVdTZ0dVNUZSYUdnVUlJam02TUJfZGtWYkkxOGpfNFNxNFYzWkZaNEVVXzR0T2NqcjM4LXhjTllteEJQVndyUE5pUXlsaGRn?oc=5",
+      "source": "Business Standard",
+      "published_at": "2026-12-11T13:05:36+00:00",
+      "description": "Bisleri International and National Book Trust Promote Plastic Recycling Awareness at Mumbai Book Festival 2026 Business Standard",
+      "location": [
+        "Maharashtra"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 6,
+      "score_reasons": [
+        "Core topic: plastic recycling",
+        "Nearby southern / western states",
+        "Widely reported (7 outlets)"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "529de044b5aea99a",
+      "normalized_title": "bisleri international national book trust promote plastic recycling awareness mumbai book festival 2026",
+      "origin": "google_news:recycled PP India",
+      "duplicate_of": null,
+      "duplicate_count": 6,
+      "ai_summary": ""
+    },
+    {
+      "title": "ONGC Petro additions Limited (OPaL) announces price protection in Polyethylene (PE) in the domestic markets of India - Polymerupdate",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15ZU9ZQkhIalk3MUlkcldyY0lSWmpVbU9oYWc4bXFlcHlKWDBvUl9NdWYzdVI3NFBBRTVEMjV4M1JzUnN0ekFocXcxaDNnSzJlcEtUbTdqdGVDT2RvRmln?oc=5",
+      "source": "Polymerupdate",
+      "published_at": "2026-12-11T12:44:23+00:00",
+      "description": "ONGC Petro additions Limited (OPaL) announces price protection in Polyethylene (PE) in the domestic markets of India Polymerupdate",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "PRICE",
+        "COMPANY_NEWS"
+      ],
+      "keywords": [
+        "polyethylene"
+      ],
+      "relevance_score": 2,
+      "score_reasons": [
+        "Price / market data"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "5d39a4b92598a6f7",
+      "normalized_title": "ongc petro additions limited opal announces price protection polyethylene pe domestic markets india",
+      "origin": "google_news:recycled HDPE India",
+      "duplicate_of": null,
+      "duplicate_count": 1,
+      "ai_summary": ""
+    },
+    {
+      "title": "India joins global race to secure battery recycling feedstock - Chemical & Engineering News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaENaY0VaYmRZdXhGTFh0MEZiNXR6WF9QSWVYdkdxOFZOZ3hxMWNsR1BNWHFFMFhfaUh6NUd0T0xIRklLTGFpS1YzTW1zU1ZtSmtvSTg3Rk5LeHFqbE9vVjhvR09aWXV3eEM4WUZmUjJOMkVnb0U4MjZrX3NuVEhOeElxRnBBVmx4T2x1MmxXNkRsR0V3d2VaUmtGZw?oc=5",
+      "source": "Chemical & Engineering News",
+      "published_at": "2026-12-11T16:00:07+00:00",
+      "description": "India joins global race to secure battery recycling feedstock Chemical & Engineering News",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "beb229eb8b9223b5",
+      "normalized_title": "india joins global race secure battery recycling feedstock",
+      "origin": "google_news:plastic recycling machinery India",
+      "duplicate_of": null,
+      "duplicate_count": 1,
+      "ai_summary": ""
+    },
+    {
+      "title": "Venice's canals are famous for their beauty, but floating plastic and other waste remain a problem; now, - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxORWtPdTZYazl6dUN6aEdzLV9NV0tYN0QwT3BkOG1GN2FZYUw5LWM0eFo0SldjVlpwRE9mS3YzS1J2eTJ1VjJQN3RnZnAxcnRLU0ViNWpJbk13dk9CQ2x4RnVaZVVGYjZIMlY0SlZVUW9nNWd0ZFJzLW1tckM2Vk1VX053Rld3UGJGX1hoOEhWQTc3b3VDdUhtaG9YdEZXbm8tZ004NlNmbTlhZXdtczZSRHdhV3o2eVdzdU5rSUE2Wno2VldWMzRDTTlHaWduSUk2cVhMRG1la0U0NFBVWWlaZ0dIOWZHUmhBaXU0Y0RGTWQ0cGNCLXRKdk1UblFoNUp3RlpaS1VRSDRUTlFVSG1WWnc0RUNYV0ZUR1R0dVQyWGRZb1ZId2E4MFU2cU1OWWNpYm0taGNyTHlfOFFzeHJuVGRKekEzWHlMZ200bENneFBlSnN4bU1qSEZIZzNpWjYweXBGNW1kd3Btc1BvQ3ZvNkl5aEZjZWxC0gH-AkFVX3lxTE55X0g4Z1Z6M1RYaHpzNHlIUmMzTUNEQk14M01qbGZGeDhBYVdfcVN1X2R3ZmI3SFV2YzVycTgxUzVuWmF3UmJQMWtybml0alN3QWoyN19oTHN1T19oOVdrVDV4UlhJRmlqTmNPdTFPWkdUNDhMaElXbmIyZEJISVNjNko1WXFlUU1iTERuUjF0UUxOUm5VbFFoYzdYN0psbl9OeTk2SE9QZGMtMHBpclFHLUdXQXdSTklPZU0ydlYxU0djbFF1X0R2c0pxd3M4MVlPQ09ocVVtQmR4bzRqdC1aZEJISnNEalpILS1QLXVGNmFOSHNvSHdRTDVoN1lHRFB6aGMyM2p4a1EtR2RjT3JUUU1qMVQyY0E4VDd2ZzhuaG1zcnljYkNobENOdmxEYmVIRk9Jc1NxZ0dSbXBYZkh2UlRCWnBPZ2pqM05VbWhYNEJycWN1eFBYbU85RUtMdUVGQUtnaXZfM2c1ZzFPeDVabjd6TmRrSGRTX3RXUmc?oc=5",
+      "source": "The Times of India",
+      "published_at": "2026-12-11T09:40:00+00:00",
+      "description": "Venice's canals are famous for their beauty, but floating plastic and other waste remain a problem; now, The Times of India",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "db7f2632726f429a",
+      "normalized_title": "venice s canals famous their beauty but floating plastic other waste remain problem now",
+      "origin": "google_news:plastic waste recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    }
+  ]
+}
