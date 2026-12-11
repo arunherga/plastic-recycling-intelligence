@@ -1,11 +1,11 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T18:39:30.787564+00:00",
+  "generated_at": "2026-12-11T23:18:27.482446+00:00",
   "stats": {
-    "collected": 482,
-    "after_topic_gate": 44,
-    "unique": 23,
-    "new_since_last_run": 4,
+    "collected": 486,
+    "after_topic_gate": 45,
+    "unique": 4,
+    "new_since_last_run": 0,
     "relevant": 1,
     "high_priority": 0,
     "opportunities": 0,
@@ -21,12 +21,10 @@
       "google_news: query 'CPCB EPR certificate': no results in the collection window",
       "rss: Packaging South Asia: feed discovery failed (HTTP request failed for https://packagingsouthasia.com/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/)",
       "government: MoEFCC: no plastics-related links on the page today",
-      "url resolution: 0 of 2 aggregator links resolved to the publisher's own address",
-      "url resolution: landed on news.google.com, 607816 bytes, 57 links, markers: canonical, c-wiz",
-      "url resolution: landed on news.google.com, 593570 bytes, 57 links, markers: canonical, c-wiz"
+      "merged 4 article(s) already reported earlier today; a re-run adds to the day's report rather than replacing it"
     ],
     "sources_ok": [
-      "google_news (352 items)",
+      "google_news (356 items)",
       "rss (130 items)",
       "government (0 items)"
     ]
