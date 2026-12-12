@@ -1,11 +1,11 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-12T17:18:15.630246+00:00",
+  "generated_at": "2026-12-12T21:59:51.230210+00:00",
   "stats": {
-    "collected": 462,
-    "after_topic_gate": 47,
-    "unique": 26,
-    "new_since_last_run": 4,
+    "collected": 460,
+    "after_topic_gate": 46,
+    "unique": 4,
+    "new_since_last_run": 0,
     "relevant": 0,
     "high_priority": 0,
     "opportunities": 0,
@@ -15,17 +15,15 @@
     "source_notes": [
       "google_news: query 'recycled LDPE India': no results in the collection window",
       "google_news: query 'plastic recycling Mangalore': no results in the collection window",
-      "google_news: query 'plastic recycling Udupi': no results in the collection window",
       "google_news: query 'plastic recycling Kerala': no results in the collection window",
       "google_news: query 'MoEFCC plastic waste': no results in the collection window",
       "google_news: query 'CPCB EPR certificate': no results in the collection window",
       "rss: Packaging South Asia: feed discovery failed (HTTP request failed for https://packagingsouthasia.com/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/)",
       "government: MoEFCC: no plastics-related links on the page today",
-      "url resolution: 0 of 1 aggregator links resolved to the publisher's own address",
-      "url resolution: landed on news.google.com, 605292 bytes, 57 links, markers: canonical, c-wiz"
+      "merged 4 article(s) already reported earlier today; a re-run adds to the day's report rather than replacing it"
     ],
     "sources_ok": [
-      "google_news (332 items)",
+      "google_news (330 items)",
       "rss (130 items)",
       "government (0 items)"
     ]
