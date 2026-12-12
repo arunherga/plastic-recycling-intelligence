@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T17:18:15.630246+00:00",
+  "stats": {
+    "collected": 462,
+    "after_topic_gate": 47,
+    "unique": 26,
+    "new_since_last_run": 4,
+    "relevant": 0,
+    "high_priority": 0,
+    "opportunities": 0,
+    "source_errors": [
+      "rss: Packaging South Asia: HTTP request failed for https://packagingsouthasia.com/feed/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/feed/"
+    ],
+    "source_notes": [
+      "google_news: query 'recycled LDPE India': no results in the collection window",
+      "google_news: query 'plastic recycling Mangalore': no results in the collection window",
+      "google_news: query 'plastic recycling Udupi': no results in the collection window",
+      "google_news: query 'plastic recycling Kerala': no results in the collection window",
+      "google_news: query 'MoEFCC plastic waste': no results in the collection window",
+      "google_news: query 'CPCB EPR certificate': no results in the collection window",
+      "rss: Packaging South Asia: feed discovery failed (HTTP request failed for https://packagingsouthasia.com/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/)",
+      "government: MoEFCC: no plastics-related links on the page today",
+      "url resolution: 0 of 1 aggregator links resolved to the publisher's own address",
+      "url resolution: landed on news.google.com, 605292 bytes, 57 links, markers: canonical, c-wiz"
+    ],
+    "sources_ok": [
+      "google_news (332 items)",
+      "rss (130 items)",
+      "government (0 items)"
+    ]
+  },
+  "articles": [
+    {
+      "title": "Two Indian ship recycling facilities in Gujarat's Alang added to European Commission's approved list - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPWVBWUVZnSlFIZ0J2a3VfSUdOTmZYZTVDUVB3MHdkaTlOWnFIc2lnYlJqMzlaZ0ljQ1NZbXZwWXRZYzg3elRsUVBycUtRNFNvdHIxUjg4dnFjSnNoMUp2TjZGWkxPQjdlSUQwWnhwZ0RFdjhJRWl4NFQ3RGpwVTJOZzNiNmdRQU5DOTVoazY2ZTVoQzFWTDliWVJxeVRaR2R0dzFiYTdLQTh6N2xLQTlneG5GRWtKaUxuOXdkdkh5VDJYRVN1VGloNVZwN1A4RkE0YU9xR3kzLXpBRWVRc1pSNXdRTldTZUpiRnc5bl9KS0xJSEnSAfgBQVVfeXFMTXNjQkk0SERJcDFubGJoajdtLWhWUDlKczdvMXNWcGxFU1czSVZONUdJUm5jYkFfOTZBT2t4eGpldzVNbEhhWVQxZHNtUUVRZEVTMDE0SkFBSTdXUDFOVEVUTzV6Umo0ZU5iY29lcW5lSjFGbkxuLWl0T1liWW9UTFgyNTZhd0tVWmVDY1FORmRRR0NGZzlVcXZDTER3TnN5ZnpIMGJDclhQbDVmR3V2VWJZMWhleG5RTlBnM2JRaHVIdjROMFpSRVpfaE5NQlZ3UHBpSGRPYzFFNXM3YlpLTDFrX2RyQlBYWVhjc3IyRjEzQnRKRzlodzM?oc=5",
+      "source": "The Economic Times",
+      "published_at": "2026-12-12T08:44:17+00:00",
+      "description": "Two Indian ship recycling facilities in Gujarat's Alang added to European Commission's approved list The Economic Times",
+      "location": [
+        "Gujarat"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 3,
+      "score_reasons": [
+        "New recycling plant"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "de491fc21049840e",
+      "normalized_title": "two indian ship recycling facilities gujarat s alang added european commission s approved list",
+      "origin": "google_news:chemical recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
+    {
+      "title": "Massive fire breaks out at plastic auto parts plant in Gurugram's Manesar - India Today",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZXpNZ1ZfSnpiLVZRR3BVNGt6bElGbHJUX0pkUUk4RW9fbU45dm5tckY3Vk9HRVdTMUQxVi1qQWZTbFB2WnIzOUMtaC1PdHRxc01RU0dIRHdzUHE2LTdzM1RUV254ZWk5WWRKRlF2cDdCLWo1WjJ2a0g4NWxRVGN1Y3FOUnUtX3ZkSE5JVUlIOEh2Q2RrazBzNXA1dm5veTFNeVJoaUd2N1B2N1V4bjJ1cnFxX21aUG1hSEtxd2h6ZU05NlFmem9HVS05NHFrUdIB0wFBVV95cUxNd0FUUkYySUhnS3FuMGxMaTVGSjkxYU9MeHhQVXdVS3hkbnExWUI4Z0JxX2pUQUpxeGY4WHd5LVF6X2NVTXJZUk5LSWRTdFhPMXNEN3ppUHdMME5MVWZCRnJvTUh3dnZVZ05rb1lCcktmckNzaDl2TW1aWjZ0RGY3a3NhbVg1Vl9LdGxNUjVQOG5Mdjdrd19nZkxDdVBMMEVFREpZcHZwRWZQcGJvRlg4enRaMmxEV241RjhpV3NWUFo5bUo0RjY3dFctcmpvQVhMV2Qw?oc=5",
+      "source": "India Today",
+      "published_at": "2026-12-12T06:05:26+00:00",
+      "description": "Massive fire breaks out at plastic auto parts plant in Gurugram's Manesar India Today",
+      "location": [
+        "Delhi NCR"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [
+        "plant"
+      ],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "b9b3863029ce7890",
+      "normalized_title": "massive fire breaks out plastic auto parts plant gurugram s manesar",
+      "origin": "google_news:plastic scrap India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
+    {
+      "title": "Madurai railway division receives plastic bottle collection bins - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQT3Y4aTJ4cnNZdkR3em9IanRZWUpSLUdKODhvYm1rMWxObTdBeG5Gb2F5MGJiSy02QWZ1blh6dVVkSUxRN0lfTW5BVkl2X0hGRTVab25rZGItRm9xN2ZKNVdweDluQldJRndSZ3ZlSERPdHphX3Z6WG5OZ1REbjd6OFdmME1wY0tYMGlENUtRMlZCYnRvZFdGRGd2ZkJGMUhqX1NFb050bjhiRVJWZXpXckZ4OFZPeXl1Z1ltY0F2cEIzTHhvNUhSdUtWTFRzVXl0YjNGNTRn0gHbAUFVX3lxTE5hSjFSWWhvQ3VWVWZXN3FiWFl2RVIyY19VaW5pYl9yTFZ6OE1CanhHNWEzSlh2Qk1ERXByLUM4THhIM1JwU0xqTUptbXY2MXliU2FiNnZJc3ZiR2dxRENoeWZ3V21XanJNODRTdXdVMDVkeVJWWkFwRU9TaGt6U2pRazNCXzVZSU10MzVJcndIM0VhaF9JTDJ6Z0dFa2MyRk5NRmMwSnBBUU1tQTBIRzlGRzJMQnpWd2FZZGgyYzVVeUhLbm5yd1c1RlVfVVpHalI3Nk9Hc0RTT0Mwdw?oc=5",
+      "source": "The Times of India",
+      "published_at": "2026-12-12T00:10:00+00:00",
+      "description": "Madurai railway division receives plastic bottle collection bins The Times of India",
+      "location": [
+        "Tamil Nadu"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "066093f8d3af73c5",
+      "normalized_title": "madurai railway division receives plastic bottle collection bins",
+      "origin": "google_news:plastic waste recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
+    {
+      "title": "Delhi approves deposit refund scheme to boost recycling and cleanup - NewsBytes",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNXVuTmpvLXQxRkJtZEFiRU9EMmlFMU5yeDJ6MmdHTWRvWGJWcFhsQ0ExYVpJYVhlbWZGLXc1d1Vjdm4xZDZ5NTh1Xy1EeUE1V1VLZFZWVjJleGxuSVk2WmUxSFZWdjFtNTBWQ2RKVGdlSi1oWnpwZ2lGRUdjRUtRdXVPSGhTbTd0N3lNMHBqdmotbFN4SVdYOGdMdVU4MUJTTlF2SkN6SzZWQjJnRGpXcUdR?oc=5",
+      "source": "NewsBytes",
+      "published_at": "2026-12-11T06:31:48+00:00",
+      "description": "Delhi approves deposit refund scheme to boost recycling and cleanup NewsBytes",
+      "location": [
+        "Delhi NCR"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "059678efbe06b775",
+      "normalized_title": "delhi approves deposit refund scheme boost recycling cleanup",
+      "origin": "google_news:plastic recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    }
+  ]
+}
