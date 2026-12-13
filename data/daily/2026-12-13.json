@@ -1,11 +1,11 @@
 {
   "date": "2026-12-13",
-  "generated_at": "2026-12-13T16:38:31.712672+00:00",
+  "generated_at": "2026-12-13T21:22:15.683389+00:00",
   "stats": {
-    "collected": 463,
-    "after_topic_gate": 52,
-    "unique": 22,
-    "new_since_last_run": 2,
+    "collected": 451,
+    "after_topic_gate": 55,
+    "unique": 3,
+    "new_since_last_run": 1,
     "relevant": 1,
     "high_priority": 0,
     "opportunities": 0,
@@ -21,17 +21,39 @@
       "google_news: query 'CPCB EPR certificate': no results in the collection window",
       "rss: Packaging South Asia: feed discovery failed (HTTP request failed for https://packagingsouthasia.com/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/)",
       "government: MoEFCC: no plastics-related links on the page today",
-      "url resolution: 0 of 2 aggregator links resolved to the publisher's own address",
-      "url resolution: landed on news.google.com, 594901 bytes, 57 links, markers: canonical, c-wiz",
-      "url resolution: landed on news.google.com, 595690 bytes, 57 links, markers: canonical, c-wiz"
+      "merged 2 article(s) already reported earlier today; a re-run adds to the day's report rather than replacing it"
     ],
     "sources_ok": [
-      "google_news (333 items)",
+      "google_news (321 items)",
       "rss (130 items)",
       "government (0 items)"
     ]
   },
   "articles": [
+    {
+      "title": "More Than A Seat: At Delhi’s Purana Qila, 52 Chairs Tell Stories Of Peace, Recycling And Childhood - ETV Bharat",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRlh2RUhwU1lxNFFZbFBHVzNBQWZ1b2E5WEN6R1dONjAxNlRfWXdsRU41Mkp5YkdWNVVtdE5ZZnA4YXh6amY1S3JzeXV5ck1nRkk3MWRPVDBEVWItYVI2WnVYaXhJVXdUMHdmTThJb09aSk1XdVYtQkQ3clJMXzJ6ZDQwTHNUZVYxQVFrbHB2d1UtMlFZRUgteWZMQ2szOXfSAaQBQVVfeXFMTmtXMVh2cFBUcWRleE52RTlTTEs0VnZsSlJqc2RsckFiMTJjWjBiUjA4YlZqZ0JDYy1ZTnBvQmowZE9jM0loX0lDSXZwLVBzbk9vRnd3allySm5DeGMwRi0wRjBaLXNaYTg0NGVPVjUxSTl5aFh2QnN3WEV1WnQ2S29JS3ltd0lPTTVjcEpQdlNqOFJTcmd0SDczMVQzNkwxY1ZDSXY?oc=5",
+      "source": "ETV Bharat",
+      "published_at": "2026-12-12T01:06:19+00:00",
+      "description": "More Than A Seat: At Delhi’s Purana Qila, 52 Chairs Tell Stories Of Peace, Recycling And Childhood ETV Bharat",
+      "location": [
+        "Delhi NCR"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "16fcd1129a36262e",
+      "normalized_title": "more than seat delhi s purana qila 52 chairs tell stories peace recycling childhood",
+      "origin": "google_news:recycled PET India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
     {
       "title": "India’s Circular Economy Research Finds Gaps Beyond Recycling - Bioengineer.org",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWGk1NUQ3MGh2LVBpS1pNNWwzOUV4SWI5U2JfT1hzU0tIT2o3eUpMTnZVMHZWUFQ4Q3lxdjBLX0lPTEtGVjZUX3RrbTM4eXBMVU1ERkFtMU5UQ1NyUG1YWnM2LVlKNnlOcEJrMG5EaUpWWTVIbV94TVZWYTVteTJQS0w3WnluY2JvOTJ4Umx3?oc=5",
