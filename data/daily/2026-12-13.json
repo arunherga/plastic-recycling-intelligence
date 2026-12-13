@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T16:38:31.712672+00:00",
+  "stats": {
+    "collected": 463,
+    "after_topic_gate": 52,
+    "unique": 22,
+    "new_since_last_run": 2,
+    "relevant": 1,
+    "high_priority": 0,
+    "opportunities": 0,
+    "source_errors": [
+      "rss: Packaging South Asia: HTTP request failed for https://packagingsouthasia.com/feed/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/feed/"
+    ],
+    "source_notes": [
+      "google_news: query 'recycled LDPE India': no results in the collection window",
+      "google_news: query 'plastic recycling Mangalore': no results in the collection window",
+      "google_news: query 'plastic recycling Kerala': no results in the collection window",
+      "google_news: query 'CPCB plastic waste': no results in the collection window",
+      "google_news: query 'MoEFCC plastic waste': no results in the collection window",
+      "google_news: query 'CPCB EPR certificate': no results in the collection window",
+      "rss: Packaging South Asia: feed discovery failed (HTTP request failed for https://packagingsouthasia.com/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/)",
+      "government: MoEFCC: no plastics-related links on the page today",
+      "url resolution: 0 of 2 aggregator links resolved to the publisher's own address",
+      "url resolution: landed on news.google.com, 594901 bytes, 57 links, markers: canonical, c-wiz",
+      "url resolution: landed on news.google.com, 595690 bytes, 57 links, markers: canonical, c-wiz"
+    ],
+    "sources_ok": [
+      "google_news (333 items)",
+      "rss (130 items)",
+      "government (0 items)"
+    ]
+  },
+  "articles": [
+    {
+      "title": "India’s Circular Economy Research Finds Gaps Beyond Recycling - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWGk1NUQ3MGh2LVBpS1pNNWwzOUV4SWI5U2JfT1hzU0tIT2o3eUpMTnZVMHZWUFQ4Q3lxdjBLX0lPTEtGVjZUX3RrbTM4eXBMVU1ERkFtMU5UQ1NyUG1YWnM2LVlKNnlOcEJrMG5EaUpWWTVIbV94TVZWYTVteTJQS0w3WnluY2JvOTJ4Umx3?oc=5",
+      "source": "Bioengineer.org",
+      "published_at": "2026-12-13T01:08:42+00:00",
+      "description": "India’s Circular Economy Research Finds Gaps Beyond Recycling Bioengineer.org",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 4,
+      "score_reasons": [
+        "Core topic: plastic recycling",
+        "Widely reported (6 outlets)"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "b020245452dd4f0f",
+      "normalized_title": "india s circular economy research finds gaps beyond recycling",
+      "origin": "google_news:plastic recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 5,
+      "ai_summary": ""
+    },
+    {
+      "title": "Covestro invests in AUSELL to expand recycled plastics capacity - Manufacturing Today India",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPU1Z2bmVYQkJoR0psOHg1X21vaE40aHJBanJRWURUdGhzdm5BUlBYM3lBemtfNzRMNms1VEFnaVY2X2FaWTdYQ2xMS013ZHhVSXFOY0hnNlc2azJ4cTY5THBXTnlaM2lGa3B6WjMxeXJvcDFwa01Vc0JvYTBmRDdEcHN4LVA1dmdHQnhvMHl0WHBGNk91SkV5VlUyRVYyamt4aVJmMHBB?oc=5",
+      "source": "Manufacturing Today India",
+      "published_at": "2026-12-13T08:12:56+00:00",
+      "description": "Covestro invests in AUSELL to expand recycled plastics capacity Manufacturing Today India",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "INVESTMENT"
+      ],
+      "keywords": [
+        "capacity"
+      ],
+      "relevance_score": 3,
+      "score_reasons": [
+        "Investment / funding / acquisition",
+        "Widely reported (7 outlets)"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "a8787f9388c9e335",
+      "normalized_title": "covestro invests ausell expand recycled plastics capacity",
+      "origin": "google_news:plastic recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 6,
+      "ai_summary": ""
+    }
+  ]
+}
