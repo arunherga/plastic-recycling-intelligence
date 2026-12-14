@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T17:58:18.910532+00:00",
+  "stats": {
+    "collected": 447,
+    "after_topic_gate": 52,
+    "unique": 19,
+    "new_since_last_run": 3,
+    "relevant": 0,
+    "high_priority": 0,
+    "opportunities": 0,
+    "source_errors": [
+      "rss: Packaging South Asia: HTTP request failed for https://packagingsouthasia.com/feed/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/feed/"
+    ],
+    "source_notes": [
+      "google_news: query 'recycled LDPE India': no results in the collection window",
+      "google_news: query 'plastic recycling Mangalore': no results in the collection window",
+      "google_news: query 'MoEFCC plastic waste': no results in the collection window",
+      "google_news: query 'CPCB EPR certificate': no results in the collection window",
+      "rss: Packaging South Asia: feed discovery failed (HTTP request failed for https://packagingsouthasia.com/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/)",
+      "government: MoEFCC: no plastics-related links on the page today",
+      "url resolution: 0 of 2 aggregator links resolved to the publisher's own address",
+      "url resolution: landed on news.google.com, 597196 bytes, 57 links, markers: canonical, c-wiz",
+      "url resolution: landed on news.google.com, 595603 bytes, 57 links, markers: canonical, c-wiz"
+    ],
+    "sources_ok": [
+      "google_news (317 items)",
+      "rss (130 items)",
+      "government (0 items)"
+    ]
+  },
+  "articles": [
+    {
+      "title": "Bisleri International Brings Sustainability to Life at Manorama Hortus 2026 with 'Veera', a 8.5 Ft Recycled Plastic Bird - India's News.Net",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPcFpWV1lhcXJrNWJNZnNodWtReFFMZHc0T2Q5RU9uYUw3QTlHYVB6WlpxeXpSQjRkZ0VtZkU1LTcyRlFGb2hwR2NmYXN6RDBWSF9FQ2Q4V2N1VjVkRzlSRjRWV09iQm16RjZ0ams4Y2J6Um1NUE01VjV4YjNYNHoybzBWUVhQcURuQVNFN05kcFh5VzROVmF3Z2hHTUZEWDYwRWNwT1JBZ2p6a0Q3LUFXcGZvanFNZ1BFV0ZtUWpReURUTUFjazh6SWFPUGFaR3BRT1A4SHQ1Z29uZUgxVGp2YTdycDdGdUVsMzNJSmtsNA?oc=5",
+      "source": "India's News.Net",
+      "published_at": "2026-12-14T15:21:55+00:00",
+      "description": "Bisleri International Brings Sustainability to Life at Manorama Hortus 2026 with 'Veera', a 8.5 Ft Recycled Plastic Bird India's News.Net",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 3,
+      "score_reasons": [
+        "Core topic: plastic recycling"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "5fe049c527f6de34",
+      "normalized_title": "bisleri international brings sustainability life manorama hortus 2026 veera 8 5 ft recycled plastic bird",
+      "origin": "google_news:plastic recycling startup India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
+    {
+      "title": "Commission will add two ship recycling facilities in India to the European List - The European Sting",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMzJRUlUzTFppYk02Y3RiZF93dWQ1ZDhTQ0l5LXJtY09MclFOMFNHS2NTckp1dkxfRXNfeTJZN1UxZ0NJZWloMWw0RXE4NW1SRWFlM3lIN2hQVUVlb1VETjdORkc0Tm9FaG93S2NoLWNZamY4RlQyWGp2Yl9YSGJqMlhwdUxVQ0wxSG91aDBMeFk2d2g4aTVvUlp6eDh4ODFUYWRLRXpSbVA3bVZNazhCRlg4QWdWX3ly?oc=5",
+      "source": "The European Sting",
+      "published_at": "2026-12-14T08:59:33+00:00",
+      "description": "Commission will add two ship recycling facilities in India to the European List The European Sting",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 3,
+      "score_reasons": [
+        "New recycling plant"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "808a75ee9d44ce0e",
+      "normalized_title": "commission add two ship recycling facilities india european list",
+      "origin": "google_news:plastic recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 1,
+      "ai_summary": ""
+    },
+    {
+      "title": "A solution for India to get rid of plastic and sewage: The cement industry",
+      "url": "https://economictimes.indiatimes.com/industry/indl-goods/svs/cement/a-solution-for-india-to-get-rid-of-plastic-and-sewage-the-cement-industry/articleshow/136723010.cms",
+      "source": "Economic Times — Industry",
+      "published_at": "2026-12-14T09:49:20+00:00",
+      "description": "Turning discarded material into cement fuel offers India a dual opportunity: ease pressure on landfills and curb dependence on imported fossil fuels. Global examples and Indian cement firms show the approach works, yet adoption is held back by poor sorting, uneven fuel quality, costly transport and fragmented contracts. A sanitation coalition is advancing regional hubs, household segregation, sludge use, long-term agreements and coordinated pilot projects.",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [
+        "sorting"
+      ],
+      "relevance_score": 1,
+      "score_reasons": [
+        "Widely reported (5 outlets)"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "e7ab15312ab18ef9",
+      "normalized_title": "solution india get rid plastic sewage cement industry",
+      "origin": "rss:Economic Times — Industry",
+      "duplicate_of": null,
+      "duplicate_count": 4,
+      "ai_summary": ""
+    }
+  ]
+}
