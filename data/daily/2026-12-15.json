@@ -1,32 +1,113 @@
 {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T01:24:55.115530+00:00",
+  "generated_at": "2026-12-15T22:10:34.450545+00:00",
   "stats": {
-    "collected": 446,
-    "after_topic_gate": 46,
-    "unique": 15,
-    "new_since_last_run": 1,
-    "relevant": 0,
+    "collected": 451,
+    "after_topic_gate": 45,
+    "unique": 4,
+    "new_since_last_run": 3,
+    "relevant": 1,
     "high_priority": 0,
     "opportunities": 0,
     "source_errors": [
-      "rss: Packaging South Asia: HTTP request failed for https://packagingsouthasia.com/feed/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/feed/"
+      "rss: Packaging South Asia: HTTP request failed for https://packagingsouthasia.com/feed/: HTTPSConnectionPool(host='packagingsouthasia.com', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='packagingsouthasia.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     ],
     "source_notes": [
       "google_news: query 'recycled LDPE India': no results in the collection window",
       "google_news: query 'plastic recycling Mangalore': no results in the collection window",
       "google_news: query 'MoEFCC plastic waste': no results in the collection window",
       "google_news: query 'CPCB EPR certificate': no results in the collection window",
-      "rss: Packaging South Asia: feed discovery failed (HTTP request failed for https://packagingsouthasia.com/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/)",
-      "government: MoEFCC: no plastics-related links on the page today"
+      "rss: Packaging South Asia: feed discovery failed (HTTP request failed for https://packagingsouthasia.com/: HTTPSConnectionPool(host='packagingsouthasia.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='packagingsouthasia.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")))",
+      "government: MoEFCC: no plastics-related links on the page today",
+      "url resolution: 0 of 1 aggregator links resolved to the publisher's own address",
+      "url resolution: landed on news.google.com, 598224 bytes, 57 links, markers: canonical, c-wiz",
+      "merged 1 article(s) already reported earlier today; a re-run adds to the day's report rather than replacing it"
     ],
     "sources_ok": [
-      "google_news (316 items)",
+      "google_news (321 items)",
       "rss (130 items)",
       "government (0 items)"
     ]
   },
   "articles": [
+    {
+      "title": "Hyderabad to get Rs 1,100-crore recycling park - The Siasat Daily",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNakxaWGVFQ1BSQ0dOeEZZT3RDNzJid2kxV05Fa1BxcWxqRy1iM1Fwdm1ETUJhcElpTlN1aEJoaEhaY0tvV21waVVpdmpEYXA5WDY1Nk44UU85eUdJSml1a0pqbXNPYzFoV0FVVDR1aXlHMlhqQzRsd0lBVlZmb0JIbm4ySdIBiAFBVV95cUxQX1owZkF3ZTN6ZzNBWTNpV2toUDkxRTduaVR2eFl1UExtckI4am9YWTlwX3RYZ1VleGNfUVctV05SZFF5N09WWnlCX1NrbE1QLVEtbzhXdGxqcklxNm9MbjNCczFoMmNYZTN2dEc5REMxZmphYmxZZ1RhYXFGOHJRN0ZtN0p0R2Ji?oc=5",
+      "source": "The Siasat Daily",
+      "published_at": "2026-12-15T11:08:24+00:00",
+      "description": "Hyderabad to get Rs 1,100-crore recycling park The Siasat Daily",
+      "location": [
+        "Telangana"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 5,
+      "score_reasons": [
+        "Nearby southern / western states",
+        "Investment / funding / acquisition",
+        "Widely reported (5 outlets)"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "5e33d4bac8f28b9c",
+      "normalized_title": "hyderabad get rs 1 100 crore recycling park",
+      "origin": "google_news:plastic recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 4,
+      "ai_summary": ""
+    },
+    {
+      "title": "Alang’s EU green light: economic opportunity or toxic Pandora’s box?",
+      "url": "https://thehindu.com/business/alangs-green-nod-economic-opportunity-or-toxic-pandoras-box/article71816658.ece",
+      "source": "The Hindu — Business",
+      "published_at": "2026-12-15T06:55:36+00:00",
+      "description": "Europe’s latest green signal to two ship-recycling yards at Alang raises an uncomfortable query: Is India being offered a golden opportunity or being led into a modern-day Lakshagriha?",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "INVESTMENT"
+      ],
+      "keywords": [],
+      "relevance_score": 2,
+      "score_reasons": [
+        "Investment / funding / acquisition"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "1d448b0c5e5aa6bb",
+      "normalized_title": "alang s eu green light economic opportunity toxic pandora s box",
+      "origin": "rss:The Hindu — Business",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
+    {
+      "title": "WMW | Recycling: EU clears two Indian ship recycling yards under the EU Ship Recycling Regulation - Waste Management World",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeE9zLXpZeHdvdldxeUxweXM5bXhVM1cyci1QUkdkVXNKMDFJU002VGYyc2QydnBMam5VWXBpYXF5VUlITkhIZnVsSUk5S3hBRDA5T1VMT0xacTJRbWFqS0Q2RG9zOXYzMmNfVFp2d3IwSG5Gb01qOVoya243dnhTRUc4a2JWUkkyM18xNi13WGJ5NWhlYnljVXNPM2RZZnBsTG9ya0RHREdaUUJBZktGVDhsTkk5YXIxeF9mOUN6QTI2NlNyLUNaSw?oc=5",
+      "source": "Waste Management World",
+      "published_at": "2026-12-15T10:49:00+00:00",
+      "description": "WMW | Recycling: EU clears two Indian ship recycling yards under the EU Ship Recycling Regulation Waste Management World",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "REGULATION"
+      ],
+      "keywords": [],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "aaade8029662991e",
+      "normalized_title": "wmw recycling eu clears two indian ship recycling yards under eu ship recycling regulation",
+      "origin": "google_news:plastic waste recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
     {
       "title": "Audit of 74,000-plus plastic pieces in India's Himalayas finds over 76% can't be recycled - The Cool Down",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVHRkRERteTFKUnNvbUN1STdnMnU1T0QzYkg3ZVdidjBnZFo2NHBMRHFpRjBEZ2xqdzNuZThEWlVydnpELWZKVnQyRW02UzNuU1o3NzNja2tHTEcybkkzY2JNamV0OEF1VU1kSE11LUNvZmJMM2F5OHVzdG9tZkdERDAxRkhtLUN0NzdR?oc=5",
