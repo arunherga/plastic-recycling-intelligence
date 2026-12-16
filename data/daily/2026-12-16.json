@@ -1,30 +1,105 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T02:18:20.082400+00:00",
+  "generated_at": "2026-12-16T13:43:59.015611+00:00",
   "stats": {
-    "collected": 446,
-    "after_topic_gate": 42,
-    "unique": 13,
-    "new_since_last_run": 0,
+    "collected": 441,
+    "after_topic_gate": 27,
+    "unique": 14,
+    "new_since_last_run": 3,
     "relevant": 0,
     "high_priority": 0,
     "opportunities": 0,
     "source_errors": [
-      "rss: Packaging South Asia: HTTP request failed for https://packagingsouthasia.com/feed/: HTTPSConnectionPool(host='packagingsouthasia.com', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='packagingsouthasia.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+      "rss: Packaging South Asia: HTTP request failed for https://packagingsouthasia.com/feed/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/feed/"
     ],
     "source_notes": [
+      "google_news: query 'recycled plastic granules India': no results in the collection window",
       "google_news: query 'recycled LDPE India': no results in the collection window",
       "google_news: query 'plastic recycling Mangalore': no results in the collection window",
       "google_news: query 'MoEFCC plastic waste': no results in the collection window",
       "google_news: query 'CPCB EPR certificate': no results in the collection window",
-      "rss: Packaging South Asia: feed discovery failed (HTTP request failed for https://packagingsouthasia.com/: HTTPSConnectionPool(host='packagingsouthasia.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='packagingsouthasia.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")))",
+      "google_news: query 'plastic recycling tender India': no results in the collection window",
+      "rss: Packaging South Asia: feed discovery failed (HTTP request failed for https://packagingsouthasia.com/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/)",
       "government: MoEFCC: no plastics-related links on the page today"
     ],
     "sources_ok": [
-      "google_news (316 items)",
+      "google_news (311 items)",
       "rss (130 items)",
       "government (0 items)"
     ]
   },
-  "articles": []
+  "articles": [
+    {
+      "title": "Waste to Wealth project expands textile recycling in India - Urban Acres",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1DdG1TSkxiWXdtSmREek9oQVFjUlZyaWdFTDB4RzZ3SGJ0M0hndVA3djZVd0k3RE9lNmlYZTNpWXlXejBFMWFQdXBnUjFOLUJkdnhvZE5FRjNPUEplRDRRcTdPRmVxbGRTOC1zYjFkVmtaemV5UXBsZXdn?oc=5",
+      "source": "Urban Acres",
+      "published_at": "2026-12-16T04:12:12+00:00",
+      "description": "Waste to Wealth project expands textile recycling in India Urban Acres",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "fb590444e9e9dd9d",
+      "normalized_title": "waste wealth project expands textile recycling india",
+      "origin": "google_news:chemical recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
+    {
+      "title": "G20 declaration takes forward PM Modis Johannesburg proposal on critical minerals recycling: India - The Tribune",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNSHJXTWE3bTVYNEktVGtCX2kzbjIzblJfQWdpVHFxNGFyNlAxcEIwZ0tKRjV5alBoOHRkQkpTYnd3WjV3OGxJTGF4aFJaVmlDVi01bGxhN0FyZ1VVZmI1ckhsUXd6U1FLU0ZRWlZkM3F1NnBDR21iNF8yZTZfYlFROXB6eENZOVVSWkppcF9ydjNMeXl2SUJOV0dCbHRlN2lPSDM0WFhsZ2JhcFFpeGVpM0ZVLXZlQ0E4Z3A2Qkp0LTVJdlBjT1NxSGhYRjE2UW9ISEY5OEZGUkstNXFwRWNZcmtfNDFXSEdtci1IWnRNclo0RTJHa3hWNNIB-AFBVV95cUxNSHJXTWE3bTVYNEktVGtCX2kzbjIzblJfQWdpVHFxNGFyNlAxcEIwZ0tKRjV5alBoOHRkQkpTYnd3WjV3OGxJTGF4aFJaVmlDVi01bGxhN0FyZ1VVZmI1ckhsUXd6U1FLU0ZRWlZkM3F1NnBDR21iNF8yZTZfYlFROXB6eENZOVVSWkppcF9ydjNMeXl2SUJOV0dCbHRlN2lPSDM0WFhsZ2JhcFFpeGVpM0ZVLXZlQ0E4Z3A2Qkp0LTVJdlBjT1NxSGhYRjE2UW9ISEY5OEZGUkstNXFwRWNZcmtfNDFXSEdtci1IWnRNclo0RTJHa3hWNA?oc=5",
+      "source": "The Tribune",
+      "published_at": "2026-12-16T03:32:12+00:00",
+      "description": "G20 declaration takes forward PM Modis Johannesburg proposal on critical minerals recycling: India The Tribune",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "9681aad715981e72",
+      "normalized_title": "g20 declaration takes forward pm modis johannesburg proposal critical minerals recycling india",
+      "origin": "google_news:plastic recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 1,
+      "ai_summary": ""
+    },
+    {
+      "title": "Inside India’s largest textile recycling hub: what really happens to your donated clothes - Vogue Australia",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTGNsTUQ0U1liYXAwVkh0YS1sSTFYek1xa0FySklmcm55UUlHelM2bVlidzJrcHRaSW5lbm5qaU5aWDNUNkdvNnhBdHlUb1BPUzdfMm5oRTNXTVB5OHhhWmhZQnBFbUQyYTRDN2g2M1BCa1RIY1pqeFRiNzB3bVlWRTJwZ1dnUXhDRF9sREVhNEZRMktNS09RVHVMdkp1cUEtQUVXZXBST0R0cU9FMHZpZXN1UzJoaV9GRm9FdUFET0Qwdw?oc=5",
+      "source": "Vogue Australia",
+      "published_at": "2026-12-14T08:57:52+00:00",
+      "description": "Inside India’s largest textile recycling hub: what really happens to your donated clothes Vogue Australia",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "bce1266de49bbddb",
+      "normalized_title": "inside india s largest textile recycling hub what really happens your donated clothes",
+      "origin": "google_news:plastic recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    }
+  ]
 }
