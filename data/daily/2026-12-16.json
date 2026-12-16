@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T02:18:20.082400+00:00",
+  "stats": {
+    "collected": 446,
+    "after_topic_gate": 42,
+    "unique": 13,
+    "new_since_last_run": 0,
+    "relevant": 0,
+    "high_priority": 0,
+    "opportunities": 0,
+    "source_errors": [
+      "rss: Packaging South Asia: HTTP request failed for https://packagingsouthasia.com/feed/: HTTPSConnectionPool(host='packagingsouthasia.com', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='packagingsouthasia.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+    ],
+    "source_notes": [
+      "google_news: query 'recycled LDPE India': no results in the collection window",
+      "google_news: query 'plastic recycling Mangalore': no results in the collection window",
+      "google_news: query 'MoEFCC plastic waste': no results in the collection window",
+      "google_news: query 'CPCB EPR certificate': no results in the collection window",
+      "rss: Packaging South Asia: feed discovery failed (HTTP request failed for https://packagingsouthasia.com/: HTTPSConnectionPool(host='packagingsouthasia.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='packagingsouthasia.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")))",
+      "government: MoEFCC: no plastics-related links on the page today"
+    ],
+    "sources_ok": [
+      "google_news (316 items)",
+      "rss (130 items)",
+      "government (0 items)"
+    ]
+  },
+  "articles": []
+}
