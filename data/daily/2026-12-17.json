@@ -1,36 +1,149 @@
 {
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T08:54:14.497404+00:00",
+  "generated_at": "2026-12-17T12:53:24.014224+00:00",
   "stats": {
-    "collected": 465,
-    "after_topic_gate": 54,
-    "unique": 16,
-    "new_since_last_run": 6,
-    "relevant": 2,
+    "collected": 471,
+    "after_topic_gate": 75,
+    "unique": 10,
+    "new_since_last_run": 4,
+    "relevant": 4,
     "high_priority": 2,
     "opportunities": 0,
     "source_errors": [
-      "rss: Packaging South Asia: HTTP request failed for https://packagingsouthasia.com/feed/: HTTPSConnectionPool(host='packagingsouthasia.com', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='packagingsouthasia.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+      "rss: Packaging South Asia: HTTP request failed for https://packagingsouthasia.com/feed/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/feed/"
     ],
     "source_notes": [
       "google_news: query 'plastic recycling Mangalore': no results in the collection window",
       "google_news: query 'MoEFCC plastic waste': no results in the collection window",
       "google_news: query 'CPCB EPR certificate': no results in the collection window",
       "google_news: query 'plastic recycling tender India': no results in the collection window",
-      "rss: Packaging South Asia: feed discovery failed (HTTP request failed for https://packagingsouthasia.com/: HTTPSConnectionPool(host='packagingsouthasia.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='packagingsouthasia.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")))",
+      "rss: Packaging South Asia: feed discovery failed (HTTP request failed for https://packagingsouthasia.com/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/)",
       "government: MoEFCC: no plastics-related links on the page today",
-      "url resolution: 0 of 4 aggregator links resolved to the publisher's own address",
-      "url resolution: landed on news.google.com, 596548 bytes, 57 links, markers: canonical, c-wiz",
-      "url resolution: landed on news.google.com, 597425 bytes, 57 links, markers: canonical, c-wiz",
-      "url resolution: landed on news.google.com, 596125 bytes, 57 links, markers: canonical, c-wiz"
+      "url resolution: 0 of 3 aggregator links resolved to the publisher's own address",
+      "url resolution: landed on news.google.com, 595227 bytes, 57 links, markers: canonical, c-wiz",
+      "url resolution: landed on news.google.com, 594867 bytes, 57 links, markers: canonical, c-wiz",
+      "url resolution: landed on news.google.com, 603984 bytes, 57 links, markers: canonical, c-wiz",
+      "merged 6 article(s) already reported earlier today; a re-run adds to the day's report rather than replacing it"
     ],
     "sources_ok": [
-      "google_news (335 items)",
+      "google_news (341 items)",
       "rss (130 items)",
       "government (0 items)"
     ]
   },
   "articles": [
+    {
+      "title": "India imports Rs 140,698.03 crore PP as sacks gain surplus - Multibagg AI",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLU5PVTR6ZW1XRWdJNUxaeWhNTk9JZm90ZW1tTE16cTJqUFJ0aEdBc3UyZDVjRTduZnd1Z2dGR1lWand1SnVydzBOdXZ4R3FmeXpXSFdaU1JKbEhwZmUtZU8tMGYxeGQwbDd3LUZyeFg5ci1HbWhEZFFjdFBWY0luMmQzbzhJN0xUSGRBUmZ2RGpKTVJaamc?oc=5",
+      "source": "Multibagg AI",
+      "published_at": "2026-12-17T11:39:01+00:00",
+      "description": "India imports Rs 140,698.03 crore PP as sacks gain surplus Multibagg AI",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "MARKET"
+      ],
+      "keywords": [
+        "pp"
+      ],
+      "relevance_score": 5,
+      "score_reasons": [
+        "Target polymers (HDPE / PP / LDPE / PET)",
+        "Investment / funding / acquisition"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "bc6a0196ffca7a3c",
+      "normalized_title": "india imports rs 140 698 03 crore pp sacks gain surplus",
+      "origin": "google_news:recycled PP India",
+      "duplicate_of": null,
+      "duplicate_count": 1,
+      "ai_summary": ""
+    },
+    {
+      "title": "Waste Plastic Recycling Plant Setup in India - IMARC Group",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNW9JU19SSDN2VEp3VXF6TUVYcjBzODY2MEd6VVdWRnpYMFoyTER3ZG1MV2s5MjlreGl5c0NPTW1aVDRsYWVzaFl4Z0RJbnplY3RudnNUQzBrRTJjVjdwb1FpWHZJX3NCaDZZczhOTEF1emNxNG1ybVYzMmxKWEJBOG1zQUpjTHBD?oc=5",
+      "source": "IMARC Group",
+      "published_at": "2026-12-14T08:00:00+00:00",
+      "description": "Waste Plastic Recycling Plant Setup in India IMARC Group",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "NEW_PLANT"
+      ],
+      "keywords": [
+        "plant"
+      ],
+      "relevance_score": 4,
+      "score_reasons": [
+        "Core topic: plastic recycling",
+        "Widely reported (11 outlets)"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "ef4ca0d30f8846a6",
+      "normalized_title": "waste plastic recycling plant setup india",
+      "origin": "google_news:plastic recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 10,
+      "ai_summary": ""
+    },
+    {
+      "title": "UP pushes digital waste tracking, recycling to boost circular economy - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQOWMwdmg0RkFHSmUtYV9mZUpac1Z0YmJjbDU1R0RKVDVhRk5Na2JkZlZ5UDZYM05OZUVuWXZnV2dJX3V0RUZlRWY4WkZGckxRc1NodWd3ZElxZGtPcU0zRGhJeHRnZXFqLVdkaFgwRS1UcXNjaGZnOHdrNTFPQlFZa0tBX2ZiUldSNnNsT1ZqdDhuWHItdUlIMVpna0tINlNRYUFFT3ZFMGVZQ0xvMjFHMF8ya25lYWNBQUpYTmpyTU9PY2JaUjNjRmNnRFI4VlpNMGp2QndLclU2eU3SAeABQVVfeXFMUGxOWEJjOFdMazFnQkNDQTBoaHFkc2N2LTlYc3cxMHVvSlg2SHB2VXdhd2FzOG8xTlh0cU1NX1ZLV1hrWHUyTjM2ckw3RTItQWhTN1FiNkUyS29FNlA2SnB2OTVwcTNXaldsOE5NdHpvcWhnYi1vczJIeWRjWVhaNWlGNnFibHVISVR2MDdSYURXSGpvMkZ2cFQ0VFdKNnlkUDg4Z1R6TE8zd2o4MWJzVDZvVTV1QkFOUzlTUE1PbGROdWRGcUxEcUVFSldnQmpGM2lEdXdCTkJfTEdnV05lWTA?oc=5",
+      "source": "The Times of India",
+      "published_at": "2026-12-17T12:43:00+00:00",
+      "description": "UP pushes digital waste tracking, recycling to boost circular economy The Times of India",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 3,
+      "score_reasons": [
+        "Core topic: plastic recycling"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "f0d4bab5237732d2",
+      "normalized_title": "pushes digital waste tracking recycling boost circular economy",
+      "origin": "google_news:plastic recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 2,
+      "ai_summary": ""
+    },
+    {
+      "title": "The evolution of India’s recycling industry, from scrap trading to value-added manufacturing - Manufacturing Today India",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1UUJNTmNfSHhBblZ3TGpMQVVKNlo5QUNsc3diX3pRcEdxcWxaWVJfd3BMRDE0b0JxNEhYMVh3aWZCZUVLcFQ5T0RIaVpTVWdBV19nVzRWLVAxVDRUbjVocTRfbTlJWHdodUZkcnRIRUpRblQ3?oc=5",
+      "source": "Manufacturing Today India",
+      "published_at": "2026-12-17T09:46:58+00:00",
+      "description": "The evolution of India’s recycling industry, from scrap trading to value-added manufacturing Manufacturing Today India",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [
+        "scrap"
+      ],
+      "relevance_score": 1,
+      "score_reasons": [
+        "Widely reported (7 outlets)"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "9d32f51755533270",
+      "normalized_title": "evolution india s recycling industry scrap trading value added manufacturing",
+      "origin": "google_news:plastic recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 6,
+      "ai_summary": ""
+    },
     {
       "title": "India: rPET market softens as virgin PET spot prices slide on weaker feedstocks - BigMint",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUmx5cjZBeTl3SkpaU2x6UF9wb1VIc1ZJUnl3djFYMXpDdnB3NnVLQ1AyOVM2TVhROGkxTk9FZGthU1ZiQ0tLUXdjdFdmcDducWZCbk9jQk9VcERVbVppTUwxYngxS1o2M21MRGNfb1pvV21vdHl5V25tS2Q4c1l0c3lpLW9aOHJYMEFRS3VvcTQ3TDM0M2Z1MFJYbGVvQUNxTmNPcHZPSjhXOGdIbHByRlNPSzZyR05seFVOWmZnRXg0Zw?oc=5",
