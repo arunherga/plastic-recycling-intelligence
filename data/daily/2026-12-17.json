@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T08:54:14.497404+00:00",
+  "stats": {
+    "collected": 465,
+    "after_topic_gate": 54,
+    "unique": 16,
+    "new_since_last_run": 6,
+    "relevant": 2,
+    "high_priority": 2,
+    "opportunities": 0,
+    "source_errors": [
+      "rss: Packaging South Asia: HTTP request failed for https://packagingsouthasia.com/feed/: HTTPSConnectionPool(host='packagingsouthasia.com', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='packagingsouthasia.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+    ],
+    "source_notes": [
+      "google_news: query 'plastic recycling Mangalore': no results in the collection window",
+      "google_news: query 'MoEFCC plastic waste': no results in the collection window",
+      "google_news: query 'CPCB EPR certificate': no results in the collection window",
+      "google_news: query 'plastic recycling tender India': no results in the collection window",
+      "rss: Packaging South Asia: feed discovery failed (HTTP request failed for https://packagingsouthasia.com/: HTTPSConnectionPool(host='packagingsouthasia.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='packagingsouthasia.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")))",
+      "government: MoEFCC: no plastics-related links on the page today",
+      "url resolution: 0 of 4 aggregator links resolved to the publisher's own address",
+      "url resolution: landed on news.google.com, 596548 bytes, 57 links, markers: canonical, c-wiz",
+      "url resolution: landed on news.google.com, 597425 bytes, 57 links, markers: canonical, c-wiz",
+      "url resolution: landed on news.google.com, 596125 bytes, 57 links, markers: canonical, c-wiz"
+    ],
+    "sources_ok": [
+      "google_news (335 items)",
+      "rss (130 items)",
+      "government (0 items)"
+    ]
+  },
+  "articles": [
+    {
+      "title": "India: rPET market softens as virgin PET spot prices slide on weaker feedstocks - BigMint",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUmx5cjZBeTl3SkpaU2x6UF9wb1VIc1ZJUnl3djFYMXpDdnB3NnVLQ1AyOVM2TVhROGkxTk9FZGthU1ZiQ0tLUXdjdFdmcDducWZCbk9jQk9VcERVbVppTUwxYngxS1o2M21MRGNfb1pvV21vdHl5V25tS2Q4c1l0c3lpLW9aOHJYMEFRS3VvcTQ3TDM0M2Z1MFJYbGVvQUNxTmNPcHZPSjhXOGdIbHByRlNPSzZyR05seFVOWmZnRXg0Zw?oc=5",
+      "source": "BigMint",
+      "published_at": "2026-12-17T06:46:47+00:00",
+      "description": "India: rPET market softens as virgin PET spot prices slide on weaker feedstocks BigMint",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "PRICE",
+        "MARKET"
+      ],
+      "keywords": [
+        "pet"
+      ],
+      "relevance_score": 8,
+      "score_reasons": [
+        "Recycled granules / pellets",
+        "Target polymers (HDPE / PP / LDPE / PET)",
+        "Price / market data"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "95e96e94e49b4b84",
+      "normalized_title": "india rpet market softens virgin pet spot prices slide weaker feedstocks",
+      "origin": "google_news:recycled PET India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
+    {
+      "title": "India: rPET bottle-bale prices rise on slow scrap collection; Crude oil decline weighs on flakes, pellets - BigMint",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOR3BGcmxvVC1ZWHVwT1hnS2FZNVhaaW1ZaG5XNThicW1tWUpwOE5GZVZtejlQaGFwSmxjU1hvY3J0VG9GcllqX051eGVQRE1odTJ2allINHJZU0dOQjRSQXdNdzg4WXctaW5lU0l2cll5cFdmc0lWZGZXZnpmalVtR2U3RmNvbk5YVDBKaHRkdzcwM05jNGQ1eldxNzJkTHJRaUdkOHVXUjZqQXJiOFN1YU16YjhwUWlsQ3pScjU0LUROc3dpOUlGcktaNVAxdmQ3NXByZF9xY2ZHdFhMMVNsOGln?oc=5",
+      "source": "BigMint",
+      "published_at": "2026-12-12T12:20:44+00:00",
+      "description": "India: rPET bottle-bale prices rise on slow scrap collection; Crude oil decline weighs on flakes, pellets BigMint",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "PRICE"
+      ],
+      "keywords": [
+        "scrap"
+      ],
+      "relevance_score": 8,
+      "score_reasons": [
+        "Recycled granules / pellets",
+        "Target polymers (HDPE / PP / LDPE / PET)",
+        "Price / market data"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "6f24c8d43b0b5634",
+      "normalized_title": "india rpet bottle bale prices rise slow scrap collection crude oil decline weighs flakes pellets",
+      "origin": "google_news:recycled PET India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
+    {
+      "title": "Eriez invests in Indian operations - Recycling Today",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNS2tCOFBna0NSeVdmd2I0NUtaVkJxZ3A0SDdGcEFWTG80aW9fazZNQzFpTkVPWUt6dzdBaUtBNkN1QmpYcmVUMU84TDgxLUJiZHVvTXpGX3lnVUtoYnh5bGNBNF9sWExTY3FEVjd4bU0zOXlyenNDVWNwS2RuZk9Sb20za1h5cEI3MTRsd3diNWhSd1A4UmF4WGZJa3FhY0hmRUJkeE83amN6YlhJdngtUmRxRG4?oc=5",
+      "source": "Recycling Today",
+      "published_at": "2026-12-17T04:31:00+00:00",
+      "description": "Eriez invests in Indian operations Recycling Today",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "INVESTMENT"
+      ],
+      "keywords": [],
+      "relevance_score": 2,
+      "score_reasons": [
+        "Investment / funding / acquisition"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "66a6da941bd243bf",
+      "normalized_title": "eriez invests indian operations",
+      "origin": "google_news:plastic recycling machinery India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
+    {
+      "title": "| India's polyester yarn prices ease, cotton continues to rally - Fibre2Fashion",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaVhncHBkSXVMM1lXZzQ2MjFkQnZpUjdsUF95SkZsSXFlS0Q4SVMzQjlUZGFuYnN4a2pZOFlyVTl1ZWU1cnU2akVObVFyQnRIcnFWVkMxTU5fNmhlUXJBUlBrakNuUjRvcXFSdjdHV1JpSzdHbXpXSktRSDc5dDdLczEwQTFEek5mZE1PUDJKcFU5OXlIR1l2X3FLR2FYRzExNTRwaElZT0dENS1oMUhpNlgxZnJNWHgyNWdRUm02blZXVXBsc1laS0dEdUpjNXBVX0pLNVl2ckptRjZXQmc?oc=5",
+      "source": "Fibre2Fashion",
+      "published_at": "2026-12-16T12:52:38+00:00",
+      "description": "| India's polyester yarn prices ease, cotton continues to rally Fibre2Fashion",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "PRICE"
+      ],
+      "keywords": [],
+      "relevance_score": 2,
+      "score_reasons": [
+        "Price / market data"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "5cdcca180339e46a",
+      "normalized_title": "india s polyester yarn prices ease cotton continues rally",
+      "origin": "google_news:recycled PET India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
+    {
+      "title": "The recycling symbol makes us feel better about throwing plastic away, but is the bottle really coming ba - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNMjJ2X0NIcU9McFBfc1JSRkxialZNelZRUDJyMmVLaWhGWWlxN2MzVXM2UU9BZzM4aXVfR2FxY296MEpEdUlDR1pqbWZHV3VtV2w1NGQzT2dkeGxWMkIyT0s4U0Z5bm45WTQwbGlOTndSRFBvSGlWbGdrN3BURVg4N1Brb1J5TmZyeUYyRVVxM082MXRGWkJ3UTdvLUJoR0F5NkgybzBEb09CMXlDRW1zZnl6ZjFMTi13amthalNmdVVxamNWSlZzVHhFVE8xOG9vX1JxbTk1RFJVOGpiYUZ0bU16U2hFbUNiczJ4TE85YTBZemgtR2RCOGd5Z2ZMRGFMemJ4N0V2UTdGWDdqYlpBb081RFpVT01w0gGeAkFVX3lxTE02T3M0eWNfZnlxeXkwQUlDQ1B3S0x4VndZTURXeWtlNnRQbEcxT0N4dlZVQ2MwRFB2aUpqVmRSZG01YlZwcFViQ3l3dFg2N3cxcEhRYjREUHFrczB4X3lMV3dCMjlzWG13V1dkYTlCNXJ4S1N1ckpjZUhYQjBVdFhEd2thTlZaQzJXQ0c4SHM2Wld6N01fSl9Qb05ZbThfbC1TYjAwMmdPb2o0VzNHQmdMd3pSdVdYOTRTcmloQnRLVktFSkJBSXJvc2Exa0U0aklDR2d2blpRNVhWeWg4enBGemdTT3FIM093N1Nqc042NVA1VWlSUGstaE80ZW5uSlRuOFRabC16bnNqbEtuRzNWXzZ2THBSSno2RW5TVmc?oc=5",
+      "source": "The Times of India",
+      "published_at": "2026-12-16T18:12:00+00:00",
+      "description": "The recycling symbol makes us feel better about throwing plastic away, but is the bottle really coming ba The Times of India",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 1,
+      "score_reasons": [
+        "Widely reported (6 outlets)"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "180df1249f494627",
+      "normalized_title": "recycling symbol makes us feel better about throwing plastic away but bottle really coming ba",
+      "origin": "google_news:plastic recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 5,
+      "ai_summary": ""
+    },
+    {
+      "title": "EU nod for 2 Gujarat ship recycling yards - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTTdLUGhwdUVuanNUeDkzUGMyNUo1aXBEZzRRUm9lZUlyY0Q5dkhhLTdNQ3VyX3EtcUlsRXplUVhpQzBZb0dPRkNvWkFsbFdVQ2pCUkItUHZlMUNaYy15TlpsWDFuVHpENVZNOENrdzAxNkZ1MmlGUnBZZFVWMjVES2VFVDIzTEtmNnhtZks4LTl3ZWg3UmRjb1pzV0lnQy1TYmFlNk5kUlF1LVhDNDlPTjl2NXBtWnNFYXU5aVozbHV3aWxPYWfSAcsBQVVfeXFMTmp4NFAwYlRaSlI5V0NHMGtfaFYtc0RBSDU5ZFBGcXVJN3BUYmRXNV9vT2tIajhOcjZwODh1akFicGNabkhNcXV1c1lTTnFIQWFIeFZCcVp1Wk9obk1jS0lyTzRzT2JaTHZVNDdoVlZWd1plaWRRNVFfdXl5aXBRakRXUHM2WjNVbVltNVY2MG51QVM3ZDB2QV9qSl9xcENBTDJDUXo1aXAxcnhNYWN4QnV2aVNyc29nS3NSd3U4Z1ZuUkhkQ0xVMlhZbWM?oc=5",
+      "source": "The Times of India",
+      "published_at": "2026-12-14T01:20:00+00:00",
+      "description": "EU nod for 2 Gujarat ship recycling yards The Times of India",
+      "location": [
+        "Gujarat"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "7a641e31377cfc3f",
+      "normalized_title": "eu nod 2 gujarat ship recycling yards",
+      "origin": "google_news:plastic recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    }
+  ]
+}
