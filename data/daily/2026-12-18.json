@@ -1,11 +1,11 @@
 {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18T08:44:26.830590+00:00",
+  "generated_at": "2026-12-18T12:32:52.044212+00:00",
   "stats": {
-    "collected": 493,
-    "after_topic_gate": 117,
-    "unique": 23,
-    "new_since_last_run": 5,
+    "collected": 502,
+    "after_topic_gate": 121,
+    "unique": 6,
+    "new_since_last_run": 1,
     "relevant": 1,
     "high_priority": 1,
     "opportunities": 0,
@@ -20,18 +20,41 @@
       "google_news: query 'plastic recycling tender India': no results in the collection window",
       "rss: Packaging South Asia: feed discovery failed (HTTP request failed for https://packagingsouthasia.com/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/)",
       "government: MoEFCC: no plastics-related links on the page today",
-      "url resolution: 0 of 3 aggregator links resolved to the publisher's own address",
-      "url resolution: landed on news.google.com, 595847 bytes, 57 links, markers: canonical, c-wiz",
-      "url resolution: landed on news.google.com, 597258 bytes, 57 links, markers: canonical, c-wiz",
-      "url resolution: landed on news.google.com, 595486 bytes, 57 links, markers: canonical, c-wiz"
+      "merged 5 article(s) already reported earlier today; a re-run adds to the day's report rather than replacing it"
     ],
     "sources_ok": [
-      "google_news (363 items)",
+      "google_news (372 items)",
       "rss (130 items)",
       "government (0 items)"
     ]
   },
   "articles": [
+    {
+      "title": "India Rigid Plastic Packaging Market Size and Outlook 2035 - IMARC Group",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5feF9aLUlYU3ctT1BUR252NURVSHRaR0tNSDgtRUh4a0ZnSVBfb3ZCRy1iTFRGeUNYc0c0WXBOVGpvX0RKRU04aXNsTDc0a19oZzdBc09Tc0ZNeXAwMFozc3FGc2hIQm9fdDRxNXpfWE0?oc=5",
+      "source": "IMARC Group",
+      "published_at": "2026-12-14T08:00:00+00:00",
+      "description": "India Rigid Plastic Packaging Market Size and Outlook 2035 IMARC Group",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "MARKET"
+      ],
+      "keywords": [],
+      "relevance_score": 1,
+      "score_reasons": [
+        "Widely reported (4 outlets)"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "d4dccbd7f8b3ed3d",
+      "normalized_title": "india rigid plastic packaging market size outlook 2035",
+      "origin": "google_news:recycled PET India",
+      "duplicate_of": null,
+      "duplicate_count": 3,
+      "ai_summary": ""
+    },
     {
       "title": "Amit Shah lays foundation stone for ₹10-crore recycling plant in Bhiwani - GK Today",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeW9aWWdZbFljM2pxNk5ETVlibzB4dktRdkZyNmlvYzFiRGd1UDRQVE9LN1M4dGRnUTBxNUMySncxbGNyb0NBZlg3OS1SS3JHcGVqLXVodFh3U3EwYnFnMEwtZEw0Y3VDLUtaeVRoUllkNU5PeDdURF92UFlBcUw3Y0pSd25YdldiRFJfWlBsZHk0aUVFS2xqY29qXzRaQkx3c2VjeXVzbw?oc=5",
