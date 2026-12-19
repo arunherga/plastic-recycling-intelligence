@@ -1,25 +1,25 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-19T08:31:25.709503+00:00",
+  "generated_at": "2026-12-19T11:59:31.708860+00:00",
   "stats": {
     "collected": 502,
-    "after_topic_gate": 90,
-    "unique": 25,
-    "new_since_last_run": 7,
+    "after_topic_gate": 91,
+    "unique": 9,
+    "new_since_last_run": 2,
     "relevant": 0,
     "high_priority": 0,
     "opportunities": 0,
     "source_errors": [
-      "rss: Packaging South Asia: HTTP request failed for https://packagingsouthasia.com/feed/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/feed/"
+      "rss: Packaging South Asia: HTTP request failed for https://packagingsouthasia.com/feed/: HTTPSConnectionPool(host='packagingsouthasia.com', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='packagingsouthasia.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     ],
     "source_notes": [
       "google_news: query 'plastic recycling Mangalore': no results in the collection window",
-      "google_news: query 'plastic recycling Udupi': no results in the collection window",
       "google_news: query 'MoEFCC plastic waste': no results in the collection window",
       "google_news: query 'CPCB EPR certificate': no results in the collection window",
       "google_news: query 'plastic recycling tender India': no results in the collection window",
-      "rss: Packaging South Asia: feed discovery failed (HTTP request failed for https://packagingsouthasia.com/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/)",
-      "government: MoEFCC: no plastics-related links on the page today"
+      "rss: Packaging South Asia: feed discovery failed (HTTP request failed for https://packagingsouthasia.com/: HTTPSConnectionPool(host='packagingsouthasia.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='packagingsouthasia.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")))",
+      "government: MoEFCC: no plastics-related links on the page today",
+      "merged 7 article(s) already reported earlier today; a re-run adds to the day's report rather than replacing it"
     ],
     "sources_ok": [
       "google_news (372 items)",
@@ -28,6 +28,58 @@
     ]
   },
   "articles": [
+    {
+      "title": "Recycled Aluminium Manufacturing Plant Setup in India - IMARC Group",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTTdQUjZqTUIzRS01dXhQX2NyemNGTTlGMnJGbEhLZVJFQ3REVVd5TjFicUoxVHpYVGFYRlRnTUlqT0tqS0JyVzFXcS1nbHliVWgyZHBWOC1ySHVnRm1NNFZ5NnNPY0VzMFA2ZDNfdXFPMmdzUUpUbEMzbmVfN1VZemQzd2VyUWNQNUxEVVN4d013aTJ1?oc=5",
+      "source": "IMARC Group",
+      "published_at": "2026-12-15T08:00:00+00:00",
+      "description": "Recycled Aluminium Manufacturing Plant Setup in India IMARC Group",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [
+        "plant"
+      ],
+      "relevance_score": 1,
+      "score_reasons": [
+        "Widely reported (4 outlets)"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "7f23f71a57e8ff25",
+      "normalized_title": "recycled aluminium manufacturing plant setup india",
+      "origin": "google_news:plastic recycling plant India",
+      "duplicate_of": null,
+      "duplicate_count": 3,
+      "ai_summary": ""
+    },
+    {
+      "title": "All Around Polymer Drives India-Arab Industrial Partnerships at Bharat-Arab Business Conclave 2026 - The Tribune",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOX2ZYcUhIMWo0YjQ3bjZKZTBkRWhDOU1UQkRmeElKRkdXWlpocGRXczZhc1UzX2NVSTFObE9YZ2o4Wk12ZFJYUlFfbmFDUWdWaUp0bnZCQ1NreFM0U2RzMU9wNE1JUkduLXM2aC1seEZ2djhZbzFTX3UwZE8zVGQ3ODdyTDdKTlZYX0c0dUs2cmdyQS1zTzUxcHV0Vng3b0hOc3ltTDF3TTlYelRucDN3OUtqRE5DcWxZZ2xNOVo1VzlhNmVXR2duc01TcDJWVzZ3aTR4ZFhGMG96b29TN2hIWThoakJiT09vUmF1Q25zUnJZMGhSeE1FWVRR0gH6AUFVX3lxTE5fZlhxSEgxajRiNDduNkplMGRFaEM5TVRCRGZ4SUpGR1daWmhwZFdzNmFzVTNfY1VJMU5sT1hnajhaTXZkUlhSUV9uYUNRZ1ZpSnRudkJDU2t4UzRTZHMxT3A0TUlSR24tczZoLWx4RnZ2OFlvMVNfdTBkTzNUZDc4N3JMN0pOVlhfRzR1SzZyZ3JBLXNPNTFwdXRWeDdvSE5zeW1MMXdNOVh6VG5wM3c5S2pETkNxbFlnbE05WjVXOWE2ZVdHZ25zTVNwMlZXNndpNHhkWEYwb3pvb1M3aEhZOGhqQmJPT29SYXVDbnNSclkwaFJ4TUVZVFE?oc=5",
+      "source": "The Tribune",
+      "published_at": "2026-12-19T11:47:30+00:00",
+      "description": "All Around Polymer Drives India-Arab Industrial Partnerships at Bharat-Arab Business Conclave 2026 The Tribune",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "bdb26717e2ecf3e6",
+      "normalized_title": "all around polymer drives india arab industrial partnerships bharat arab business conclave 2026",
+      "origin": "google_news:plastic recycling plant India",
+      "duplicate_of": null,
+      "duplicate_count": 2,
+      "ai_summary": ""
+    },
     {
       "title": "PET Preform Manufacturing Plant Setup in India - IMARC Group",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV3M3Q0pLZHRrWERzaXpGV3dMQ0ZWNXEyS01faGJsYjFxTFpwWXE5c2tDMlBVbnBRSE9Xc0RValJUNUNkTl9xOU9KbjhZWGxrbTF4eWRLMlVBSkpfVmxPT19FQW5uY1RqLVQ0eXhjR3l1cXBOTXBPcmZBM25YbnhUQ3ZiWkpIckpTZTVJ?oc=5",
