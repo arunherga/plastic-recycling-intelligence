@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T08:31:25.709503+00:00",
+  "stats": {
+    "collected": 502,
+    "after_topic_gate": 90,
+    "unique": 25,
+    "new_since_last_run": 7,
+    "relevant": 0,
+    "high_priority": 0,
+    "opportunities": 0,
+    "source_errors": [
+      "rss: Packaging South Asia: HTTP request failed for https://packagingsouthasia.com/feed/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/feed/"
+    ],
+    "source_notes": [
+      "google_news: query 'plastic recycling Mangalore': no results in the collection window",
+      "google_news: query 'plastic recycling Udupi': no results in the collection window",
+      "google_news: query 'MoEFCC plastic waste': no results in the collection window",
+      "google_news: query 'CPCB EPR certificate': no results in the collection window",
+      "google_news: query 'plastic recycling tender India': no results in the collection window",
+      "rss: Packaging South Asia: feed discovery failed (HTTP request failed for https://packagingsouthasia.com/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/)",
+      "government: MoEFCC: no plastics-related links on the page today"
+    ],
+    "sources_ok": [
+      "google_news (372 items)",
+      "rss (130 items)",
+      "government (0 items)"
+    ]
+  },
+  "articles": [
+    {
+      "title": "PET Preform Manufacturing Plant Setup in India - IMARC Group",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV3M3Q0pLZHRrWERzaXpGV3dMQ0ZWNXEyS01faGJsYjFxTFpwWXE5c2tDMlBVbnBRSE9Xc0RValJUNUNkTl9xOU9KbjhZWGxrbTF4eWRLMlVBSkpfVmxPT19FQW5uY1RqLVQ0eXhjR3l1cXBOTXBPcmZBM25YbnhUQ3ZiWkpIckpTZTVJ?oc=5",
+      "source": "IMARC Group",
+      "published_at": "2026-12-15T08:00:00+00:00",
+      "description": "PET Preform Manufacturing Plant Setup in India IMARC Group",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [
+        "pet",
+        "plant"
+      ],
+      "relevance_score": 1,
+      "score_reasons": [
+        "Widely reported (4 outlets)"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "5c73152a4584a7b0",
+      "normalized_title": "pet preform manufacturing plant setup india",
+      "origin": "google_news:recycled PET India",
+      "duplicate_of": null,
+      "duplicate_count": 3,
+      "ai_summary": ""
+    },
+    {
+      "title": "Waste can be turned into wealth, says Gadkari, backing recycled materials for Highways - The Hans India",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMUI1Vm0xUTVfY0VKN2pYXzlIRXVvc1VZbGNmT0xxUThtVGRDVVdIT2RJeVlxOHpNQkE2WmJPdXJoa0FnckdjZDRpYXo1YVo2Yjc3VmNGVGUzZEdLaGdEcWM4VFdSNXJtWFY1b0hQXzMxY0JVOUhXa2Nkd21DUHA2VEVReFVHckxrSFhaOVdzRHZ0dTA4dEZSMDl3S1R5dlRnVVQzemRPYnprZFFNQWMwbzMyZ2JRRDBUb3hfYTgzb1V3dlFlblVCSWtvSUFyb1Vq0gHWAUFVX3lxTE5OT01Nal9ZTzJBd20tNURjOGprR29qcG9mSUJhODZrWnlWbXoybGtzdGxTXzVFZ05FRGlTN3RSaDBHSXNJME1fNEZHQXJJaW9qVkdkWHBIaGNrQW04T0xsekxsUUtjTC1tcV93MWU0QXVkZUphR1hzYnprYm01NmxfTm0xTFB1Y25NdTFDRVBSS1RHaEhBVktKUkFCcU5GcU5XcU5RQkRFZVRXbmJuUXhwQ21wUXJuVXg2Q0pEWl9zS3ZXRndTS1ltbjJJOEowaFFoLWVlVkE?oc=5",
+      "source": "The Hans India",
+      "published_at": "2026-12-19T03:37:20+00:00",
+      "description": "Waste can be turned into wealth, says Gadkari, backing recycled materials for Highways The Hans India",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "fd3e6676d963e1bc",
+      "normalized_title": "waste can turned into wealth gadkari backing recycled materials highways",
+      "origin": "google_news:plastic waste recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
+    {
+      "title": "Fornnax Recycling Technology CEO awarded by ET Edge",
+      "url": "https://recyclingtoday.com/fornnax-recycling-technology-ceo-awarded",
+      "source": "Recycling Today",
+      "published_at": "2026-12-18T16:15:00+00:00",
+      "description": "Jignesh Kundaria received Impactful CEO of India – Emerging Business award.",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "TECHNOLOGY"
+      ],
+      "keywords": [],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "8a0a7217cb99de47",
+      "normalized_title": "fornnax recycling technology ceo awarded et edge",
+      "origin": "rss:Recycling Today",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
+    {
+      "title": "RBI warns public against fake Rs 10 plastic currency note circulating on social media - India's News.Net",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNamVpSms4SXdka2l3QVNPdTF4REhROXBmZUZCQ2xJY3pIUk95WlJERUlHZi1Ga2Y3QVZaR2ZEc25nMlVXSDlTSGthUmZMREhpNXo1UVVRSFpvaEdIQUxOcmczZGE0Zk5hNXAzeFJoRmVERjZUeGpqVTN4eEI4ZHRrbm12XzJiNnpHNTA2S0V4dVVpMkp0ekZrX2VSQjdKOElvUk9YVmU2bmRUby1kbHJPbnA0c1RHLWY0N0R4N1FVN0ppRk5TNHc?oc=5",
+      "source": "India's News.Net",
+      "published_at": "2026-12-18T15:16:00+00:00",
+      "description": "RBI warns public against fake Rs 10 plastic currency note circulating on social media India's News.Net",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "56f722e2e55a3ceb",
+      "normalized_title": "rbi warns public against fake rs 10 plastic currency note circulating social media",
+      "origin": "google_news:plastic scrap India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
+    {
+      "title": "The invisible plastic in India’s air: A growing pollution concern - India Water Portal",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSWRabUE1cUl5WlhzUGhtZjJXbGw0OHVkVnM1TVBEUlMxa3BNVmxwa0ozNkREM1ctY1Fqd3VINC1WZWwtX3dNUEozSS16c21oaWJDRXpfa3JMUTMzWVFkaWFqODI1U3NwTGJ6SUtTOFpwVWFvRGZlZUhwb1dyc2hHRUZQV0ZQUDJQLVJ6N3FrTy02QmpkWk9VLXVYSW1tZUFrYm5ncGhOYUtKUmh2ckhrNmFVaGo3b1JaeTFvYVdHTVJDREVhUWpJRTJEZks5QzDSAdwBQVVfeXFMTmNNYlRsSHZsbEdpdDFiVXNhd3hJMThnSV9Hb2Vma3ROeEcwQ3VBSEdnalgwLWRaTVJXa29tRE0xSHV2ellGa3p2Z0VkOHEtUWdIbGZzUVQtVjJ2N0JBbXh3ZG5iRUlsZWhIMVdIUTk2UUdFczBQRk1VZkZFbE5hTDE2cUM0STV4eHRtdkFpeEtGZ05ydGdUVUxQRjZ6MU1zQXNoQkRDWWQ5ZERUV2NJdU5JT2g3V1RLNS1ZSTBiTlhORDdyZjE2X1ZJZGlqVWNwaHd0NVZIaUZPXzdDNQ?oc=5",
+      "source": "India Water Portal",
+      "published_at": "2026-12-18T05:01:13+00:00",
+      "description": "The invisible plastic in India’s air: A growing pollution concern India Water Portal",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "fabcfdd7db7de563",
+      "normalized_title": "invisible plastic india s air growing pollution concern",
+      "origin": "google_news:extended producer responsibility plastic India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
+    {
+      "title": "Baheti Recycling supports EU decision to allow metal scrap exports to India - scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNand0SkR6VjY4bTJWSDJYdXBKWDF3S2tEZV82Q2hMWnJGQjA0ZTRGWS1TeHBzd3NxN2MxUEtpMDNIck52T2NvX2RBR0YyZHJLbElybjJBWU0yS19naUhWYnlIajBOMU1HOTRNQXZiSGpyZDlsX1JnZW5lM0o1T05zeXRGVkt1TzBIZEhRRWVndS02Y3l4OGFUdzJHdGFoTVd2NkFoN1QxR1dkeUZmMm9ld09RV19WYkJqOUxoVFluOUlQM1BN?oc=5",
+      "source": "scanx.trade",
+      "published_at": "2026-12-17T09:58:07+00:00",
+      "description": "Baheti Recycling supports EU decision to allow metal scrap exports to India scanx.trade",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "MARKET"
+      ],
+      "keywords": [
+        "scrap"
+      ],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "ecc54a51ebadffbc",
+      "normalized_title": "baheti recycling supports eu decision allow metal scrap exports india",
+      "origin": "google_news:plastic recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
+    {
+      "title": "EV transition: India must plug holes in its battery recycling rules as green mobility picks up - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNd3pRTXNXVzlxMlJydm5jMVpVWm9DOU5DTUpjdE5TMFdoWXQ2U0VTT2NEcV9UNV9KOE5vYnBfdW9KSHdxQ21UMWdvWWJlNDJtMnhaTjVGSDBXZXhvNVdPXzN0bTRlOTk5RDBiaDdQV2dzVWo4S0ZlYlpONTdBTXZidWVNNWhaVWhrR21zU21zYjUzbTVLekViNm52MjBTYzZ4SWduWVF5MFc1bmlnTkQ2UEx0SEc1X01Sb3FVUkVHZEZ1VW9qRG1RQmxXdkVDMXVNWlB0U2N0TldjWDVFM08tR2lJaWUyN1FBQkRJZFFac0LSAfYBQVVfeXFMT0FUSTk4QWg0UE9VNWlXb1VfRFM1NUpGYWx1bTVCbnVOTHExTFBIZW9jVUZhYXJ1c2E4OE1jVVVzTk1Ja2NKWlh6R0dLWGpzdUFjM2FuMUFnVmgyYmRiZWxmdXctcE9LZ2JoRFFnODBna0M3c29GY2hqWThHcVFGWS13YmU1SV85QkNzM1J6aG9fcDZKeTMzdnJMX3QwNjBtaEd3MTRyY0o3WEp2NGc3RFlNRElXUDROdDRjTEZ3WUJPS0Viam95TlZsN2h1UlZ4MUZpck1fNDNvLVc5Z3BpWHFDZGUwbnpGVEM4MGVXd1JMMk1GZHBn?oc=5",
+      "source": "Livemint",
+      "published_at": "2026-12-17T02:01:09+00:00",
+      "description": "EV transition: India must plug holes in its battery recycling rules as green mobility picks up Livemint",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "REGULATION"
+      ],
+      "keywords": [],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "b1ed840678b65ab0",
+      "normalized_title": "ev transition india must plug holes battery recycling rules green mobility picks",
+      "origin": "google_news:plastic recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    }
+  ]
+}
