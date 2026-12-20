@@ -1,11 +1,11 @@
 {
   "date": "2026-12-20",
-  "generated_at": "2026-12-20T08:43:33.806864+00:00",
+  "generated_at": "2026-12-20T12:01:01.403049+00:00",
   "stats": {
-    "collected": 506,
-    "after_topic_gate": 78,
-    "unique": 24,
-    "new_since_last_run": 4,
+    "collected": 500,
+    "after_topic_gate": 75,
+    "unique": 4,
+    "new_since_last_run": 0,
     "relevant": 0,
     "high_priority": 0,
     "opportunities": 0,
@@ -19,10 +19,11 @@
       "google_news: query 'CPCB EPR certificate': no results in the collection window",
       "google_news: query 'plastic recycling tender India': no results in the collection window",
       "rss: Packaging South Asia: feed discovery failed (HTTP request failed for https://packagingsouthasia.com/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/)",
-      "government: MoEFCC: no plastics-related links on the page today"
+      "government: MoEFCC: no plastics-related links on the page today",
+      "merged 4 article(s) already reported earlier today; a re-run adds to the day's report rather than replacing it"
     ],
     "sources_ok": [
-      "google_news (376 items)",
+      "google_news (370 items)",
       "rss (130 items)",
       "government (0 items)"
     ]
