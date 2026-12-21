@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T09:37:19.921040+00:00",
+  "stats": {
+    "collected": 489,
+    "after_topic_gate": 68,
+    "unique": 19,
+    "new_since_last_run": 1,
+    "relevant": 0,
+    "high_priority": 0,
+    "opportunities": 0,
+    "source_errors": [
+      "rss: Packaging South Asia: HTTP request failed for https://packagingsouthasia.com/feed/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/feed/"
+    ],
+    "source_notes": [
+      "google_news: query 'plastic recycling Mangalore': no results in the collection window",
+      "google_news: query 'plastic recycling Udupi': no results in the collection window",
+      "google_news: query 'MoEFCC plastic waste': no results in the collection window",
+      "google_news: query 'plastic recycling tender India': no results in the collection window",
+      "rss: Packaging South Asia: feed discovery failed (HTTP request failed for https://packagingsouthasia.com/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/)",
+      "government: MoEFCC: no plastics-related links on the page today"
+    ],
+    "sources_ok": [
+      "google_news (359 items)",
+      "rss (130 items)",
+      "government (0 items)"
+    ]
+  },
+  "articles": [
+    {
+      "title": "Top 10 Best Water Recycling Companies In India In 2027 - Inventiva",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSGZhR24tRWluaUEyUGF2bUctNFdBbjdxcDlvVHpZbllpVWI4NWptUFBNaWdxRWExYUtGeGp1N1lGQ2x1NklfdlFQSERsd3g2bXpjY2hIUDEyWnh1V203Y0pNOG9nQXVZcTdqOVp5OVZaLUxfejBfZlg5a2J0Y3JteUxRdHRpSzIxYkp4TG11ZmFOdzNn?oc=5",
+      "source": "Inventiva",
+      "published_at": "2026-12-19T12:24:26+00:00",
+      "description": "Top 10 Best Water Recycling Companies In India In 2027 Inventiva",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "816373f1db7e7dff",
+      "normalized_title": "top 10 best water recycling companies india 2027",
+      "origin": "google_news:chemical recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    }
+  ]
+}
