@@ -1,32 +1,193 @@
 {
   "date": "2026-12-21",
-  "generated_at": "2026-12-21T09:37:19.921040+00:00",
+  "generated_at": "2026-12-21T14:59:05.792537+00:00",
   "stats": {
-    "collected": 489,
-    "after_topic_gate": 68,
-    "unique": 19,
-    "new_since_last_run": 1,
-    "relevant": 0,
+    "collected": 497,
+    "after_topic_gate": 74,
+    "unique": 7,
+    "new_since_last_run": 6,
+    "relevant": 2,
     "high_priority": 0,
     "opportunities": 0,
     "source_errors": [
       "rss: Packaging South Asia: HTTP request failed for https://packagingsouthasia.com/feed/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/feed/"
     ],
     "source_notes": [
+      "google_news: query 'recycled LDPE India': no results in the collection window",
       "google_news: query 'plastic recycling Mangalore': no results in the collection window",
       "google_news: query 'plastic recycling Udupi': no results in the collection window",
       "google_news: query 'MoEFCC plastic waste': no results in the collection window",
       "google_news: query 'plastic recycling tender India': no results in the collection window",
       "rss: Packaging South Asia: feed discovery failed (HTTP request failed for https://packagingsouthasia.com/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/)",
-      "government: MoEFCC: no plastics-related links on the page today"
+      "government: MoEFCC: no plastics-related links on the page today",
+      "url resolution: 0 of 4 aggregator links resolved to the publisher's own address",
+      "url resolution: landed on news.google.com, 603097 bytes, 57 links, markers: canonical, c-wiz",
+      "url resolution: landed on news.google.com, 595397 bytes, 57 links, markers: canonical, c-wiz",
+      "url resolution: landed on news.google.com, 596077 bytes, 57 links, markers: canonical, c-wiz",
+      "merged 1 article(s) already reported earlier today; a re-run adds to the day's report rather than replacing it"
     ],
     "sources_ok": [
-      "google_news (359 items)",
+      "google_news (367 items)",
       "rss (130 items)",
       "government (0 items)"
     ]
   },
   "articles": [
+    {
+      "title": "NGT Orders CPCB To Compile Reports On Plastic Waste Management Issues - Asianet Newsable",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNX1BXT0FRV0szUFpMQVFGLXZLWVg5dlpseXlGRS10c01vbm1CcGw1QXdsYUNUeVNSQVdJT0tidWdFQm0tU3Q5XzBLSWY4d1NmODB6TS1hV2hSSEs4SThPODRZSkxYcUNaZkw3VjkySmtfN0F2OVktd0c0bjZzaXQ5ekV6RnAtVGw3QjV3TlV1R1FTTVpDYTBrMUtLYXRvc1FQWk15NlA2LUJoU0dRVk1lODVvZjl1NnBTSUZScmFsbjVnN20wTmpB0gHMAUFVX3lxTE1HVTFzaVM4RVV0T1Y1a0NyajN3dFhsQzJGUGdrRFVGUzNfRjZKX1dpOHhaN1lkNVA5NS1OOW94dzc4cXV2N2xvTHVOdzkxNWxLSDNTVTB3QkdNUkZYb0pJRTlGbUNOM3ROZnJSTzVpemVkdjI2aE1NLVVfeUR3X0xJeGZTWnExSkxEX1o3LWpGWjJHR0NzdFI1bVpyVTBaNk1sWGxpZ2ZfWTN3VVNKV2VpTWN0TTVsUWlMMDNueDNWR3hSUUhtUGFRcFJ3bQ?oc=5",
+      "source": "Asianet Newsable",
+      "published_at": "2026-12-21T13:00:02+00:00",
+      "description": "NGT Orders CPCB To Compile Reports On Plastic Waste Management Issues Asianet Newsable",
+      "location": [],
+      "category": [
+        "REGULATION"
+      ],
+      "keywords": [
+        "cpcb"
+      ],
+      "relevance_score": 5,
+      "score_reasons": [
+        "Core topic: plastic recycling",
+        "Major regulatory change"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "6a7aafeb97dda407",
+      "normalized_title": "ngt orders cpcb compile reports plastic waste management issues",
+      "origin": "google_news:CPCB plastic waste",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
+    {
+      "title": "NGT asks CPCB for consolidated report on plastic waste - The News Mill",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVVNqUTVfckQxbzV3dFJpcVpuZ2lRSWFSU3dLR3lkWFJPOWdrNEVMeFRSN1N0cHgtcHplNUFad2tfaVpmVGpwYW1xSkdDaFVzcGQwdG5rclZRb3d6anpkZkFzbnVMcXZzQllzYnpIMnF0d0doajc3Y1VDZTY2YUZ0QjhPUDhCR2dPc0VENzRWREc?oc=5",
+      "source": "The News Mill",
+      "published_at": "2026-12-21T12:47:25+00:00",
+      "description": "NGT asks CPCB for consolidated report on plastic waste The News Mill",
+      "location": [],
+      "category": [
+        "REGULATION"
+      ],
+      "keywords": [
+        "cpcb"
+      ],
+      "relevance_score": 5,
+      "score_reasons": [
+        "Core topic: plastic recycling",
+        "Major regulatory change"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "651326e63b88aaa5",
+      "normalized_title": "ngt asks cpcb consolidated report plastic waste",
+      "origin": "google_news:CPCB plastic waste",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
+    {
+      "title": "H&M sells stake in textile recycling startup Syre Impact - FashionNetwork India",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVkRKZlZtRmplQV9reXpHZlZ0NWo5dVhBYnAtWFFFa3Y2emNNNjM5OU40Y2JmWHBzTHQza1BJa0xIY1k2QnRyVWl3el95dUdZbkVieFdfeHU2Z04xS1NfVlhBcDVrNm9aSzlVLWNqbjZOUG1IV1lIX3pxSEdvT0ZYRDR0MGVKazdNLUlyMDd3TGtzODUtdWtjYmU5ZngxTEh3MmI2SmlfMA?oc=5",
+      "source": "FashionNetwork India",
+      "published_at": "2026-12-21T14:34:58+00:00",
+      "description": "H&M sells stake in textile recycling startup Syre Impact FashionNetwork India",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "INVESTMENT",
+        "COMPANY_NEWS"
+      ],
+      "keywords": [],
+      "relevance_score": 2,
+      "score_reasons": [
+        "Investment / funding / acquisition"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "845ef0630f2b24fb",
+      "normalized_title": "h m sells stake textile recycling startup syre impact",
+      "origin": "google_news:plastic recycling investment India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
+    {
+      "title": "Punjab Pollution Control Board directs banquets to make weddings plastic-free - The New Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTVFjcF9HdHFtV092bjVVUWVQVHA3MDFsNXRzemE1ckw1WVVQUlRQcFRYdHRBQ0trVFRmNWhiUFU5YlRZenZnTnNJRVZjQXV0NVRRaDZReExzNG5ZX2JnSWdUODNpeTI0UmdwZnpVWER3TXFzNGM5Ym5QRUNrYmZHZlU1VnJreHRxRExlWjJJeTBZZld5eS12dzQ5V3hRUkFJUWtaTTBBamhXNGctQi1qUHVGR2xqMHU4enlyRVM4eDRJZlZic3pJ0gHUAUFVX3lxTE5JSDFuakwzQUZUcGZlckhTQjJGTklhZnVYTl9YYlZGekpLdzlYM3RYdUZ3azJWbDFfREMtRkRCSTl1aVBYQjhZUUxJZ1h3d0JEVlVzR3pSaFE1U0hvOWJxZVJQZFZ6LTNaaXQ5Vm5jU3dUd05rcXVzcHh1S3hubFFNeWtpT21SZ0p2Q1BaY29HV0wtZUtGZFc1akZvcVhyR1VoME5DOEhZZHRBSjJ5RHVnR3NUV1gtdWUxRFlUaEwwMXNpX0hNNkpWY0lod2hmYlJUa0ZQ?oc=5",
+      "source": "The New Indian Express",
+      "published_at": "2026-12-21T13:53:11+00:00",
+      "description": "Punjab Pollution Control Board directs banquets to make weddings plastic-free The New Indian Express",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "REGULATION"
+      ],
+      "keywords": [],
+      "relevance_score": 2,
+      "score_reasons": [
+        "Major regulatory change"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "f0aa4d2f6b6664c0",
+      "normalized_title": "punjab pollution control board directs banquets make weddings plastic free",
+      "origin": "google_news:plastic recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 2,
+      "ai_summary": ""
+    },
+    {
+      "title": "‘Only 14% of end-of-life Li-ion batteries enter formal recycling: Mercedes-Benz-TERI report",
+      "url": "https://thehindu.com/business/Industry/only-14-of-end-of-life-li-ion-batteries-enter-formal-recycling-mercedes-benz-teri-report/article71841696.ece",
+      "source": "The Hindu — Business",
+      "published_at": "2026-12-21T14:28:21+00:00",
+      "description": "India’s demand for lithium-ion batteries is projected to grow from 16 GWh in 2023 to approximately 248 GWh by 2035. The report called for aligning India’s proposed framework with the European Union’s Battery Passport to facilitate exports through interoperable data systems.",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "MARKET"
+      ],
+      "keywords": [],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "2c08afaf50b601c5",
+      "normalized_title": "only 14 end life li ion batteries enter formal recycling mercedes benz",
+      "origin": "rss:The Hindu — Business",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
+    {
+      "title": "Battery Recycling Businesses: India's Emerging Opportunity - Business News This Week",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNHhERXVJMWdLMHBtemFvN01pOTBlM2RFdTU1eUJVUEFXWDJERkFXM255cFlGcEpjREttRGhjTFgxQzM1VjNZSVVFT21GQVBUZG5qZkc5LXU5N2dtM0FabGxVdkp5clJKT2RKZ2lCclFqRmh1SnlXWlVXdE9TR2lOaDdCdElmMDJOV0pjNURqVGdDaklPUWtVOWw4LUNVbWRWTzZta1ZyY09RVGt5RFNiNEhjMFFjUlRiV0R3ZlNjY3FTN2NfWUU4SXR5MzdVbDhCYTNTUWtRSGFDUWM2?oc=5",
+      "source": "Business News This Week",
+      "published_at": "2026-12-21T09:43:50+00:00",
+      "description": "Battery Recycling Businesses: India's Emerging Opportunity Business News This Week",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "095052e43de7ced8",
+      "normalized_title": "battery recycling businesses india s emerging opportunity",
+      "origin": "google_news:chemical recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
     {
       "title": "Top 10 Best Water Recycling Companies In India In 2027 - Inventiva",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSGZhR24tRWluaUEyUGF2bUctNFdBbjdxcDlvVHpZbllpVWI4NWptUFBNaWdxRWExYUtGeGp1N1lGQ2x1NklfdlFQSERsd3g2bXpjY2hIUDEyWnh1V203Y0pNOG9nQXVZcTdqOVp5OVZaLUxfejBfZlg5a2J0Y3JteUxRdHRpSzIxYkp4TG11ZmFOdzNn?oc=5",
