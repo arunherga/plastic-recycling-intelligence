@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T09:31:10.523988+00:00",
+  "stats": {
+    "collected": 466,
+    "after_topic_gate": 39,
+    "unique": 18,
+    "new_since_last_run": 3,
+    "relevant": 0,
+    "high_priority": 0,
+    "opportunities": 0,
+    "source_errors": [
+      "rss: Packaging South Asia: HTTP request failed for https://packagingsouthasia.com/feed/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/feed/"
+    ],
+    "source_notes": [
+      "google_news: query 'plastic recycling Mangalore': no results in the collection window",
+      "google_news: query 'plastic recycling Udupi': no results in the collection window",
+      "google_news: query 'plastic recycling Kerala': no results in the collection window",
+      "google_news: query 'MoEFCC plastic waste': no results in the collection window",
+      "google_news: query 'plastic recycling tender India': no results in the collection window",
+      "google_news: query 'plastic waste tender Karnataka': no results in the collection window",
+      "rss: Packaging South Asia: feed discovery failed (HTTP request failed for https://packagingsouthasia.com/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/)",
+      "government: MoEFCC: no plastics-related links on the page today",
+      "url resolution: 0 of 2 aggregator links resolved to the publisher's own address",
+      "url resolution: landed on news.google.com, 606658 bytes, 57 links, markers: canonical, c-wiz",
+      "url resolution: landed on news.google.com, 595651 bytes, 57 links, markers: canonical, c-wiz"
+    ],
+    "sources_ok": [
+      "google_news (336 items)",
+      "rss (130 items)",
+      "government (0 items)"
+    ]
+  },
+  "articles": [
+    {
+      "title": "Bisleri International and Pune Municipal Corporation Unveil Bench of Dreams to Promote Plastic Circularity - The Tribune",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQNHZsUEdqemF3WDJxV3luM2thbXV3YzMyR3BMelEzV09Nd0dZVk5sYk04U29lbzJyZTE3eXJCT2JWV1V4eWIwc2lFUENIOUFUaF9VQ1lad1EycWtqVVhMU2JfMUtUV2VzdlRyZU5ibmNYbklmV1E4TldkSDI4ZzgtUlUwQ2M0aWZIMGJIZnViOU9tWDVXb3pqOVFXcGNPVDVkaGxpMmlOd3BKbndlbnhhS0I0UWN3UWFaSElJc3Z3QjJ0MFZxaF8wajVqSGx4dmpWeGVsd1A4SmJ5c1BvaGZxa3lYZ29pTkRvSk9IMF9hUVkxUUlRNFlLY2gzbWJTYXRxMC14ONIBhAJBVV95cUxQNHZsUEdqemF3WDJxV3luM2thbXV3YzMyR3BMelEzV09Nd0dZVk5sYk04U29lbzJyZTE3eXJCT2JWV1V4eWIwc2lFUENIOUFUaF9VQ1lad1EycWtqVVhMU2JfMUtUV2VzdlRyZU5ibmNYbklmV1E4TldkSDI4ZzgtUlUwQ2M0aWZIMGJIZnViOU9tWDVXb3pqOVFXcGNPVDVkaGxpMmlOd3BKbndlbnhhS0I0UWN3UWFaSElJc3Z3QjJ0MFZxaF8wajVqSGx4dmpWeGVsd1A4SmJ5c1BvaGZxa3lYZ29pTkRvSk9IMF9hUVkxUUlRNFlLY2gzbWJTYXRxMC14OA?oc=5",
+      "source": "The Tribune",
+      "published_at": "2026-12-22T08:37:43+00:00",
+      "description": "Bisleri International and Pune Municipal Corporation Unveil Bench of Dreams to Promote Plastic Circularity The Tribune",
+      "location": [
+        "Maharashtra"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 3,
+      "score_reasons": [
+        "Nearby southern / western states",
+        "Widely reported (5 outlets)"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "589da8e03baa1904",
+      "normalized_title": "bisleri international pune municipal corporation unveil bench dreams promote plastic circularity",
+      "origin": "google_news:plastic recycling plant India",
+      "duplicate_of": null,
+      "duplicate_count": 4,
+      "ai_summary": ""
+    },
+    {
+      "title": "Loop Industries advances $146 million India recycling project - grafa.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdnpoNkVtQUNmYkVESWM5cHRFSzRWaXV5a1RVbGE0cGVHVFd0eEVGUFFqZzhheUxwd2lHaXQtUWFlSWRZdTdFelg3RnE1MmxPbWVyMkpJQmY4QTdYQXl1VEl5ZEFQc2lUNlNnWVUtVlcteERGZFlmZ3FlZG1IZS1Td3U1ZEdJUzhaVUV3ZVZBVVJKc21fLVE?oc=5",
+      "source": "grafa.com",
+      "published_at": "2026-12-21T15:19:00+00:00",
+      "description": "Loop Industries advances $146 million India recycling project grafa.com",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 2,
+      "score_reasons": [
+        "Investment / funding / acquisition"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "1b0d77fd70a17865",
+      "normalized_title": "loop industries advances 146 million india recycling project",
+      "origin": "google_news:plastic recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 1,
+      "ai_summary": ""
+    },
+    {
+      "title": "HDMC cracks down on plastic, littering; collects Rs 84K in fines - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOamZyOVRPVWx2dmliNWNHX09RckNmNVJidW50eXVLTmtvRXowcW0tQ3dpRmMtUGpRNFRrWWhkWW55dXUtemdpTWpJWHdjbER3T3NkUk5lLXNjX2NpU1lHSld1QWl0T2RnU1lycUUtMTJSYVRGNWRhS3BmMEFDVVFaOEhGUzZ1bVVMR3oyTGJpNk9ZMDRaeXV1UlZ5WGJob2VJODg2QWItNzFMZkVoWElieG1tYlR6WmVuZks3OHFoZ0pYdkpFQkZXUjBnNk5qV1JGMGEtdNIB2gFBVV95cUxOc19hOHBVSzNLT01WZGljbUZ6VTlDdkh0U3FnSnAzejJ1MGY2a1FIUkhpUXMwa2VORFgwQVVZOUR0QWdTckZWN2hrbjZiQWFIa3IxVTZsM1ZET2dpZnpINFNORUlSOGc3TkliTE5aeURLVTNad2hkZnlqOTh1Rm0yNGdLVU1JdGpZR1lFUWhXLW41UG0wOU9kbG85S0U5Tnd1TUw5YTVQemI3enZsQk8xMTVSMDVHNmROcnd0Qm5wUGtxVE9IUXlsWXZsemw3cHp3a1gzQ2FmbUxiZw?oc=5",
+      "source": "The Times of India",
+      "published_at": "2026-12-21T18:41:00+00:00",
+      "description": "HDMC cracks down on plastic, littering; collects Rs 84K in fines The Times of India",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "b38014a5facd23ea",
+      "normalized_title": "hdmc cracks plastic littering collects rs 84k fines",
+      "origin": "google_news:Plastic Waste Management Rules",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    }
+  ]
+}
