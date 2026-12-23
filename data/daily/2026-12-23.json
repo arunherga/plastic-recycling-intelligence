@@ -1,12 +1,12 @@
 {
   "date": "2026-12-23",
-  "generated_at": "2026-12-23T09:03:42.233628+00:00",
+  "generated_at": "2026-12-23T13:37:18.126281+00:00",
   "stats": {
-    "collected": 446,
-    "after_topic_gate": 41,
-    "unique": 17,
-    "new_since_last_run": 2,
-    "relevant": 1,
+    "collected": 450,
+    "after_topic_gate": 48,
+    "unique": 5,
+    "new_since_last_run": 3,
+    "relevant": 3,
     "high_priority": 0,
     "opportunities": 0,
     "source_errors": [
@@ -20,16 +20,100 @@
       "google_news: query 'plastic waste tender Karnataka': no results in the collection window",
       "rss: Packaging South Asia: feed discovery failed (HTTP request failed for https://packagingsouthasia.com/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/)",
       "government: MoEFCC: no plastics-related links on the page today",
-      "url resolution: 0 of 1 aggregator links resolved to the publisher's own address",
-      "url resolution: landed on news.google.com, 604593 bytes, 57 links, markers: canonical, c-wiz"
+      "url resolution: 0 of 3 aggregator links resolved to the publisher's own address",
+      "url resolution: landed on news.google.com, 603272 bytes, 57 links, markers: canonical, c-wiz",
+      "url resolution: landed on news.google.com, 600346 bytes, 57 links, markers: canonical, c-wiz",
+      "url resolution: landed on news.google.com, 597914 bytes, 57 links, markers: canonical, c-wiz",
+      "merged 2 article(s) already reported earlier today; a re-run adds to the day's report rather than replacing it"
     ],
     "sources_ok": [
-      "google_news (316 items)",
+      "google_news (320 items)",
       "rss (130 items)",
       "government (0 items)"
     ]
   },
   "articles": [
+    {
+      "title": "Envoura sets up India's first-ever industrial-scale polyester textile recycling facility - Indian Startup News",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQa3ZfMHI0aUJsUHNTSHZDRGR1UzlxV05MeU4tRjFTR1BkR0dGamoxcl9jV3hDLWhhN2xfeXBvQ0NPczdCcEdDS0MxTW5FTkxXdDJlWkYtaVlMYW1NSDBFNWJyLXlXX0MzMzFEdGotSGlpbjBxQ09iZlJlYVhSd0lvc2lvcXFRMXF2bmNpYktCMUtQdDVVMFh1ekpZS2R3dGV3b28xQkJXWTZUWDRXOW93N1l2eDg4bW4zWEEyNkRFSXZ3aEt2SndZZUFnONIBywFBVV95cUxQa3ZfMHI0aUJsUHNTSHZDRGR1UzlxV05MeU4tRjFTR1BkR0dGamoxcl9jV3hDLWhhN2xfeXBvQ0NPczdCcEdDS0MxTW5FTkxXdDJlWkYtaVlMYW1NSDBFNWJyLXlXX0MzMzFEdGotSGlpbjBxQ09iZlJlYVhSd0lvc2lvcXFRMXF2bmNpYktCMUtQdDVVMFh1ekpZS2R3dGV3b28xQkJXWTZUWDRXOW93N1l2eDg4bW4zWEEyNkRFSXZ3aEt2SndZZUFnOA?oc=5",
+      "source": "Indian Startup News",
+      "published_at": "2026-12-23T13:14:46+00:00",
+      "description": "Envoura sets up India's first-ever industrial-scale polyester textile recycling facility Indian Startup News",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "NEW_PLANT",
+        "COMPANY_NEWS"
+      ],
+      "keywords": [],
+      "relevance_score": 6,
+      "score_reasons": [
+        "Core topic: plastic recycling",
+        "New recycling plant"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "7b91a364678f73db",
+      "normalized_title": "envoura sets india s first ever industrial scale polyester textile recycling facility",
+      "origin": "google_news:recycled PET India",
+      "duplicate_of": null,
+      "duplicate_count": 2,
+      "ai_summary": ""
+    },
+    {
+      "title": "Delhi Mayor opens Asia’s 1st recycled plastic radio studio - The Tribune",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVUpfNnQwb1FBSzNoSmc2eU9GaWdzRTFpNW9MdmdNemluN2p4ek5kVUdHUEtSXzdUbm9QTHBQOFRBRi15MW5IUVNPRnFCSmlsZTFkRi00N05TREJkWVp1cDFacWlUbEYxQTRWb2VQaHBKYkxjWDFSVXYzSFZRd0M5cG8tUFFyWGljWjZSbF9nbUpnUzV1c0Fn0gGbAUFVX3lxTE1FUE45Wm5LMjQtMUhGUklmSU9jNmszT3pXM3FNLWJodllkOHBGa2VkdUZXSTVNX2QzUm9QVU9LNUhsZWxyUWlObFZxZnN2OWpUY1hJUVRFYldrZ3BrdnFzUDBlT24zU0lyeDk1UWFPZmlhcUZWN1NiRTdpU0hYSV9pQXQ3amRiWjRXY2lVQTRCZVNqSnVDcGw5ZndV?oc=5",
+      "source": "The Tribune",
+      "published_at": "2026-12-23T00:29:56+00:00",
+      "description": "Delhi Mayor opens Asia’s 1st recycled plastic radio studio The Tribune",
+      "location": [
+        "Delhi NCR"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 4,
+      "score_reasons": [
+        "Core topic: plastic recycling",
+        "Widely reported (4 outlets)"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "b4b0bf45eeafe0b4",
+      "normalized_title": "delhi mayor opens asia s 1st recycled plastic radio studio",
+      "origin": "google_news:plastic recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 3,
+      "ai_summary": ""
+    },
+    {
+      "title": "| India's PC & polyester yarn prices ease, viscose shows mixed trends - Fibre2Fashion",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZEFCQmlzZXBLVzhaSXhDcFp6MmtGUXJySDlvNUEwZmZDSk5SRGlSWHlyalUtYkt2bzZRMngzNDlfYnYxOEhxS1BJaWdxYWdibmQ0ZkI4Z2VQcHpaVlpJNzVHX0dCcmFSNjRMYmo4VDZwYTUxUTFvNUtGQ1hFNjVxeF95d1VpWHJHRnVzYTQ4Z3YtM2YxVHlrakZUSTZtTzZOZ1Bhb1RqMDZJS0VEcFYySnFtbXhaTmQzYnd5N3lkaVpTc05vTDBleXBDbG9tVnM2Q1RKTng5QmZKcFRkS1MzalFNTQ?oc=5",
+      "source": "Fibre2Fashion",
+      "published_at": "2026-12-23T12:29:35+00:00",
+      "description": "| India's PC & polyester yarn prices ease, viscose shows mixed trends Fibre2Fashion",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "PRICE"
+      ],
+      "keywords": [],
+      "relevance_score": 2,
+      "score_reasons": [
+        "Price / market data"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "fc10ef959a83da4d",
+      "normalized_title": "india s pc polyester yarn prices ease viscose shows mixed trends",
+      "origin": "google_news:recycled PET India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
     {
       "title": "NGT directs CPCB to submit report on plastic waste management, fake pollution certificates - The Sentinel - of this Land, for its People",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUThIbVpJcHFUOHpKdzdjMkpFYWhEbmhsWUtJdkVabENXMk9DYVp5VlF2cTFGOWVNYTEyRWZvUVpQRm1ES05IYnVuRmhPbzlaQkFxTkkzdmI0SXdHaDA0aVN6MGw1Uk1FTWFVMEh3RXRINGpsSXdKRTVIWDA4V00ybVphVjJpNEFBQnA4RVZfU280bjRhRUlVejBYMHNoQkxRbXdmTUlDVjBmMXM3S2RhWE0xdTRCWDRxcElkZl9zeWtXYjR2LW9WUTE1MWNLYmo4QmpnNHBZYXZtUDDSAegBQVVfeXFMTUowMzR3SXA3d0w4WU5JanJDdlVVUXp2YnNJeXAxb2czXzNPQ2dIR2dqSnhGSHNEcnBKdHFBNE50ZExEaEhQRExySENMbWtMeXBUYlBEd2gzYThyZkhmMnRQSkRXTk1WZ2xxbUFuUzdaNUJUUmNZRlNZU2lQVVY1ZFJQVTZKTWlNU0NUR29QUlpNZGFEQzhBVlB1aXRKWnJpZEh4Rk1oVXJTTnMtVTROSlVNUmFOZkxCTW5kMGpraS04TEprSHVhb3ZMbVhHSEF0M05HR1BpVGg2ZDR1T3d4SU1BY1pLT3NRNQ?oc=5",
