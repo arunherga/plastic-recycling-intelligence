@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T09:03:42.233628+00:00",
+  "stats": {
+    "collected": 446,
+    "after_topic_gate": 41,
+    "unique": 17,
+    "new_since_last_run": 2,
+    "relevant": 1,
+    "high_priority": 0,
+    "opportunities": 0,
+    "source_errors": [
+      "rss: Packaging South Asia: HTTP request failed for https://packagingsouthasia.com/feed/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/feed/"
+    ],
+    "source_notes": [
+      "google_news: query 'plastic recycling Mangalore': no results in the collection window",
+      "google_news: query 'plastic recycling Udupi': no results in the collection window",
+      "google_news: query 'MoEFCC plastic waste': no results in the collection window",
+      "google_news: query 'plastic recycling tender India': no results in the collection window",
+      "google_news: query 'plastic waste tender Karnataka': no results in the collection window",
+      "rss: Packaging South Asia: feed discovery failed (HTTP request failed for https://packagingsouthasia.com/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/)",
+      "government: MoEFCC: no plastics-related links on the page today",
+      "url resolution: 0 of 1 aggregator links resolved to the publisher's own address",
+      "url resolution: landed on news.google.com, 604593 bytes, 57 links, markers: canonical, c-wiz"
+    ],
+    "sources_ok": [
+      "google_news (316 items)",
+      "rss (130 items)",
+      "government (0 items)"
+    ]
+  },
+  "articles": [
+    {
+      "title": "NGT directs CPCB to submit report on plastic waste management, fake pollution certificates - The Sentinel - of this Land, for its People",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUThIbVpJcHFUOHpKdzdjMkpFYWhEbmhsWUtJdkVabENXMk9DYVp5VlF2cTFGOWVNYTEyRWZvUVpQRm1ES05IYnVuRmhPbzlaQkFxTkkzdmI0SXdHaDA0aVN6MGw1Uk1FTWFVMEh3RXRINGpsSXdKRTVIWDA4V00ybVphVjJpNEFBQnA4RVZfU280bjRhRUlVejBYMHNoQkxRbXdmTUlDVjBmMXM3S2RhWE0xdTRCWDRxcElkZl9zeWtXYjR2LW9WUTE1MWNLYmo4QmpnNHBZYXZtUDDSAegBQVVfeXFMTUowMzR3SXA3d0w4WU5JanJDdlVVUXp2YnNJeXAxb2czXzNPQ2dIR2dqSnhGSHNEcnBKdHFBNE50ZExEaEhQRExySENMbWtMeXBUYlBEd2gzYThyZkhmMnRQSkRXTk1WZ2xxbUFuUzdaNUJUUmNZRlNZU2lQVVY1ZFJQVTZKTWlNU0NUR29QUlpNZGFEQzhBVlB1aXRKWnJpZEh4Rk1oVXJTTnMtVTROSlVNUmFOZkxCTW5kMGpraS04TEprSHVhb3ZMbVhHSEF0M05HR1BpVGg2ZDR1T3d4SU1BY1pLT3NRNQ?oc=5",
+      "source": "The Sentinel - of this Land, for its People",
+      "published_at": "2026-12-22T10:44:00+00:00",
+      "description": "NGT directs CPCB to submit report on plastic waste management, fake pollution certificates The Sentinel - of this Land, for its People",
+      "location": [],
+      "category": [
+        "REGULATION"
+      ],
+      "keywords": [
+        "cpcb"
+      ],
+      "relevance_score": 5,
+      "score_reasons": [
+        "Core topic: plastic recycling",
+        "Major regulatory change"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "d4a991db07b0d2e3",
+      "normalized_title": "ngt directs cpcb submit report plastic waste management fake pollution certificates sentinel",
+      "origin": "google_news:CPCB plastic waste",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
+    {
+      "title": "The silent toxin leaking through India’s battery recycling loop - India Development Review",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONG1TRGF3UHItR2czUnFiXzcydlphYTRSbHdkX1BRNWpDdVFEdE9vakRDODFGd1ctcXZDVThQZkd4cnJtdUpyU3JtSUpfNFg5YnQtWFBVMEhuT3hrdV9uRWJ1X1Q1ZGI0LWtSbWNvdWRibms2TDRPLXFMRFlPdmZPV2VPX0o0ZlA2cUg4Y2dBaElnZVd6Rjc3NlkwUG5QYmlLcnhrcDJiZUVFWG0tS1E?oc=5",
+      "source": "India Development Review",
+      "published_at": "2026-12-23T06:00:00+00:00",
+      "description": "The silent toxin leaking through India’s battery recycling loop India Development Review",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 1,
+      "score_reasons": [
+        "Widely reported (6 outlets)"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "77c18120db2f7020",
+      "normalized_title": "silent toxin leaking through india s battery recycling loop",
+      "origin": "google_news:plastic recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 5,
+      "ai_summary": ""
+    }
+  ]
+}
