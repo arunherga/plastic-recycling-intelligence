@@ -1,11 +1,11 @@
 {
   "date": "2026-12-24",
-  "generated_at": "2026-12-24T09:18:16.577567+00:00",
+  "generated_at": "2026-12-24T13:42:49.735050+00:00",
   "stats": {
-    "collected": 433,
-    "after_topic_gate": 57,
-    "unique": 21,
-    "new_since_last_run": 5,
+    "collected": 420,
+    "after_topic_gate": 50,
+    "unique": 5,
+    "new_since_last_run": 0,
     "relevant": 1,
     "high_priority": 0,
     "opportunities": 0,
@@ -20,12 +20,10 @@
       "google_news: query 'plastic waste tender Karnataka': no results in the collection window",
       "rss: Packaging South Asia: feed discovery failed (HTTP request failed for https://packagingsouthasia.com/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/)",
       "government: MoEFCC: no plastics-related links on the page today",
-      "url resolution: 0 of 2 aggregator links resolved to the publisher's own address",
-      "url resolution: landed on news.google.com, 610063 bytes, 57 links, markers: canonical, c-wiz",
-      "url resolution: landed on news.google.com, 600949 bytes, 57 links, markers: canonical, c-wiz"
+      "merged 5 article(s) already reported earlier today; a re-run adds to the day's report rather than replacing it"
     ],
     "sources_ok": [
-      "google_news (303 items)",
+      "google_news (290 items)",
       "rss (130 items)",
       "government (0 items)"
     ]
