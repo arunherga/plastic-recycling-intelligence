@@ -1,11 +1,11 @@
 {
   "date": "2026-12-25",
-  "generated_at": "2026-12-25T09:28:31.664638+00:00",
+  "generated_at": "2026-12-25T13:35:38.538199+00:00",
   "stats": {
-    "collected": 379,
-    "after_topic_gate": 51,
-    "unique": 21,
-    "new_since_last_run": 6,
+    "collected": 384,
+    "after_topic_gate": 47,
+    "unique": 6,
+    "new_since_last_run": 0,
     "relevant": 3,
     "high_priority": 1,
     "opportunities": 0,
@@ -15,6 +15,7 @@
     "source_notes": [
       "google_news: query 'recycled plastic granules India': no results in the collection window",
       "google_news: query 'recycled HDPE India': no results in the collection window",
+      "google_news: query 'recycled LDPE India': no results in the collection window",
       "google_news: query 'plastic recycling Mangalore': no results in the collection window",
       "google_news: query 'plastic recycling Udupi': no results in the collection window",
       "google_news: query 'MoEFCC plastic waste': no results in the collection window",
@@ -22,13 +23,10 @@
       "google_news: query 'plastic waste tender Karnataka': no results in the collection window",
       "rss: Packaging South Asia: feed discovery failed (HTTP request failed for https://packagingsouthasia.com/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/)",
       "government: MoEFCC: no plastics-related links on the page today",
-      "url resolution: 0 of 4 aggregator links resolved to the publisher's own address",
-      "url resolution: landed on news.google.com, 597456 bytes, 57 links, markers: canonical, c-wiz",
-      "url resolution: landed on news.google.com, 594781 bytes, 57 links, markers: canonical, c-wiz",
-      "url resolution: landed on news.google.com, 598636 bytes, 57 links, markers: canonical, c-wiz"
+      "merged 6 article(s) already reported earlier today; a re-run adds to the day's report rather than replacing it"
     ],
     "sources_ok": [
-      "google_news (249 items)",
+      "google_news (254 items)",
       "rss (130 items)",
       "government (0 items)"
     ]
