@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T09:28:31.664638+00:00",
+  "stats": {
+    "collected": 379,
+    "after_topic_gate": 51,
+    "unique": 21,
+    "new_since_last_run": 6,
+    "relevant": 3,
+    "high_priority": 1,
+    "opportunities": 0,
+    "source_errors": [
+      "rss: Packaging South Asia: HTTP request failed for https://packagingsouthasia.com/feed/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/feed/"
+    ],
+    "source_notes": [
+      "google_news: query 'recycled plastic granules India': no results in the collection window",
+      "google_news: query 'recycled HDPE India': no results in the collection window",
+      "google_news: query 'plastic recycling Mangalore': no results in the collection window",
+      "google_news: query 'plastic recycling Udupi': no results in the collection window",
+      "google_news: query 'MoEFCC plastic waste': no results in the collection window",
+      "google_news: query 'plastic recycling tender India': no results in the collection window",
+      "google_news: query 'plastic waste tender Karnataka': no results in the collection window",
+      "rss: Packaging South Asia: feed discovery failed (HTTP request failed for https://packagingsouthasia.com/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/)",
+      "government: MoEFCC: no plastics-related links on the page today",
+      "url resolution: 0 of 4 aggregator links resolved to the publisher's own address",
+      "url resolution: landed on news.google.com, 597456 bytes, 57 links, markers: canonical, c-wiz",
+      "url resolution: landed on news.google.com, 594781 bytes, 57 links, markers: canonical, c-wiz",
+      "url resolution: landed on news.google.com, 598636 bytes, 57 links, markers: canonical, c-wiz"
+    ],
+    "sources_ok": [
+      "google_news (249 items)",
+      "rss (130 items)",
+      "government (0 items)"
+    ]
+  },
+  "articles": [
+    {
+      "title": "India: rPET prices firm amid high bottle bale prices as crude, virgin PET gains lift sentiment - BigMint",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQblM4ZGNnLWZSV2F5TVpQNGs4TVBIQlExdEl2eU1iSnhMeHo4NUY0TGh4a05FVkI5N0l0UDdnSWRZTzIxNlVJa2c5b19HNVJ1SU4zZk9aVHlfbGlSZDJtR2VnXzI0TzU4YTh0UUFRZkxyakMxM1ZuampsZkRsVmZ4c2F0cGRYbk9NOEZHWEJKVEx5dnFfaXZrSTJoZUdXSF9Ock1hQTh1QUJLNFMtcUxSdVdtTlpVczdhSVRpd1BXWXdDT21ST1lQakIydm9CdndoUTFmSw?oc=5",
+      "source": "BigMint",
+      "published_at": "2026-12-24T14:52:42+00:00",
+      "description": "India: rPET prices firm amid high bottle bale prices as crude, virgin PET gains lift sentiment BigMint",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "PRICE",
+        "COMPANY_NEWS"
+      ],
+      "keywords": [
+        "pet"
+      ],
+      "relevance_score": 8,
+      "score_reasons": [
+        "Recycled granules / pellets",
+        "Target polymers (HDPE / PP / LDPE / PET)",
+        "Price / market data"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "c65eb82bf17739ca",
+      "normalized_title": "india rpet prices firm high bottle bale prices crude virgin pet gains lift sentiment",
+      "origin": "google_news:recycled PET India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
+    {
+      "title": "Bengaluru’s single-use plastic ban faces enforcement gap - Urban Acres",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9NWGVMQUIzblRjSjNDb0hIVVZvdFZZVGxVUVFjRVozX1BEOC0tWGFfSnI1TEUycGJ6MVhUNHNjVTdpLVFXMThSNzZWZDhPZWRlZ2dwbkJZS3NGd1k2ek5sWUhGc2RqYzk3a05leXBKMVBqY1l2NVVQWWxB?oc=5",
+      "source": "Urban Acres",
+      "published_at": "2026-12-25T02:06:54+00:00",
+      "description": "Bengaluru’s single-use plastic ban faces enforcement gap Urban Acres",
+      "location": [
+        "Bengaluru"
+      ],
+      "category": [
+        "REGULATION"
+      ],
+      "keywords": [],
+      "relevance_score": 5,
+      "score_reasons": [
+        "Core topic: plastic recycling",
+        "Bengaluru"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "1f3a97da2018bf7a",
+      "normalized_title": "bengaluru s single use plastic ban faces enforcement gap",
+      "origin": "google_news:plastic recycling Bengaluru",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
+    {
+      "title": "NGT directs CPCB to submit consolidated report on plastic waste management, fake pollution certificates - ANI News",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPdkl5dmFOOWw4U25odWJHaTdQd094N05wMFI0N2UydHo4RVB2OEJsSTBqeXptNTBwdTNQNnAtOFZEeWNHUDVYVjdQa3BOQkFfWlFaYTVoNFA0RmlJekM2dFFPbDVOMU5NRmtHTzZxcE4tZmxCbU11d2tVMmt5RGRBTG1SbXpkcnNMVVpJUVJ3YUU3ODJWLW1Wa2kxMnZCZGYwaEVKVTgyMWRzWXNoUDFFX25hLTV4aVhqTjE2UVk3OFR4a19GRHQ1UGw1VXc3X1RSTzZ2U3V3T2wyYVhqTlRTOTlJb2JJTXRqb1ZndHRGVE45dHNvMEgtS1p5aw?oc=5",
+      "source": "ANI News",
+      "published_at": "2026-12-21T12:44:00+00:00",
+      "description": "NGT directs CPCB to submit consolidated report on plastic waste management, fake pollution certificates ANI News",
+      "location": [],
+      "category": [
+        "REGULATION"
+      ],
+      "keywords": [
+        "cpcb"
+      ],
+      "relevance_score": 5,
+      "score_reasons": [
+        "Core topic: plastic recycling",
+        "Major regulatory change"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "b99c5f251b3242f5",
+      "normalized_title": "ngt directs cpcb submit consolidated report plastic waste management fake pollution certificates",
+      "origin": "google_news:CPCB plastic waste",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
+    {
+      "title": "Plastic ban, but banned goods remain everywhere - Bangalore Mirror",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcURiU0phMk1zd2oyQUNUYi01dWpfUWhkMG54NVN2VHhWSGhXMmtfQV9oNWVDVTA5eTZOdVFVMHQwNEp5TFB6SzBJbG9WelpyWXEtX240UVkyb0JYM0ltRVp6TmJ2cUE3MmxvaUZZd2pLbFBCZnpyc05HZE81aG9kQzB6SlpIeTRReFhFaUVDUDk3bjhGcVZoZ0tQWjBYTnhDVWQ4aWh5eVI0eEhvYnVnaWVpTlFfczExQ1ExVGlqV3VqajNZWUHSAcsBQVVfeXFMTmpRVHFGcG52Z1U0dVRSSlZOVkotVmVWclhrWnFDWTJkc1ZUWWczRVJIT2o5STd4eGVjQkp2ZllUeEZZRjc2WTlkQll4ZTdabE5xSEdsVU5iSlVSVHZpTDg4c0lRdWhTNXRPMWdMMVFWNVI0dkJ0SnpDekdxRE9wY0VnWktORk5Qd1VtbFRac0FMd0IwazdpVno3UXpWRGk5VEdZRXBYZ05pLTdoYUFPaHg1YXBwd09sU3pRdFhHMDQyTmFONENFSVdmaUU?oc=5",
+      "source": "Bangalore Mirror",
+      "published_at": "2026-12-25T01:45:00+00:00",
+      "description": "Plastic ban, but banned goods remain everywhere Bangalore Mirror",
+      "location": [
+        "Bengaluru"
+      ],
+      "category": [
+        "REGULATION"
+      ],
+      "keywords": [],
+      "relevance_score": 2,
+      "score_reasons": [
+        "Bengaluru"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "b5f4510db02754a6",
+      "normalized_title": "plastic ban but banned goods remain everywhere",
+      "origin": "google_news:Plastic Waste Management Rules",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
+    {
+      "title": "India’s Battery Recycling Capacity Crosses 25 Lakh MT; Centre Reveals Waste Management Data Gap - Indian Masterminds",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNM0FsV3dRWmozM1VPLTlDQ0pMT0V3ZzFKZzFaX2lvNUJJUEtwbDJaTkNLbzFDcTdCTlo1dzFHOUFrQVRONEk0MmFFWmxFUjBWYWdaV29hbnI4TDFZZl91MXYtNmhNdXQ0OXFTRDNSTUY0TWNHREQ4ZUVCUU1lV1lveHdJM0p6ZDIxM3JjdlZQa1I3dTFjSUJr?oc=5",
+      "source": "Indian Masterminds",
+      "published_at": "2026-12-25T05:50:12+00:00",
+      "description": "India’s Battery Recycling Capacity Crosses 25 Lakh MT; Centre Reveals Waste Management Data Gap Indian Masterminds",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [
+        "capacity"
+      ],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "b0b3d3bcf615d58f",
+      "normalized_title": "india s battery recycling capacity crosses 25 lakh mt centre reveals waste management data gap",
+      "origin": "google_news:plastic recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 2,
+      "ai_summary": ""
+    },
+    {
+      "title": "9 lakh tonnes of waste used in Ahmedabad-Dholera Expressway project; Nitin Gadkari pushes plastic, munici - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxPNWl2RFNxWEpaMjhaWUtSVHA4UlFINnJrWEFBazl6YmVUVzlmTWFid3lFdEQwQlB0dXYxYUxoOHBEMjk5Ql9Kd1k2N19uOXpzY1otSURqT0xJTFVmZllHRHZrSWcyX1VDLTNKRmNFRXc2SmpZbjk3bGR4SUMtMGswZzQ5aDBEXzlINURydFU2RDl6VXp6MDlLcFpmTVpoX2ZvRWFkVlBYWkw5c1l6bTdLN3JYQk1ReDlrajZpUWJmQkotb1lFelZVQjhyaTc2cjdDZE5qZEFIMEE5LTBlT3FMT0JzWjhsVTVrX1Q1bTJWcnZkZGdkeUR2UEhzYktteXNZWnNISXlKNEJ3clhvQUprcWpwYUt6ekZ3OVZtZ0tjNDdLWW5WQ3Ezbl9EVnctNWpmRzJYNFhKeldWYWZDaHRuTjAwVlQzb0YyOXVYcTBEaVNLVHhXZVdXTzFzTV9FMmV3bDcyQ0ZJVldqdXI4N0xJYm9xTXEzWTdCRUF6NGFiNzd0NmYwaGpOMk0yTWRXVUROZ0Vhd2ZPcHlUU1lMelpXWWIzaWpBSzdXZzZPVTlGemlicDh6ek1pZWZEdEhtZG_SAcQDQVVfeXFMTnhkVDI5c3pOY3JQcC1Kd09XRnNqVXNWakh1Y1ozai11OUZlQ1c2S2k1S3c0UHhYMmxzdE5Sc05pOEZTZy1YRkVyMTRKRGxMZUp2Vnl1RTBzYVhfbGQ2dnVWdGUwak12UmtqMTZtaVRMdWl3dXZYREc2bTBnd1k5X1lMSUZVT2w4RTl2MUZGdG5mdGxwT2pHT3NDckoxT0ZsbkFMSHdIQV8tNjRLTWd0QTkzWnRPYURUaU5BdHRKOC1LWjBkTE1kRjBUSXNyRUp6eXBzVFV5OEprZU9tZlVydWxhUFRiX3U3QnhKcktRMU9YcGtnNE14bk54YXJ6Zk5xV3hxSUl1ZzlZOERERk1nTkFZczZtSVVhSzZ6YzZYcXNGNlRHczg3LXY3VEFqaEU3dmhENzVCNDNmaEFfUmV2akVpU0xFRjNfQWxucF9vdExHRno0Um52dWwxUFBiTEdSQWVPZ2pGX2dnVmRHYnhMNzNJX09UcmxEMHZZMkZ4eUFrUFJlV0ltandGX0dRY0xmYTZFdWwzV3F4UTZaeEdhQTVBcXpHbnBRVTE0dExCVm5ubmNsZUhDellWSVZqTHhvS0QxUjE?oc=5",
+      "source": "The Times of India",
+      "published_at": "2026-12-22T01:31:00+00:00",
+      "description": "9 lakh tonnes of waste used in Ahmedabad-Dholera Expressway project; Nitin Gadkari pushes plastic, munici The Times of India",
+      "location": [
+        "Gujarat"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "cdc334e18cf89bf6",
+      "normalized_title": "9 lakh tonnes waste used ahmedabad dholera expressway project nitin gadkari pushes plastic munici",
+      "origin": "google_news:plastic recycling investment India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    }
+  ]
+}
