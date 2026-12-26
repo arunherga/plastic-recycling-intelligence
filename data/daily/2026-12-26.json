@@ -1,20 +1,18 @@
 {
   "date": "2026-12-26",
-  "generated_at": "2026-12-26T09:01:15.715982+00:00",
+  "generated_at": "2026-12-26T12:52:44.269449+00:00",
   "stats": {
-    "collected": 370,
-    "after_topic_gate": 54,
-    "unique": 22,
-    "new_since_last_run": 2,
-    "relevant": 0,
+    "collected": 389,
+    "after_topic_gate": 65,
+    "unique": 3,
+    "new_since_last_run": 1,
+    "relevant": 1,
     "high_priority": 0,
     "opportunities": 0,
     "source_errors": [
       "rss: Packaging South Asia: HTTP request failed for https://packagingsouthasia.com/feed/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/feed/"
     ],
     "source_notes": [
-      "google_news: query 'recycled plastic granules India': no results in the collection window",
-      "google_news: query 'recycled HDPE India': no results in the collection window",
       "google_news: query 'recycled LDPE India': no results in the collection window",
       "google_news: query 'plastic recycling Karnataka': no results in the collection window",
       "google_news: query 'plastic recycling Mangalore': no results in the collection window",
@@ -26,15 +24,43 @@
       "rss: Packaging South Asia: feed discovery failed (HTTP request failed for https://packagingsouthasia.com/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/)",
       "government: MoEFCC: no plastics-related links on the page today",
       "url resolution: 0 of 1 aggregator links resolved to the publisher's own address",
-      "url resolution: landed on news.google.com, 596296 bytes, 57 links, markers: canonical, c-wiz"
+      "url resolution: landed on news.google.com, 595688 bytes, 57 links, markers: canonical, c-wiz",
+      "merged 2 article(s) already reported earlier today; a re-run adds to the day's report rather than replacing it"
     ],
     "sources_ok": [
-      "google_news (240 items)",
+      "google_news (259 items)",
       "rss (130 items)",
       "government (0 items)"
     ]
   },
   "articles": [
+    {
+      "title": "Top 10 Best Plastic Recycling Companies In India In 2027 - www.inventiva.co.in",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPblpVaExnSldLWWl1SVp3LW9jTHpRX1JqaXVscngwUkVud1hWSmxMamJ2N1EyenAxbTdadWdEalBSUDZ0WlZ2dE5QOVBtYTBSdjFwVUlETVF3cnYzVW9nMDNvZlN0WkVSOE9vWloxem9uaWdNd0tuajY3Rzhpa2VCUmZ5dDh6XzdLcEtERG9BaGpMWkdDWTdz?oc=5",
+      "source": "www.inventiva.co.in",
+      "published_at": "2026-12-26T11:36:31+00:00",
+      "description": "Top 10 Best Plastic Recycling Companies In India In 2027 www.inventiva.co.in",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 4,
+      "score_reasons": [
+        "Core topic: plastic recycling",
+        "Widely reported (17 outlets)"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "3f6bdd7830a67fba",
+      "normalized_title": "top 10 best plastic recycling companies india 2027",
+      "origin": "google_news:plastic recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 16,
+      "ai_summary": ""
+    },
     {
       "title": "Solar Panel Importers and EPR Obligations Under E-Waste (Management) Rules, 2022: What CPCB Requires - TaxCorp AI",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeDdHQ0pNRzV4b2hTSjFkcDJCU05lXzlsQ09fejZVWnl0Q01ENVp6NUt0OWg5cE11LWloMFdrRXgyLVhVUUx6T1JiVFFvWV9KRjJjd2c5dnd4T2RRWXhwbEppSl9DOWtvQ0pzM2tCVGxyZlV3ZGVIcjdNSjhDSW9SNjRrNFllR0VETC1GdmtsUmxhbWtNT1N3ME82cTMya3RkZEFnamhfenZyMnc?oc=5",
