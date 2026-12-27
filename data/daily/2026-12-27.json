@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T09:24:06.629022+00:00",
+  "stats": {
+    "collected": 387,
+    "after_topic_gate": 63,
+    "unique": 19,
+    "new_since_last_run": 5,
+    "relevant": 0,
+    "high_priority": 0,
+    "opportunities": 0,
+    "source_errors": [
+      "rss: Packaging South Asia: HTTP request failed for https://packagingsouthasia.com/feed/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/feed/"
+    ],
+    "source_notes": [
+      "google_news: query 'recycled LDPE India': no results in the collection window",
+      "google_news: query 'plastic recycling Karnataka': no results in the collection window",
+      "google_news: query 'plastic recycling Mangalore': no results in the collection window",
+      "google_news: query 'plastic recycling Udupi': no results in the collection window",
+      "google_news: query 'MoEFCC plastic waste': no results in the collection window",
+      "google_news: query 'CPCB EPR certificate': no results in the collection window",
+      "google_news: query 'plastic recycling tender India': no results in the collection window",
+      "google_news: query 'plastic waste tender Karnataka': no results in the collection window",
+      "rss: Packaging South Asia: feed discovery failed (HTTP request failed for https://packagingsouthasia.com/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/)",
+      "government: MoEFCC: no plastics-related links on the page today",
+      "url resolution: 0 of 1 aggregator links resolved to the publisher's own address",
+      "url resolution: landed on news.google.com, 597569 bytes, 57 links, markers: canonical, c-wiz"
+    ],
+    "sources_ok": [
+      "google_news (257 items)",
+      "rss (130 items)",
+      "government (0 items)"
+    ]
+  },
+  "articles": [
+    {
+      "title": "India PET weekly: Producer price hikes lift market sentiment; spot prices remain largely stable - BigMint",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRnhYbFRfLVVqcDNIRExXUjBpSnVYZklScnd4cEREVk9Wdjg1bDBMMFVfbndQOS1jV0c4WmFPOWtnNzdPbVhna1NDTmllTGc5Z0ZVanpBc09HVVgxd3RIZG5BZVBSYk9MbWwxYl9kZDBnUlR0VGg2Sk4zRDFUQ1VEYXNSMk5Xa2o2azV2UGNGVVdZRFg4UUhCdkVnYTZqcHBsaGZKaXFrQU5jcXNfRUdGak03Q01BTV9MaTN1WjJmLTd5OTRFNF9XU01UZnUya2xhOEdKUHNR?oc=5",
+      "source": "BigMint",
+      "published_at": "2026-12-26T09:14:47+00:00",
+      "description": "India PET weekly: Producer price hikes lift market sentiment; spot prices remain largely stable BigMint",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "PRICE",
+        "MARKET"
+      ],
+      "keywords": [
+        "pet"
+      ],
+      "relevance_score": 2,
+      "score_reasons": [
+        "Price / market data"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "e50a891055b97503",
+      "normalized_title": "india pet weekly producer price hikes lift market sentiment spot prices remain largely stable",
+      "origin": "google_news:recycled PET India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
+    {
+      "title": "Top 10 Best Plastic Manufacturing Companies In India In 2027 - Inventiva",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQazRNTEJSclkzMHVsUGhUX2N5YTN5eWU5eEFSdzFfQ0IzWXY4ZjQzZXp6N0Q4QkhDSHRPeUN5bnIycFphSTd6NHdkZ0dwUlpISmtoRTBoTWZtVGlJSWdNZ0VnS0RxRWhyZ0IzV3NiaHVCLWZ3ajRSVVQyeUpyaWRoX0EzaHM4R0N6blNNbWNfVHNoS1o5UlN1LVBTODY?oc=5",
+      "source": "Inventiva",
+      "published_at": "2026-12-26T11:34:12+00:00",
+      "description": "Top 10 Best Plastic Manufacturing Companies In India In 2027 Inventiva",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 1,
+      "score_reasons": [
+        "Widely reported (18 outlets)"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "603b10ba599b1a37",
+      "normalized_title": "top 10 best plastic manufacturing companies india 2027",
+      "origin": "google_news:plastic recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 17,
+      "ai_summary": ""
+    },
+    {
+      "title": "Informal Recovery Shapes India’s Textile Waste and Plastics Losses - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcUFPbHVCSXpqdExYT3RMUV9VUG5yc1ppNzhmbVZkZFp4S1FMZ0oyNnRxZnlDMkxmdWNWVm9iblBwTUw4NWI5RUlXZzlrcGNab2h6LXpXX0k4OXhNSXpoOTdZZzJSV2FOeTZxXzFPVXh6NGhZUVo4aXhoS2d3TnRLejZyOGhxMW1weGFRSGJyWmVPcTBN?oc=5",
+      "source": "Bioengineer.org",
+      "published_at": "2026-12-27T03:09:03+00:00",
+      "description": "Informal Recovery Shapes India’s Textile Waste and Plastics Losses Bioengineer.org",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "f8f272ceb31eddf5",
+      "normalized_title": "informal recovery shapes india s textile waste plastics losses",
+      "origin": "google_news:plastic recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 2,
+      "ai_summary": ""
+    },
+    {
+      "title": "BIS Bans BPA and PVC in Children’s Plastic Feeding Products Under New Safety Standard - Indian Masterminds",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdFNTVUdFd01LZ1VDUlh6TmRfdzBxSVNJdlNpN2dQN1hxYmp5NUVyUWVUbEJxMlV2ZjAtX0xoX1dBelE3V0gyWUdvYnh0NmVrVUNmRHgzd2M3UDB0UklIbEFZVFgyNHRicEZxdW53dFhWb2ZSZEZwU01FR0RjZUNNQWhEOWJHazlqQkFqUU9DNUhEU3Uzei1zWVR4YjRacXRGS0IxQw?oc=5",
+      "source": "Indian Masterminds",
+      "published_at": "2026-12-26T20:30:10+00:00",
+      "description": "BIS Bans BPA and PVC in Children’s Plastic Feeding Products Under New Safety Standard Indian Masterminds",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [
+        "pvc"
+      ],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "60eb4e342073a557",
+      "normalized_title": "bis bans bpa pvc children s plastic feeding products under safety standard",
+      "origin": "google_news:plastic pyrolysis India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
+    {
+      "title": "BIS Tightens Safety Norms For Children's Plastic Eating & Drinking Ware, Prohibits BPA And PVC - Outlook India",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVUV0djlWN3llX1pJUHFNUWlKSHVLSXRqV1QxaFdtaGdPOTBDblM4WVVLVm1DU2l5dW9BYUJOSlcwTFk2WUhqU29aQnBMYXp6bE9CblBORkVJQ1U0dFZhQjMxbTlUdDA2aWUzaEU5bV9aeHNWeXVWUldnRDVQT1RNUURYZDJESEN2eTd3aFYwa0RQTmxRS0VrRVdKUTVtdURKb3FKVE1EejlKRllZM042czZmeHRubzBpNWl5dFAtWlVRM0ZMbXU4al9EYzVsSm41bk5VTS1oVQ?oc=5",
+      "source": "Outlook India",
+      "published_at": "2026-12-26T12:21:00+00:00",
+      "description": "BIS Tightens Safety Norms For Children's Plastic Eating & Drinking Ware, Prohibits BPA And PVC Outlook India",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [
+        "pvc"
+      ],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "09184d7dc9e3ced1",
+      "normalized_title": "bis tightens safety norms children s plastic eating drinking ware prohibits bpa pvc",
+      "origin": "google_news:recycled PP India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    }
+  ]
+}
