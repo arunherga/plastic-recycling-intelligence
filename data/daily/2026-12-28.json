@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T10:19:42.904070+00:00",
+  "stats": {
+    "collected": 397,
+    "after_topic_gate": 54,
+    "unique": 19,
+    "new_since_last_run": 3,
+    "relevant": 0,
+    "high_priority": 0,
+    "opportunities": 0,
+    "source_errors": [
+      "rss: Packaging South Asia: HTTP request failed for https://packagingsouthasia.com/feed/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/feed/"
+    ],
+    "source_notes": [
+      "google_news: query 'recycled LDPE India': no results in the collection window",
+      "google_news: query 'plastic recycling Udupi': no results in the collection window",
+      "google_news: query 'MoEFCC plastic waste': no results in the collection window",
+      "google_news: query 'plastic recycling tender India': no results in the collection window",
+      "google_news: query 'plastic waste tender Karnataka': no results in the collection window",
+      "rss: Packaging South Asia: feed discovery failed (HTTP request failed for https://packagingsouthasia.com/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/)",
+      "government: MoEFCC: no plastics-related links on the page today"
+    ],
+    "sources_ok": [
+      "google_news (267 items)",
+      "rss (130 items)",
+      "government (0 items)"
+    ]
+  },
+  "articles": [
+    {
+      "title": "India restricted plastic microbeads. Why are they still on the shelf? - Down To Earth",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMU9ySGNSb1FuUDFHMGlfVmZ5dTZ6dmE4TmxDR2gtZFR3ZUhjV1l1eEpIcFZhLVd6YjF0cjBZQ1NvaHkwMlBvTmRNc1piQ3hGUFhtSVhPMElBUmExZ2RFREJJcWV1N0UydENJUkZiZVViNVlNcXhlUlZiU05PS2RaeVRDQk1LOGtkRjJmNzk1OE1qbUoxbFV4M0paaXpPQ2tDYl9hMWI0QdIBtAFBVV95cUxPNlN1UFBnU3lRa3RaUndobzZtcDZ2VUcyaHpvdEY3VUFlLXVnZW1wUnVsMnBhRFdtVHRFTjQ3eVJxUVl5NUoyQlViRTUzampUcVJXalU5TFcydV85Vm9KQ1c0N1VodUlUeVFqRGpaX2NxbUM5NlBGc1pYSjlNdUk4dkJBT3NQOVV0T2pSR1FRSjd5V044dllSNUhQWVhodHpNMXBlbG9ZV0hUQTVjUm9NLUpCUmE?oc=5",
+      "source": "Down To Earth",
+      "published_at": "2026-12-28T09:26:50+00:00",
+      "description": "India restricted plastic microbeads. Why are they still on the shelf? Down To Earth",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 1,
+      "score_reasons": [
+        "Widely reported (4 outlets)"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "c7e92afa08cce7a9",
+      "normalized_title": "india restricted plastic microbeads why they still shelf",
+      "origin": "google_news:plastic recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 3,
+      "ai_summary": ""
+    },
+    {
+      "title": "Bulandshahr is India’s new EV battery recycling hub. There’s just one hitch - ThePrint",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTWpKTlV6NVlfUFE0V2VWNFVkd21iQVI4SlpkNzJ0cnlaOU1mejk3WkN1emRyRGRhbXVTUXQzUWlUZ0JmbWFsU2FKaTR0TEQ2SVZ4OHV0YTN4Wk5zY3dVRXltVUlYZWRLS0hfaU0zSGZ2dHYwaGV4OFAzZkExRmdXQTI2eExLNDVTNE5DcXhQSVprQi1p0gGaAUFVX3lxTE1WcVFhVWJpR2RUTHNIbHQ5UUYyamVGOHZwQ3VnRWRyd0pLWWtkc0Rpbkt2TjBRejBpWXRKeHNCbkdVYll4UkR5NnNfUU9TSHNzbXZvUTVXN0d4YWdseE5xd1VmeXF0NFkwMXI3M01RZHoyMGJKOE8tc24tcjVBZjhzbkRHb05zcXk5a21zcUdRTXF0aGZRN0lQZnc?oc=5",
+      "source": "ThePrint",
+      "published_at": "2026-12-28T06:24:11+00:00",
+      "description": "Bulandshahr is India’s new EV battery recycling hub. There’s just one hitch ThePrint",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "2c0d6bfb0849dd3e",
+      "normalized_title": "bulandshahr india s ev battery recycling hub there s just one hitch",
+      "origin": "google_news:chemical recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
+    {
+      "title": "Over 6,000 kg of plastic cleared from Yamuna bank in Noida - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQblNOa0JIRkNNLS1tdEh6REpFaWVVTkc5ckc2eEUzeE5Dd1NmOHJRNFYzRWxpYVFZRnlhQncyQU5rNUQyenY5TGNrMW5GZ2pBcTJnVlRTOWszSEFDSmExbkdiWkVIamMzcUxoaU1uUzAxd2RIRU54U1NkM3hMYVZBOGRUWUZMdDBJMHd1TE5EZDd1Rm1vLTZGRS1yYUNELUtZQTJtUXZ6NjBybWhlaG5ZOTJybTZBcUxDXy03U2hSRWFpQzh0dl91Q25B0gHPAUFVX3lxTE81eFRBQldhNEpNekNtZXdzRDlxTk5zbTVDMDd3cnQ2MEpqLTQ1MnpSQ3lHRnFScldzTmFtZlNfbTZyTmpwQ2g1STVZcUJjNnZ5ZWI5V2dpZFp0eEJqWjhfNkc3YkY2WWJ4V29JUHNjTWYzU0xhUkt3UGhiSzdid1J3a0ZaOFZtRjJXRVFZVTJuc0R5WUJKNGltVGtvSlZ0VTloNmJUQU9NY0sxTjVlMWVVcnZST3l5MEFyMGZrOGoyRkdzMHEyTnBGU0h4RHVhSQ?oc=5",
+      "source": "The Times of India",
+      "published_at": "2026-12-27T23:26:00+00:00",
+      "description": "Over 6,000 kg of plastic cleared from Yamuna bank in Noida The Times of India",
+      "location": [
+        "Delhi NCR"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "456f2cae74013bd1",
+      "normalized_title": "6 000 kg plastic cleared yamuna bank noida",
+      "origin": "google_news:plastic waste recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 1,
+      "ai_summary": ""
+    }
+  ]
+}
