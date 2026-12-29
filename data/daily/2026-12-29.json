@@ -1,11 +1,11 @@
 {
   "date": "2026-12-29",
-  "generated_at": "2026-12-29T09:59:07.440893+00:00",
+  "generated_at": "2026-12-29T14:55:22.258764+00:00",
   "stats": {
-    "collected": 379,
-    "after_topic_gate": 40,
-    "unique": 10,
-    "new_since_last_run": 2,
+    "collected": 374,
+    "after_topic_gate": 37,
+    "unique": 3,
+    "new_since_last_run": 1,
     "relevant": 0,
     "high_priority": 0,
     "opportunities": 0,
@@ -21,15 +21,45 @@
       "rss: Packaging South Asia: feed discovery failed (HTTP request failed for https://packagingsouthasia.com/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/)",
       "government: MoEFCC: no plastics-related links on the page today",
       "url resolution: 0 of 1 aggregator links resolved to the publisher's own address",
-      "url resolution: landed on news.google.com, 603052 bytes, 57 links, markers: canonical, c-wiz"
+      "url resolution: landed on news.google.com, 606090 bytes, 57 links, markers: canonical, c-wiz",
+      "merged 2 article(s) already reported earlier today; a re-run adds to the day's report rather than replacing it"
     ],
     "sources_ok": [
-      "google_news (249 items)",
+      "google_news (244 items)",
       "rss (130 items)",
       "government (0 items)"
     ]
   },
   "articles": [
+    {
+      "title": "US$24.12 Million and Beyond: How Green India Polymers Is Bridging the Global PET Recycling Supply Gap - The Tribune",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQYi14eV82cEV5dHZEck5NZHJyWFpRRFhrdWVidW1FRkVLVkx0QVRpSV9sRW9UUmNyTm9nTGxUTG1WT1ZrWHFwdVJRMVdHZ21PWmxqeUF5NnNsQ255ZU9vRnl5UVZkd1laZzhpVk1Dd2F5dkRMZ01teFhaN0NiTElZczgzdjdVSEN6ZW0xd2ZUdjREcXU1allraXdZNHZMZEtHSDBWblVpLXlmRVItWkNSTUdjRG54NnJZOVVUSHFvNkFhTThyc1MybmROLXE1dUo4a1RzUUZFSDJ2eFpCbThBVC0wakc2VEdmdDFWbF92NzgyZDVfWlRPLWdORdIB-wFBVV95cUxQYi14eV82cEV5dHZEck5NZHJyWFpRRFhrdWVidW1FRkVLVkx0QVRpSV9sRW9UUmNyTm9nTGxUTG1WT1ZrWHFwdVJRMVdHZ21PWmxqeUF5NnNsQ255ZU9vRnl5UVZkd1laZzhpVk1Dd2F5dkRMZ01teFhaN0NiTElZczgzdjdVSEN6ZW0xd2ZUdjREcXU1allraXdZNHZMZEtHSDBWblVpLXlmRVItWkNSTUdjRG54NnJZOVVUSHFvNkFhTThyc1MybmROLXE1dUo4a1RzUUZFSDJ2eFpCbThBVC0wakc2VEdmdDFWbF92NzgyZDVfWlRPLWdORQ?oc=5",
+      "source": "The Tribune",
+      "published_at": "2026-12-29T12:17:46+00:00",
+      "description": "US$24.12 Million and Beyond: How Green India Polymers Is Bridging the Global PET Recycling Supply Gap The Tribune",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [
+        "pet"
+      ],
+      "relevance_score": 3,
+      "score_reasons": [
+        "Investment / funding / acquisition",
+        "Widely reported (5 outlets)"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "1559ab8e4057e6cd",
+      "normalized_title": "us 24 12 million beyond how green india polymers bridging global pet recycling supply gap",
+      "origin": "google_news:plastic recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 4,
+      "ai_summary": ""
+    },
     {
       "title": "Beyond recycling: What India's circular economy transition needs next - Livemint",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWVNXS081bVRoT0Zoc3pKdGs5X2lFMy1heXVTVXZCT1hJZVVFcXJEeFY5NHpBR1pQNnlEMXpadXNpWWxOWlNCdGxIRmZERjJzWERrV0prUk5tb0MtYi1IRjhCVW1ZZ05pVUQ4WXA1VkVSTFBub2RhN3dPemFoeGk1YWRyenBvY05LZ1kxMVk5VmdjVjB0MVg0akEyaDZfeUFYWW1QZnlWcGtnQmY3WmFmTFlnd0s2MGFaQjJEX2ZZRlVJSThhaV800gHHAUFVX3lxTE5ZU1dLTzVtVGhPRmhzekp0azlfaUUzLWF5dVNVdkJPWEllVUVxckR4Vjk0ekFHWlA2eUQxelp1c2lZbE5aU0J0bEhGZkRGMnNYRGtXSmtSTm1vQy1iLUhGOEJVbVlnTmlVRDhZcDVWRVJMUG5vZGE3d096YWh4aTVhZHJ6cG9jTktnWTExWTlWZ2NWMHQxWDRqQTJoNl95QVhZbVBmeVZwa2dCZjdaYWZMWWd3SzYwYVpCMkRfZllGVUlJOGFpXzQ?oc=5",
