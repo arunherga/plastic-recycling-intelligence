@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T09:51:08.598390+00:00",
+  "stats": {
+    "collected": 360,
+    "after_topic_gate": 38,
+    "unique": 11,
+    "new_since_last_run": 1,
+    "relevant": 0,
+    "high_priority": 0,
+    "opportunities": 0,
+    "source_errors": [
+      "rss: Packaging South Asia: HTTP request failed for https://packagingsouthasia.com/feed/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/feed/"
+    ],
+    "source_notes": [
+      "google_news: query 'recycled LDPE India': no results in the collection window",
+      "google_news: query 'plastic recycling Udupi': no results in the collection window",
+      "google_news: query 'MoEFCC plastic waste': no results in the collection window",
+      "google_news: query 'plastic recycling tender India': no results in the collection window",
+      "google_news: query 'plastic waste tender Karnataka': no results in the collection window",
+      "rss: Packaging South Asia: feed discovery failed (HTTP request failed for https://packagingsouthasia.com/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/)",
+      "government: MoEFCC: no plastics-related links on the page today"
+    ],
+    "sources_ok": [
+      "google_news (230 items)",
+      "rss (130 items)",
+      "government (0 items)"
+    ]
+  },
+  "articles": [
+    {
+      "title": "Trichy corpn seizes 12kg of banned plastic, fines shops - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaHZkWFFNS1RadjdtNmc3Y2FiSlVESE42cHJXN0NNWl8xY1YtR1VqVlZvQ2tIY1IwUjRHQW5PZXJXa1BhZXBGd2FRVnFlb1M2SC15c0Z2ODk5QzBkYk9hNjh5cjY0NnJIVE5EaFpEM3JBQnYxeU0yYnFWZl90VmZ4Y1AzVTBLNTktSE42WTg3MVpzcm5SdFIxb3hsLTYwczQ1cUtxRW02ZS0yTzZJN2xHaHJHOG5PRkY5NXJCbzZ2ajFlZGdRMkZkS9IBzgFBVV95cUxONWhLZEQyVjREcUpfelhTWk9McUxVc05PUmdmSl83bUphMDRRR0tLLUJCaGJhUTRacVFCd3A1NDQzRVlXdWx4d1FBcUVDeE5GS2VYaWJMRExaY01IbVZiak95YjFmS0ZIT1VadzhDN0o4Y3ljR1kyUU1XVnNTblpyOTBMR29VbjIxWFRxelpsck55UFNUNXdRY2dKWWc5bG84aHl6R1JGWTI3RW5VY1pmU0hiQlR6Uk45LVpDRFZmSWpiWDh1VEszdjFlTzlSdw?oc=5",
+      "source": "The Times of India",
+      "published_at": "2026-12-29T16:51:00+00:00",
+      "description": "Trichy corpn seizes 12kg of banned plastic, fines shops The Times of India",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "8c3b262a9ad6dc36",
+      "normalized_title": "trichy corpn seizes 12kg banned plastic fines shops",
+      "origin": "google_news:plastic scrap India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    }
+  ]
+}
