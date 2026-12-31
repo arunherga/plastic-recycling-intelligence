@@ -1,11 +1,11 @@
 {
   "date": "2026-12-31",
-  "generated_at": "2026-12-31T09:50:33.080427+00:00",
+  "generated_at": "2026-12-31T14:22:11.941360+00:00",
   "stats": {
-    "collected": 376,
+    "collected": 396,
     "after_topic_gate": 57,
-    "unique": 15,
-    "new_since_last_run": 5,
+    "unique": 11,
+    "new_since_last_run": 6,
     "relevant": 1,
     "high_priority": 0,
     "opportunities": 0,
@@ -19,18 +19,172 @@
       "google_news: query 'plastic waste tender Karnataka': no results in the collection window",
       "rss: Packaging South Asia: feed discovery failed (HTTP request failed for https://packagingsouthasia.com/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/)",
       "government: MoEFCC: no plastics-related links on the page today",
-      "url resolution: 0 of 3 aggregator links resolved to the publisher's own address",
-      "url resolution: landed on news.google.com, 603304 bytes, 57 links, markers: canonical, c-wiz",
-      "url resolution: landed on news.google.com, 597122 bytes, 57 links, markers: canonical, c-wiz",
-      "url resolution: landed on news.google.com, 595319 bytes, 57 links, markers: canonical, c-wiz"
+      "url resolution: 0 of 4 aggregator links resolved to the publisher's own address",
+      "url resolution: landed on news.google.com, 605229 bytes, 57 links, markers: canonical, c-wiz",
+      "url resolution: landed on news.google.com, 610081 bytes, 57 links, markers: canonical, c-wiz",
+      "url resolution: landed on news.google.com, 593792 bytes, 57 links, markers: canonical, c-wiz",
+      "merged 5 article(s) already reported earlier today; a re-run adds to the day's report rather than replacing it"
     ],
     "sources_ok": [
-      "google_news (246 items)",
+      "google_news (266 items)",
       "rss (130 items)",
       "government (0 items)"
     ]
   },
   "articles": [
+    {
+      "title": "Over 2,600 kg of plastic waste cleared from Sabarimala pilgrimage routes - India Today",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMEpfN1FyV3pGdXBwUUptZ1FoTEJEN3d0Vk4tUW1sUWpwN3RadUFiQ2dGR05Hb1pVME9sakZ6bXBUZW9FN3RpTWMyaUV5aFRGV0lKblpZeW5fbGN5ZHpheHBMRTFOUUJKczF0bkstd3RoT2ZWNDNBeldmVE5RX0RVMHRlMEdGUkxZM25iekVHT1FtSzkyRVlnaldBYUdGczJHVUFzejZ0ODllRnJ2Z284N2I5VzV0N1o2QWM3dEhtemtfUTRzVnc5LUJJR0kxMS05cWltbDdveW5hZmw2ZVM5RlExdE45aHFDRkHSAe8BQVVfeXFMUFpLdmU0TlF1cG5jNVN4MDh6U3NEQndSTXpFM1lhTjdUTmJtTlQ5cmd0RWNfU05HaE8zTmRRUlRIWWluNFB4c3c4QVUySXhFU1RTdGZhRXZSZ2hEY3pXZlFDSEdFQXoteHhESm9ENkQ1V3VZY1NaT3BqVHFjaFd2VVlWLTh2YVkzeURERDVvOG9IcEowanBBbmtScS01MHpYeW1uNXp2V0pfM1lQOVl4cGtpMlIzNUhvVHdjNFcwcmpHejBNZ0FLVVJJME50T0dPVXhadlFudVNhOTBoelE5OW91WVdaVUxDNEFEc0xvaFk?oc=5",
+      "source": "India Today",
+      "published_at": "2026-12-29T03:59:21+00:00",
+      "description": "Over 2,600 kg of plastic waste cleared from Sabarimala pilgrimage routes India Today",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 3,
+      "score_reasons": [
+        "Core topic: plastic recycling"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "286531ee4f5bb330",
+      "normalized_title": "2 600 kg plastic waste cleared sabarimala pilgrimage routes",
+      "origin": "google_news:plastic scrap India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
+    {
+      "title": "Plastic waste fires destroy trees, plants near Mudipu; civic groups pay tribute to lost flora and fauna, - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOeWlpNUtIODhyT2xKajFPQmNINXpTOFFwd1ZTTllCQkNqRzFubzBnVDU0VUtNeUFad25udWxld3IzTXpBRmdtbUhTUEE2QkduQlJVcm5PcXRveEpydlpNWml0cGtmQ3hoZ3czazRQZEZESVFrQkN2cmJ1Y1ZINWhFNWt4Ul8zQm1Oc1Q2T05OSTJUQjJEZ3FaZVV0b1FHX21RNWVjcFBiWVIzX2xJTVdBUVJ3bnJhSktyUlRnWmFOTEF2czgtSzdMajNDTXhmSVBLbExzaTQ5d1N0NGNrcXUxV0taSVFqbG5WYVlBX1VqcVdtd3JIUHZhVXM0elMybDM3bEpZT2FleXNmSXFGaTdsS0xScW9ZOUFseTBXWF9LTTJCandNeWNmN2VEQzdtcElPU3JtSXVCOEg0TE9q0gHCAkFVX3lxTE1Zc0RTUzZTRE45dGFBYkdORnlYTzFTNklxMXFtSXZEUGgyb2JqWG5rZFM1MVNxVGg4MnR6QllWZHNiMmJyNGJONW56YXljRTJZTzA1ck9ZVXF1VUh2RGpBR1JIaWhoVTNHUzFRaWJEcEo2ejN5czhVei1wUl93WFozbDJVOWY2TmU1aGVZbnEwa0FJeV9STEw4WkZvRENFcExld25VLTVYRzlybFdiTEdUa05Ic2pKR2JmRVRWdDB6M3J0Zlo5SFB6ZXVMMzI2QkRPREZQS3JMNWFUTDkzZjlvTzkwZ0Q0amhsWnc3T0lDMS1wek9xR2JoZlNnRlZNa21zOG1JUnVlUHhWNzltTTFhdFhycm9WUmpSbDZXaGJXRF9iczRnQldYYmRYVmpGbVg5VGdNdzdGZW1TY2djR0hvWkE?oc=5",
+      "source": "The Times of India",
+      "published_at": "2026-12-29T00:24:00+00:00",
+      "description": "Plastic waste fires destroy trees, plants near Mudipu; civic groups pay tribute to lost flora and fauna, The Times of India",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 3,
+      "score_reasons": [
+        "Core topic: plastic recycling"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "0e3c55badd2697ed",
+      "normalized_title": "plastic waste fires destroy trees plants near mudipu civic groups pay tribute lost flora fauna",
+      "origin": "google_news:plastic scrap India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
+    {
+      "title": "Littering Fines in Goa: Dumping, Burning and Plastic - ItsGoa",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jbzZYdXVDNTA5MEdUZlJGZFVnTDNjbHdYMkV5QU56dE9NbGZQeGlCejNlb2pGY0tJT05LallxNXFIcVhSTDcySmltV3ZWSTNQSjhlRzlwVGs?oc=5",
+      "source": "ItsGoa",
+      "published_at": "2026-12-31T09:24:01+00:00",
+      "description": "Littering Fines in Goa: Dumping, Burning and Plastic ItsGoa",
+      "location": [
+        "Goa"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 2,
+      "score_reasons": [
+        "Nearby southern / western states"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "32c53210a7f2e400",
+      "normalized_title": "littering fines goa dumping burning plastic",
+      "origin": "google_news:Plastic Waste Management Rules",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
+    {
+      "title": "| India's man-made yarn market mixed as PC, recycled yarn prices rise - Fibre2Fashion",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYmhpZ1lpb0NMWEJjX21WZmtSX2Nxb1hmWFdjS2s2UURYUXRTYWszam5FNHFLcVdfYy1iWFEyWjFLZFVPQXFxalFLWENBQTEycFlpblpPVVpyWTMyOGFaMVZVbjVxTGV3RXN4SEJyMDk2Vk84LTNVS1hDS3c0RGdjM09sYklwb3k5MEVIazJneTR6T2dNMUhQc3AtSnB5Q2RHRk1GV254cjF3dFdjUml1WGFRaDdqQWJKM1Z0SjhIM3pySlRnRVB3Y0FSUHAxNnRzMzdkWHpSZnZsSXNxNHFWQVVhdW45UQ?oc=5",
+      "source": "Fibre2Fashion",
+      "published_at": "2026-12-30T12:10:00+00:00",
+      "description": "| India's man-made yarn market mixed as PC, recycled yarn prices rise Fibre2Fashion",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "PRICE",
+        "MARKET"
+      ],
+      "keywords": [],
+      "relevance_score": 2,
+      "score_reasons": [
+        "Price / market data"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "fb723b9b8f59b71d",
+      "normalized_title": "india s man made yarn market mixed pc recycled yarn prices rise",
+      "origin": "google_news:recycled PET India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
+    {
+      "title": "Verka adds second plastic-free milk vending unit in India, offering Rs 2-per-litre savings - Dairynews.today",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeWNjbHJFaFRDNkpCZkMtY2ZOYkRfek1YUDVlSEthWF9zQUhYUHZTVEdneDI0V3BvLXFGa2wtU2dfeEpybTY5VS1CMDJKdnBsekw1Z1dRSm5HS1NTejJDMEFnM0ktX0xGT1cxRkp4TzhwUDNqNFA0RE1rY19YU1g4ckhRZ2QyVDRSQ0J4cjNPQlFEblBtazdRNUJTRUlvVmR4ZDV5Yzd2eW9pUXM5Q3dtbmdzc0toZEk3R3ZfdUk1ck5fTVlfRVRXZC1lUQ?oc=5",
+      "source": "Dairynews.today",
+      "published_at": "2026-12-30T23:10:42+00:00",
+      "description": "Verka adds second plastic-free milk vending unit in India, offering Rs 2-per-litre savings Dairynews.today",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "587f883b7b52e2ab",
+      "normalized_title": "verka adds second plastic free milk vending unit india offering rs 2 per litre savings",
+      "origin": "google_news:plastic scrap India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
+    {
+      "title": "Plastic, religious waste choke Valvonti river - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYVNkdHVBRlFzVHRSV2llTmdJdlJrUHdtaDlYTjlQdzgwSVo4RHZpVF9SQ0QzOHplZ2gyZjdyVnViN2hMS3dHWWk2TXhPVHh1b1o1bzFmaFRoT3kzQUhDY0xNN3dCRXlaZjZJOUZqNmg5YV90MGJVaXZ3THludFh4djdRNTU5enNva1V3RVVDcUp3NWphMGxPcGxqVVBFYmFxWUQ5V09ZSXplQzE3MlNPcVF5UkxVQdIBuwFBVV95cUxOZnphMW01aEVwT2p0OHczcmRIMmtRczFhVE0zdzhxTy1iTWdLMHpac25UeXpNZmNjaHl3R2J2cHltaG1kOV9QcTRUclV0bzdlWHFNaHNCa18xTVdvaUlyZ0ttVXhDbUphcEpxY2U2U0VGRnp5MzE0ZWd0cTZmeGNHdG40SlQ4WXVUdjJnRjJYSVBLWEI0S3UxZmw0QW56ZjFhbHdwd2Y2cFRvNFBfTVV0RG5FQmxrMS00LVlJ?oc=5",
+      "source": "The Times of India",
+      "published_at": "2026-12-30T00:29:00+00:00",
+      "description": "Plastic, religious waste choke Valvonti river The Times of India",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "8c6378c622abb3f0",
+      "normalized_title": "plastic religious waste choke valvonti river",
+      "origin": "google_news:plastic scrap India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
     {
       "title": "Environmental challenges in 2026: Aravalli, Project Cheetah, plastic recycling - The New Indian Express",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNV2ZudzJvSWlsVkJ0eTd0cjE0cF9qYXJMbXV0YmdfenJWbEVxeWpwR2NaalMxWVRVZExLWktyRGdZT1BzaG5HeFhiOFF1VmFJdzdEeVY2TFdmY1FRclk4Z2c4dU1paDJHMUx4cFVoOFp0cURMRlJpNzRsTWR1Uko2X1Y1Mnowb2NTWks1OUdCMEMwM3lielVYUkhVQ2NJRnN4RkU4X2diMEpEWkNfT2c5LUd1VVgyR25qZW56cFdHZFQ5TFNm0gHSAUFVX3lxTE1tUGUzT3dRTXhtejk5bVFCQnFFNzd5U0Z0VXdUZndfbkFkbVpHVmRPOFp0T3BWaExkRFBIOU5SUmZyRkQyU19rYUdwRG9ZaUdGSGF0T0E2Q2xuZDVucGlNWUhvZ0NNQk9MX2dPdWFxbUZyVDFhTkVyWENRanhfRzFxTkM1SHNnUFNDQmE4YVl3aldMbXhVakUxMWFfMzh3OWdxSHh2UXhOTEpxR01XdlM5WUttcXBkRWYybWxRQ0RZT3dvZ1duSmlXd1JtT1FUR2ZSZw?oc=5",
