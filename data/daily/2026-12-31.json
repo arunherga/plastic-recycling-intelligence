@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T09:50:33.080427+00:00",
+  "stats": {
+    "collected": 376,
+    "after_topic_gate": 57,
+    "unique": 15,
+    "new_since_last_run": 5,
+    "relevant": 1,
+    "high_priority": 0,
+    "opportunities": 0,
+    "source_errors": [
+      "rss: Packaging South Asia: HTTP request failed for https://packagingsouthasia.com/feed/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/feed/"
+    ],
+    "source_notes": [
+      "google_news: query 'recycled LDPE India': no results in the collection window",
+      "google_news: query 'plastic recycling Udupi': no results in the collection window",
+      "google_news: query 'plastic recycling tender India': no results in the collection window",
+      "google_news: query 'plastic waste tender Karnataka': no results in the collection window",
+      "rss: Packaging South Asia: feed discovery failed (HTTP request failed for https://packagingsouthasia.com/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/)",
+      "government: MoEFCC: no plastics-related links on the page today",
+      "url resolution: 0 of 3 aggregator links resolved to the publisher's own address",
+      "url resolution: landed on news.google.com, 603304 bytes, 57 links, markers: canonical, c-wiz",
+      "url resolution: landed on news.google.com, 597122 bytes, 57 links, markers: canonical, c-wiz",
+      "url resolution: landed on news.google.com, 595319 bytes, 57 links, markers: canonical, c-wiz"
+    ],
+    "sources_ok": [
+      "google_news (246 items)",
+      "rss (130 items)",
+      "government (0 items)"
+    ]
+  },
+  "articles": [
+    {
+      "title": "Environmental challenges in 2026: Aravalli, Project Cheetah, plastic recycling - The New Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNV2ZudzJvSWlsVkJ0eTd0cjE0cF9qYXJMbXV0YmdfenJWbEVxeWpwR2NaalMxWVRVZExLWktyRGdZT1BzaG5HeFhiOFF1VmFJdzdEeVY2TFdmY1FRclk4Z2c4dU1paDJHMUx4cFVoOFp0cURMRlJpNzRsTWR1Uko2X1Y1Mnowb2NTWks1OUdCMEMwM3lielVYUkhVQ2NJRnN4RkU4X2diMEpEWkNfT2c5LUd1VVgyR25qZW56cFdHZFQ5TFNm0gHSAUFVX3lxTE1tUGUzT3dRTXhtejk5bVFCQnFFNzd5U0Z0VXdUZndfbkFkbVpHVmRPOFp0T3BWaExkRFBIOU5SUmZyRkQyU19rYUdwRG9ZaUdGSGF0T0E2Q2xuZDVucGlNWUhvZ0NNQk9MX2dPdWFxbUZyVDFhTkVyWENRanhfRzFxTkM1SHNnUFNDQmE4YVl3aldMbXhVakUxMWFfMzh3OWdxSHh2UXhOTEpxR01XdlM5WUttcXBkRWYybWxRQ0RZT3dvZ1duSmlXd1JtT1FUR2ZSZw?oc=5",
+      "source": "The New Indian Express",
+      "published_at": "2026-12-30T14:35:53+00:00",
+      "description": "Environmental challenges in 2026: Aravalli, Project Cheetah, plastic recycling The New Indian Express",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 4,
+      "score_reasons": [
+        "Core topic: plastic recycling",
+        "Widely reported (4 outlets)"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "b90d0d4f84dd60d6",
+      "normalized_title": "environmental challenges 2026 aravalli project cheetah plastic recycling",
+      "origin": "google_news:plastic recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 3,
+      "ai_summary": ""
+    },
+    {
+      "title": "India: End-of-life makes up 89% of plastic EPR surplus as FY28 recycling targets rise - BigMint",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZmJELWpRalpZcXVidjdHX3dodmlyUEFqTHFfRmJOUXhCbGdxZU5ZdFV6ZjVDMnNuc1hhdVJFQW1FR3J2QkpIaExpS0ZZQjJHTEUyYThrMEItX3ZoWmdPbDNjSVVCS0NpX2ZGTUxfRVFRLU9SWGVFcXNpNmtOU2RlN3RsdEdQeEZRNDdJc3hQZXBIQkVQMnlpUFYzVkRLSlZZb1Y4bTFWWHhnenlDZzdDZ0x0aXg5cnJpeXRVMWpmLVhCLXRzZUVsYw?oc=5",
+      "source": "BigMint",
+      "published_at": "2026-12-30T14:15:18+00:00",
+      "description": "India: End-of-life makes up 89% of plastic EPR surplus as FY28 recycling targets rise BigMint",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "EPR"
+      ],
+      "keywords": [
+        "epr"
+      ],
+      "relevance_score": 3,
+      "score_reasons": [
+        "Major regulatory change",
+        "Widely reported (11 outlets)"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "8ad232de7c9ab6f0",
+      "normalized_title": "india end life makes 89 plastic epr surplus fy28 recycling targets rise",
+      "origin": "google_news:plastic recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 10,
+      "ai_summary": ""
+    },
+    {
+      "title": "Bottle firms to run out of plastic soon - Mumbai Mirror",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUXNmbXZsejVBYnhKOHM4YlJoV1prRm44NUVRc0JkZXBWeW5uSGFQT1FBNDV1Q0JHdmRnM2ZtNkF4eE1ib3d2VUd6UXJWNENpMzd2eF8yQVNfV2Nvd3VueGpYcnBtNFpwb2JhenVzQWQwNDl4aHlXYi1mX0RudUhCVDI4S09YQWVVakhF?oc=5",
+      "source": "Mumbai Mirror",
+      "published_at": "2026-12-30T22:34:57+00:00",
+      "description": "Bottle firms to run out of plastic soon Mumbai Mirror",
+      "location": [
+        "Maharashtra"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 2,
+      "score_reasons": [
+        "Nearby southern / western states"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "a8bfb67af576da92",
+      "normalized_title": "bottle firms run out plastic soon",
+      "origin": "google_news:Plastic Waste Management Rules",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
+    {
+      "title": "San Francisco is turning discarded plastic and old electronic wiring into a 10-foot silverback gorilla sc - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxNRFdoUHMwejQ5U1VjM1UwX2FLbjlxcmt3bDl0UnF1X1pxTk5yQmtlNlRRSlhRcDljdk9HOXFqaVU0VmJpZlh2UUR5OTJwOFRPdzRnQkdYLVFsT3FHNVYyZG81UzR1NkhVbE5SeWZudXBqcm5qem9JS3VPbHh1NkJVRFdFdXlZeEFCTXp5TC1BdGN6b0RoSi1ESlV2UlJCQmo1TEUxd1ZpLTZJV2FRMXFDb0RZbEdGVTNITlUtUnJuRzJPTjhYbTkyWUVIUFJrUGJVSE5pUUtGcG5WRFZRa0hneEZ0TnBXUkVHbktvbG5GcVhmRWlhWFFwZnhLZ3NSbGZSYzNFYS1WM3oyeE9yb19YT0x4NGtDT1dibnQzdXBYUFZIRF95ZmJUaERGYVMwRXhoQXpyRDltTHVTNVBQTXV6cURqYWIzeEowVURVWEU1TDhPMHM5eU9YZTR0b1Jremt2ZGUzMmhNNlplWFdKOE16WHVTX1lfNFE5WWtnbmV3TjNVclhESjBxOXl5Q3I0WFFLNzFYWTZB0gGbA0FVX3lxTFBMaU5jeGhhU0VYeGxzOTJSMkRZemdudGFQZGlTb1JQaGdCZFNXLWd6ZkJ4T1V0bkFsRWdmaUZlVnZoRWdaTUJsWjZ1MkhHTEc0ZXRCU3hoN2FEbDk3eDFRMHNBckVyNGREbnVMQ2JNUE9QZ3RBZjRFNTViaUpydGtjZFB0OF9HNXJVM21LQ3FMQzdjRWVPTjZJamlEYnNPX3VHMlFDMXV0T0xXRmZCNGM1R1JKVnY5UFVtdEViSTZxLXNiU09YUE10OXpFc1VRLXpZZFliYTExMk5qdWYtQzYtZlRYV0w0YnZ0R2NqSlhUTEZ2VTRVQmp6STlPUHZCSGd0ZW5vT2J6SUtMVnR0UG5fYmdHUnN2Z1FET0ZSTlR2M1ZGakZVR2w0N1dzU2d3R0QwQjVqZXlZdS1rUlpuam9MZmFMOXlhcU1JVkhPblVMLXlxRTdYVDQ5QjNlZGNnTm1RMzJCdHo5emVSOG01NlpsRnhJcHM4N2t4OHVvckdsT0dGdm1fejdyQl9FWDdJUURYNmdZUGdSajNzaw?oc=5",
+      "source": "The Times of India",
+      "published_at": "2026-12-31T07:26:00+00:00",
+      "description": "San Francisco is turning discarded plastic and old electronic wiring into a 10-foot silverback gorilla sc The Times of India",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 1,
+      "score_reasons": [
+        "Widely reported (4 outlets)"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "fd2f93e06ada2493",
+      "normalized_title": "san francisco turning discarded plastic old electronic wiring into 10 foot silverback gorilla sc",
+      "origin": "google_news:plastic recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 3,
+      "ai_summary": ""
+    },
+    {
+      "title": "Chuzhi: the underground house in India that reuses 4,000 plastic bottles and integrates into the natural landscape - Noticias Ambientales",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQaEdCZzN1TjFnaGRNd01ZR0V5bXFLczFtSWliY2h3WTltOUllemhnc01NbEhKdkFsazgySWxlR3lPdEdyelF4dkZBLVhwUWpmc1ZHTDJrWEhtanpQdENnSG5WOWw2bXFYQlR4c3REN3V0MGxpVV9NbV9EcmlJcmhBVl9tZnFoaWd5YV91R2ZxTXE5cXdSMDBIR3lfSnF1MEpuczMzZC1XbF90Z054X25rRzl3V0FyckN4c0pGSDRTeEo1QTRlRV9ZTjNaQVoxR2lGT0RJOUxPSF9kZ2pfa2JGQVlGeFZjT2VMcGhRVDJsUGVFQdIB9wFBVV95cUxPbEk1ellyQmFNVUc2bVBkSjJXdHQxTV9PQTNZVXNtWjVldlRsYklQMW9XUjlERWh5QXlxdVIteEVfZ1puMFY2bkpveG54LUxDZDVWejgzUTcwOGJjQnVVbzQzdUVWV2c3alB4Y0kwamJ4V3p4NGF4SnhRZTN5MnBmX09UZGgwRVFKRUhUcFlHWVlYeUlxclZ5Z3QwdHRmWWp4VXhLdW96LXVEZjhXc0xDVndHX2tFa2FxeF9YdV80QldXdGFJeGV0akljak1pMjVpSl85Q2pXUkZxS1l2eUxCc1F0aUNFX0owWnkzYjJPd28tOUVEX3Vz?oc=5",
+      "source": "Noticias Ambientales",
+      "published_at": "2026-12-30T17:34:44+00:00",
+      "description": "Chuzhi: the underground house in India that reuses 4,000 plastic bottles and integrates into the natural landscape Noticias Ambientales",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 1,
+      "score_reasons": [
+        "Widely reported (4 outlets)"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "40adb723845eef9e",
+      "normalized_title": "chuzhi underground house india reuses 4 000 plastic bottles integrates into natural landscape",
+      "origin": "google_news:plastic recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 3,
+      "ai_summary": ""
+    }
+  ]
+}
