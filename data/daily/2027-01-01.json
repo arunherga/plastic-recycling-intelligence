@@ -1,11 +1,11 @@
 {
   "date": "2027-01-01",
-  "generated_at": "2027-01-01T10:11:05.413171+00:00",
+  "generated_at": "2027-01-01T14:52:42.571497+00:00",
   "stats": {
-    "collected": 383,
-    "after_topic_gate": 37,
-    "unique": 11,
-    "new_since_last_run": 1,
+    "collected": 393,
+    "after_topic_gate": 48,
+    "unique": 3,
+    "new_since_last_run": 2,
     "relevant": 0,
     "high_priority": 0,
     "opportunities": 0,
@@ -18,15 +18,66 @@
       "google_news: query 'plastic recycling tender India': no results in the collection window",
       "google_news: query 'plastic waste tender Karnataka': no results in the collection window",
       "rss: Packaging South Asia: feed discovery failed (HTTP request failed for https://packagingsouthasia.com/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/)",
-      "government: MoEFCC: no plastics-related links on the page today"
+      "government: MoEFCC: no plastics-related links on the page today",
+      "merged 1 article(s) already reported earlier today; a re-run adds to the day's report rather than replacing it"
     ],
     "sources_ok": [
-      "google_news (253 items)",
+      "google_news (263 items)",
       "rss (130 items)",
       "government (0 items)"
     ]
   },
   "articles": [
+    {
+      "title": "India’s polymer recycling industry must shift from waste processing to high-value manufacturing: Industry Leaders - Indian Chemical News",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNMXM4eVRnVHJvU3QyV0tmempYaWxNSHd1Nno5ZVIwWmw3MjhFRFZwZ0c2dXNVVDBaQkZRUTljYUNtalFzaXFDOW1WSm11V1pDYWRtNVpmRFlZLVpQWTBnRUh4a0E0STdqdXFBWWstOTFzYm0tYl9IdlVDaENPMm9HX1AxQ0NTdld3cHJQUFc3djZIOXpZdDhtb0dEUEFNelJQcC1zVS1zRWZ2MEJneUJhOXFXMTFvV3lmSGx3QUxqbGp4V1JaMVBWWnpsbTVMMy16cmtKMVg4TmxhQTBFNi1Yck95RUsxSlBoSFI2Wks2ZExHbm1C0gH7AUFVX3lxTE15U1pZdUtET3RsVVRZYnAwUHhVeGVFMGp3UkNWUjYxcWRJaC1SY3RWTzNkWlZ1RVhKUDNRMjZtTFd1UzVDdl9mR1RPWHp1c2lxSUtYMjFuWGt5dEpWLVZRQkd4RlUxcmxEV01QYWJuS0xyRUJIYkNwNUxaclVNVVZ4T1FQazA0dG9veTJ5b1VQbjk1TlZ0c0ZmdXEwakItbnpPa2FIRmZxY3hXbFAyUDJjbi1Sd3d1bDF3UnZpcVpOd2RwckF1bnFyQzQ2RzQ5YmROOWdHMFJwa2hnelVpY1JKcmFBRnp2WEFVSkVqN1VfSm1xQ3luUFhCUmJv?oc=5",
+      "source": "Indian Chemical News",
+      "published_at": "2026-12-31T12:17:48+00:00",
+      "description": "India’s polymer recycling industry must shift from waste processing to high-value manufacturing: Industry Leaders Indian Chemical News",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 1,
+      "score_reasons": [
+        "Widely reported (12 outlets)"
+      ],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "bce4ffcdf94184ed",
+      "normalized_title": "india s polymer recycling industry must shift waste processing high value manufacturing industry leaders",
+      "origin": "google_news:plastic recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 11,
+      "ai_summary": ""
+    },
+    {
+      "title": "Knowledge Nugget | Alang on EU’s approved list: What does it mean for India’s ship recycling industry? - The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaTQ0b3pWbFRmQ0F5Z2ZNN2lWbWpVNmJTVnVRWkwxRUhBelc4WnNLYkh0TTAxZ1NZNnVIaWpRbVlVV3J6Q1JMZFhBVzQ0bU43M2JhdWNwc0U4dVNqc2ZkSWt2Vi1xdlY4Z09NeHZvNUlXaGw5QlR4V2xydUFrVTZLOXRoeXdrNVFveW5oWW1lZFpDSy1EbTN3LUNDcXEyTEg3WE5sbzVUeFdVVjdKaTNKekMtcUxTQnVEWkpUdVVZSXF4bFE4dHJFZ3lqcVhSVFhtblZOUi12WlR3bllJbzQ2TNIB5wFBVV95cUxNTE9VRDhqRTdJd2RrTXo0NDBPVFF0R1VMUE1CTnZVeG1wRzdpcDJadURlTVBiRWNUTXdWYURiZ1hTZW1lZ0xxV3NNODhJZVRjMTVUZ3NHdlpwei1ISnUwZXhUV0ZzSUlzMlRkOWU0SDFUR3FMNGRlelo1aUdtQWxKbms2cF9UTWNRWGwwd1Zka3daQ1pzSnlWWG93WUU5MTVSTXN4eDdFbjN0NFRVWXNHbFJDVG93MzQxakhWUE54V0o5WmNiazkzMUJmYzE2aWdqYlljdG1oekE2NklnLUU3RmJFVzRjSVU?oc=5",
+      "source": "The Indian Express",
+      "published_at": "2027-01-01T08:51:45+00:00",
+      "description": "Knowledge Nugget | Alang on EU’s approved list: What does it mean for India’s ship recycling industry? The Indian Express",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "OTHER"
+      ],
+      "keywords": [],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "4b1d4407bd8165c1",
+      "normalized_title": "knowledge nugget alang eu s approved list what does mean india s ship recycling industry",
+      "origin": "google_news:plastic recycling India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    },
     {
       "title": "List of 183 Polymer Additives Startups in India & Market Trends (Dec 2026) - Tracxn",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWTllUGljMmtjdnRxLXhlWkM5QllZWmgzcWd0QXBaanZhTWlQcW5hSkwtam1uOWluYmtEcjU4dEtkNHBTS0thNjFPMEpJSF9NQWo2Vml1LUhwWVprUnVCdXk2UXZ6QlJ0ZGdiN0h2VE9oOUsxN01WVzdQUHg3WkJZYUs4Ymh0Yml5ZnN2aDlxbEFOVGt4d3g0ZURBZDRVNVpIbW1fZlNDMXBGb0czXzVv?oc=5",
