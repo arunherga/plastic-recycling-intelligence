@@ -1,0 +1,55 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T10:11:05.413171+00:00",
+  "stats": {
+    "collected": 383,
+    "after_topic_gate": 37,
+    "unique": 11,
+    "new_since_last_run": 1,
+    "relevant": 0,
+    "high_priority": 0,
+    "opportunities": 0,
+    "source_errors": [
+      "rss: Packaging South Asia: HTTP request failed for https://packagingsouthasia.com/feed/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/feed/"
+    ],
+    "source_notes": [
+      "google_news: query 'recycled LDPE India': no results in the collection window",
+      "google_news: query 'plastic recycling Udupi': no results in the collection window",
+      "google_news: query 'plastic recycling tender India': no results in the collection window",
+      "google_news: query 'plastic waste tender Karnataka': no results in the collection window",
+      "rss: Packaging South Asia: feed discovery failed (HTTP request failed for https://packagingsouthasia.com/: 403 Client Error: Forbidden for url: https://packagingsouthasia.com/)",
+      "government: MoEFCC: no plastics-related links on the page today"
+    ],
+    "sources_ok": [
+      "google_news (253 items)",
+      "rss (130 items)",
+      "government (0 items)"
+    ]
+  },
+  "articles": [
+    {
+      "title": "List of 183 Polymer Additives Startups in India & Market Trends (Dec 2026) - Tracxn",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWTllUGljMmtjdnRxLXhlWkM5QllZWmgzcWd0QXBaanZhTWlQcW5hSkwtam1uOWluYmtEcjU4dEtkNHBTS0thNjFPMEpJSF9NQWo2Vml1LUhwWVprUnVCdXk2UXZ6QlJ0ZGdiN0h2VE9oOUsxN01WVzdQUHg3WkJZYUs4Ymh0Yml5ZnN2aDlxbEFOVGt4d3g0ZURBZDRVNVpIbW1fZlNDMXBGb0czXzVv?oc=5",
+      "source": "Tracxn",
+      "published_at": "2026-12-29T15:19:59+00:00",
+      "description": "List of 183 Polymer Additives Startups in India & Market Trends (Dec 2026) Tracxn",
+      "location": [
+        "India (national)"
+      ],
+      "category": [
+        "MARKET"
+      ],
+      "keywords": [],
+      "relevance_score": 0,
+      "score_reasons": [],
+      "business_opportunity": false,
+      "opportunity_type": [],
+      "article_id": "4a08aa77a514b3de",
+      "normalized_title": "list 183 polymer additives startups india market trends dec 2026",
+      "origin": "google_news:recycled polymer India",
+      "duplicate_of": null,
+      "duplicate_count": 0,
+      "ai_summary": ""
+    }
+  ]
+}
